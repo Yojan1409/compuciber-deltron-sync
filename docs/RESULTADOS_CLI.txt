@@ -1,0 +1,648 @@
+CompuCiber Deltron Sync 1.0.0 — cambio 118
+PHP 8.4.24 (cli) (built: Jul 31 2026 05:11:11) (NTS)
+Copyright (c) The PHP Group
+v22.16.0
+Pruebas CLI locales, sin API Deltron ni tienda WordPress real.
+No syntax errors detected in ./includes/catalog/import-engine.php
+No syntax errors detected in ./includes/catalog/product-link-lookup.php
+No syntax errors detected in ./includes/catalog/identity-messages.php
+No syntax errors detected in ./includes/catalog/media-import.php
+No syntax errors detected in ./includes/catalog/product-identity.php
+No syntax errors detected in ./includes/catalog/link-preview.php
+No syntax errors detected in ./includes/catalog/link-registry.php
+No syntax errors detected in ./includes/catalog/media-batch.php
+No syntax errors detected in ./includes/catalog/availability.php
+No syntax errors detected in ./includes/catalog/stock-commercial.php
+No syntax errors detected in ./includes/catalog/mock-drafts.php
+No syntax errors detected in ./includes/catalog/draft-tax.php
+No syntax errors detected in ./includes/catalog/catalog-store.php
+No syntax errors detected in ./includes/history/restore.php
+No syntax errors detected in ./includes/history/snapshots.php
+No syntax errors detected in ./includes/admin/quota-preview-page.php
+No syntax errors detected in ./includes/admin/price-preview-page.php
+No syntax errors detected in ./includes/admin/diagnostics-page.php
+No syntax errors detected in ./includes/admin/identity-ajax.php
+No syntax errors detected in ./includes/admin/catalog-category-page.php
+No syntax errors detected in ./includes/admin/api-connection-page.php
+No syntax errors detected in ./includes/admin/batch-planner-page.php
+No syntax errors detected in ./includes/admin/tools-page.php
+No syntax errors detected in ./includes/admin/history-page.php
+No syntax errors detected in ./includes/admin/catalog-manager-page.php
+No syntax errors detected in ./includes/admin/dashboard-page.php
+No syntax errors detected in ./includes/admin/promotion-evidence-view.php
+No syntax errors detected in ./includes/admin/fiscal-scenarios-page.php
+No syntax errors detected in ./includes/admin/commercial-explorer.php
+No syntax errors detected in ./includes/admin/settings-page.php
+No syntax errors detected in ./includes/admin/promotion-daily-view.php
+No syntax errors detected in ./includes/admin/catalog-audit-page.php
+No syntax errors detected in ./includes/admin/promotions-page.php
+No syntax errors detected in ./includes/admin/price-review-page.php
+No syntax errors detected in ./includes/admin/margin-rules-page.php
+No syntax errors detected in ./includes/admin/point-probe-page.php
+No syntax errors detected in ./includes/admin/category-terms.php
+No syntax errors detected in ./includes/admin/promotion-review-view.php
+No syntax errors detected in ./includes/pricing/margin-rules.php
+No syntax errors detected in ./includes/pricing/price-approval.php
+No syntax errors detected in ./includes/pricing/promotion-cheapest.php
+No syntax errors detected in ./includes/pricing/price-calculator.php
+No syntax errors detected in ./includes/pricing/margin-resolver.php
+No syntax errors detected in ./includes/pricing/promotion-executor.php
+No syntax errors detected in ./includes/pricing/promotion-daily.php
+No syntax errors detected in ./includes/pricing/price-guard.php
+No syntax errors detected in ./includes/pricing/promotion-lifecycle.php
+No syntax errors detected in ./includes/pricing/promotion-evidence.php
+No syntax errors detected in ./includes/api/promotions.php
+No syntax errors detected in ./includes/api/quota-policy.php
+No syntax errors detected in ./includes/api/request-guard.php
+No syntax errors detected in ./includes/api/catalog-client.php
+No syntax errors detected in ./includes/api/point-probe.php
+No syntax errors detected in ./includes/api/connection.php
+No syntax errors detected in ./includes/api/start-day-store.php
+No syntax errors detected in ./includes/api/promotion-review.php
+No syntax errors detected in ./includes/scheduler/recovery.php
+No syntax errors detected in ./includes/scheduler/processing.php
+No syntax errors detected in ./includes/scheduler/drafts.php
+No syntax errors detected in ./includes/scheduler/daily-commercial.php
+No syntax errors detected in ./includes/scheduler/daily.php
+No syntax errors detected in ./tests/commercial-policy-smoke.php
+No syntax errors detected in ./tests/promotion-cost-policy-smoke.php
+No syntax errors detected in ./tests/promotion-evidence-smoke.php
+No syntax errors detected in ./tests/promotion-executor-smoke.php
+No syntax errors detected in ./tests/promotions-smoke.php
+No syntax errors detected in ./tests/api-recovery-smoke.php
+No syntax errors detected in ./tests/promotion-review-smoke.php
+No syntax errors detected in ./tests/status-field-smoke.php
+No syntax errors detected in ./tests/load-smoke.php
+No syntax errors detected in ./tests/closure-smoke.php
+No syntax errors detected in ./tests/promo-reconcile-smoke.php
+No syntax errors detected in ./tests/promotion-daily-smoke.php
+No syntax errors detected in ./tests/start-day-smoke.php
+No syntax errors detected in ./tests/release-admin-smoke.php
+No syntax errors detected in ./tests/daily-commercial-smoke.php
+No syntax errors detected in ./tests/promotion-general-smoke.php
+No syntax errors detected in ./tests/draft-tax-smoke.php
+No syntax errors detected in ./tests/draft-media-smoke.php
+No syntax errors detected in ./tests/promotion-cheapest-smoke.php
+No syntax errors detected in ./tests/promotion-adapter-smoke.php
+No syntax errors detected in ./tests/commercial-explorer-smoke.php
+No syntax errors detected in ./tests/smoke.php
+No syntax errors detected in ./tests/promotion-lifecycle-smoke.php
+No syntax errors detected in ./tests/alerts-smoke.php
+No syntax errors detected in ./tests/business-116-smoke.php
+No syntax errors detected in ./tests/media-hash-smoke.php
+No syntax errors detected in ./tests/promotion-admin-access-smoke.php
+No syntax errors detected in ./tests/commercial-date-smoke.php
+No syntax errors detected in ./compuciber-deltron-sync.php
+
+=== tests/alerts-smoke.php ===
+OK: Success sends no alert
+OK: Failure invokes mail without response body
+OK: One per type per day
+OK: Other type independently allowed
+OK: Next day and mail return failure recorded
+OK: Disabled alerts do not send
+
+=== tests/api-recovery-smoke.php ===
+OK: start_day: 401, renovacion unica, 200, cuotas y limpieza
+OK: start_day: segundo 401 detiene peticiones
+OK: start_day: HTTP 403 no renueva token
+OK: start_day: HTTP 429 no renueva token
+OK: start_day: 429 respeta 48 horas de espera
+OK: start_day: HTTP 500 no renueva token
+OK: catalog: 401, renovacion unica, 200, cuotas y limpieza
+OK: catalog: segundo 401 detiene peticiones
+OK: catalog: HTTP 403 no renueva token
+OK: catalog: HTTP 429 no renueva token
+OK: catalog: 429 respeta 48 horas de espera
+OK: catalog: HTTP 500 no renueva token
+OK: catalog_sku: 401, renovacion unica, 200, cuotas y limpieza
+OK: catalog_sku: segundo 401 detiene peticiones
+OK: catalog_sku: HTTP 403 no renueva token
+OK: catalog_sku: HTTP 429 no renueva token
+OK: catalog_sku: 429 respeta 48 horas de espera
+OK: catalog_sku: HTTP 500 no renueva token
+OK: start_day: rejects 404 and releases transport
+OK: start_day: rejects 422 and releases transport
+OK: start_day: rejects timeout and releases transport
+OK: start_day: rejects truncated JSON and releases transport
+OK: catalog: rejects 404 and releases transport
+OK: catalog: rejects 422 and releases transport
+OK: catalog: rejects timeout and releases transport
+OK: catalog: rejects truncated JSON and releases transport
+OK: catalog_sku: rejects 404 and releases transport
+OK: catalog_sku: rejects 422 and releases transport
+OK: catalog_sku: rejects timeout and releases transport
+OK: catalog_sku: rejects truncated JSON and releases transport
+OK: 401 con cuota agotada impide renovacion y repeticion
+OK: Retry-After: espera correcta de 300 segundos
+OK: Retry-After: espera correcta de 172800 segundos
+OK: Retry-After: espera correcta de 60 segundos
+OK: Retry-After: espera correcta de 3600 segundos
+OK: Retry-After: espera correcta de 3600 segundos
+OK: Retry-After: espera correcta de 7200 segundos
+OK: 429 no acorta bloqueo existente
+OK: Excepcion de catalogo libera mutex y archivo temporal
+OK: Excepcion de autenticacion libera mutex
+OK: Cuota configurable cero bloquea solicitud real simulada
+OK: Cuota efectiva se aplica al guard real
+PRUEBAS DE AUTENTICACION Y CUOTAS CORRECTAS
+
+=== tests/business-116-smoke.php ===
+OK: Three Lima warehouses; total reserve once; province excluded
+OK: More than twenty accepted conservatively
+OK: Cap lower bound at 20, never invent 20 if reported lower is smaller
+OK: Missing warehouse not zero
+OK: Duplicate warehouse rejected
+OK: Campaign capacity uses per-warehouse intersection, not cross-warehouse transfer
+OK: Reserve never yields negative inventory
+OK: Live promotional stock shares combined policy
+OK: Explicit free gift on purchase of one main item
+OK: Paid extra is not free gift
+OK: Same SKU bonus not individual gift
+OK: Quantity offer excluded even with gift
+OK: Explorer matches live stock and gift rule
+OK: Round up net to whole soles for both regular and discounted prices
+
+=== tests/closure-smoke.php ===
+PASS closure: pause/resume, no replay, draft checkpoints and limits, disabled authorization gate
+
+=== tests/commercial-date-smoke.php ===
+OK: UTC adelantado no autoriza el corte
+OK: La misma captura se acepta a medianoche de Lima
+OK: El horario nocturno acepta el corte vigente
+OK: La fecha local actual sigue siendo elegible
+OK: La fecha local anterior deja de ser vigente
+OK: Rechaza fecha incorrecta: 2026-12-08
+OK: Rechaza fecha incorrecta: 2026-02-30
+OK: Rechaza fecha incorrecta: 2026-12-7
+OK: Rechaza fecha incorrecta: 
+OK: Rechaza antigüedad excesiva
+OK: Rechaza fecha de almacenamiento futura
+OK: El ensayo no se convierte en comercial por sí solo
+
+=== tests/commercial-explorer-smoke.php ===
+OK: Exact selected warehouse
+OK: Approximate warehouse remains lower bound
+OK: Missing warehouse is not zero
+OK: Duplicate warehouse rejected
+OK: Description hint never confirms type
+OK: Volume with matching prices is still excluded
+OK: Volume campaign displays real numeric comparison without authorization
+OK: Individual exact stock after reserve is local candidate only
+OK: Same ID conflicting cost remains blocked
+OK: Cached detail from another SKU ignored
+OK: Zero promotional stock excludes campaign
+OK: Combined filters
+OK: Filters exclude nonmatching rows
+OK: Unknown quantity not coerced to zero
+OK: Shortlist hides volume hints only when selected
+OK: Server-side search finds last record beyond first 100, does not call API
+
+=== tests/commercial-policy-smoke.php ===
+OK: Cálculo anterior preservado
+OK: Utilidad fija por unidad
+OK: Comisión, mínimo y redondeo
+OK: Utilidad por marca efectiva
+OK: Prioridad producto
+OK: Comisión inválida bloqueada
+OK: Resolver marca de WooCommerce
+OK: Categoría prevalece sobre marca
+OK: Producto prevalece sobre categoría
+OK: Cuota efectiva aplicada al simulador
+OK: Cero deshabilita endpoint
+OK: Validación de cuotas completas
+OK: Cuota inválida conserva configuración
+OK: Datos antiguos bloquean compra opcional
+OK: Ausente del catálogo bloquea compra opcional
+OK: Producto vigente mantiene disponibilidad
+OK: Origen ajeno o no verificado no se toca
+OK: Política conservar no cambia compra
+OK: Borradores automáticos desactivados por defecto
+OK: Una tanda diaria autorizada, límite diez
+OK: Protección parámetros puntuales
+PRUEBAS DE POLÍTICAS COMERCIALES CORRECTAS
+
+=== tests/daily-commercial-smoke.php ===
+OK: Pausa impide la descarga y conserva trabajo pendiente
+OK: Bloqueo fuera del gancho diario
+OK: Reutiliza ambas capturas y libera bloqueos
+OK: Descarga comercial simulada y registro de nueva captura
+OK: Segunda ejecucion reutiliza la nueva captura
+OK: Fallo comercial impide escrituras y repeticion inmediata
+OK: Fecha incorrecta impide activar
+OK: Catalogo pendiente no se reemplaza
+OK: Un intento automatico de catalogo por dia
+OK: Fallo de red programa primer reintento a 5 minutos
+OK: Reintento anticipado no consulta ni consume autorizacion
+OK: Error transitorio programa segundo reintento a 10 minutos
+OK: Reintento ya consumido no se ejecuta otra vez
+OK: Maximo tres intentos totales, sin activar datos tras fallos
+OK: No permite cuarto intento ni repetir tarea agotada
+OK: Reintento exitoso activa una captura y no programa otro
+OK: Sin reintento automatico para start_day_http_401
+OK: Sin reintento automatico para start_day_http_403
+OK: Sin reintento automatico para start_day_http_429
+OK: Sin reintento automatico para start_day_json
+OK: Cuota agotada impide programar reintento
+OK: Cuota agotada antes de ejecutar impide consulta
+OK: Reintento de otra fecha rechazado
+OK: Pausa impide ejecutar reintento pendiente
+OK: Fallo de programacion elimina autorizacion y registra error
+OK: Catalogo: fallo temporal conserva captura anterior
+OK: Catalogo: reintento anticipado bloqueado
+OK: Catalogo: recuperacion correcta sin repetir descarga comercial
+OK: Catalogo: reintento duplicado bloqueado
+OK: No se programa reintento que cruza medianoche de Lima
+PRUEBAS DEL PROGRAMADOR Y REINTENTOS CORRECTAS
+
+=== tests/draft-media-smoke.php ===
+OK: Motor real alcanza SQL y procesa 25 candidatos (solicitados 25; automatico 0)
+OK: Motor real alcanza SQL y procesa 50 candidatos (solicitados 50; automatico 0)
+OK: Motor real alcanza SQL y procesa 50 candidatos (solicitados 100; automatico 0)
+OK: Motor real alcanza SQL y procesa 10 candidatos (solicitados 50; automatico 1)
+OK: Captura incompatible bloqueada antes de consultar cola
+OK: Captura incompatible bloqueada antes de consultar cola
+OK: Captura incompatible bloqueada antes de consultar cola
+OK: Captura incompatible bloqueada antes de consultar cola
+OK: Sin permisos no crea borradores
+OK: Prioriza foto de listado
+OK: Galeria elimina principal, duplicados y URL no autorizada
+OK: Recupera principal marcada del carrusel
+OK: Recupera primera foto valida sin marcador
+OK: Protege galeria manual, reordenada o eliminada
+OK: Reutiliza medios existentes y asigna principal y galeria
+OK: Repeticion idempotente sin nuevas escrituras
+OK: Conserva galeria editada manualmente
+OK: Conserva foto principal manual
+OK: Lote de imagenes excluye publicados
+OK: Respeta bloqueo de imagenes manual
+OK: Excluye productos ajenos
+OK: Publicado vinculado: reemplaza galeria propia con carrusel completo
+OK: Lote conserva cursor y contabiliza producto ya completo
+OK: Cursor recupera borrador anterior y separa capturas
+OK: Pausa bloquea imagenes automaticas
+OK: Automatizacion requiere opcion y ausencia de pausa
+OK: Pausa de descarga conserva principal y galeria pendiente
+OK: Limite de cinco fotos adicionales
+OK: Guardado multiple conserva equivalencias ajenas
+OK: Destino invalido bloquea todo el guardado
+OK: Cambio concurrente bloquea guardado multiple
+PRUEBAS DE LOTES, IMAGENES Y EQUIVALENCIAS CORRECTAS
+
+=== tests/draft-tax-smoke.php ===
+OK: Existing fiscal class accepted
+OK: Eligible hidden draft
+OK: New draft receives compatible class
+OK: Idempotent repeat
+OK: Custom class preserved
+OK: Existing price protected
+OK: Manual protection respected
+OK: Non-taxable product preserved
+OK: Published product excluded
+OK: External product excluded
+OK: Conflicting identity excluded
+OK: Missing tax class blocks change
+OK: Missing class leaves new draft unchanged
+OK: Incompatible fiscal policy blocks change
+
+=== tests/load-smoke.php ===
+ALL MODULES LOAD CORRECTLY (17 CRITICAL FUNCTIONS FOUND)
+
+=== tests/media-hash-smoke.php ===
+PASS media hash: unchanged content reused, changed bytes detected, budget preserves prior files
+
+=== tests/promo-reconcile-smoke.php ===
+OK: Real RAM example: unique numerical match and -3 USD same ID
+OK: No cross-campaign detail attribution
+OK: Multiple numerical matches
+OK: Duplicate ID including hash normalization
+OK: Truncated list
+OK: Invalid campaign amount
+OK: Absent general promotion
+OK: No matching price
+OK: No invented live detail
+OK: Combo more expensive than regular displays matching amounts, never authorized
+
+=== tests/promotion-adapter-smoke.php ===
+OK: Read real adapter interface with fixture
+OK: History available, live gate closed
+OK: Exact promotional coverage only
+OK: Manual sale protected
+OK: Manual inventory protection
+OK: Backorders not covered
+OK: Fractional stock not exact
+OK: Draft rejected
+OK: Pending link rejected
+OK: Duplicate link rejected
+OK: Unlinked SKU rejected
+OK: Actual writer remains unreachable
+
+=== tests/promotion-admin-access-smoke.php ===
+OK: Off by default in production
+OK: Legacy test grant does not authorize release
+OK: Explicit admin grant on production installation
+OK: Copied authorization cannot enable another domain
+OK: Another domain may independently authorize
+OK: Different WordPress installation denied
+OK: Different blog denied
+OK: Revocation blocks
+OK: Invalid grant denied
+OK: Explicit server veto respected
+
+=== tests/promotion-cheapest-smoke.php ===
+OK: Minimum eligible campaign
+OK: Quantity coverage before minimum
+OK: Regular cheaper than campaign
+OK: Combo excluded
+OK: Ambiguous cost held
+OK: Duplicate canonical ID held
+OK: First sale writes both Woo fields
+OK: Better offer preserves current commercial regular, not previous sale
+OK: Same campaign same terms idempotent
+OK: Weaker offer resets commercial reference
+OK: Withdrawal restores commercial base
+OK: Overnight restoration uses current regular
+OK: Old reference is not reused
+OK: Existing 20 percent threshold preserved
+OK: External price edit held
+OK: Manual protected price held
+OK: Normal products untouched
+OK: Shared backup/write/verify sequence accepts both fields
+OK: Category rule
+OK: Conflicting category terms held
+OK: Product override
+OK: Production defaults to closed
+
+=== tests/promotion-cost-policy-smoke.php ===
+OK Default provisional conservative policy
+OK Lenovo same ID resolves conservatively
+OK Higher detail also wins
+OK Large or missing discrepancy held
+OK Strict remains available
+OK Equal allowed in strict
+OK Invalid policy fails closed
+OK General price must be explained by current campaign evidence
+OK Resolve cost per ID, then choose lowest eligible
+OK Cheaper campaign cannot exceed stock quota
+OK Explorer retains raw discrepancy but shows candidate under policy
+OK Bundle text hint: PROMO(3+1) POR LA COMPRA
+OK Bundle text hint: PROMO(4+1)
+OK Bundle text hint: PROMO(9+1)
+OK Discovery defaults disabled
+OK Only discovered SKU in persisted queue allowed
+OK Revocation immediate
+OK Discovery scans approved published records, excludes volume/protection/no stock
+OK No duplication of explicit SKU
+OK Discovery respects pause
+OK Automatic scope is no longer limited to ten products
+OK Explicit priorities do not cap discovery
+
+=== tests/promotion-daily-smoke.php ===
+OK: One matching catalog ID
+OK: No general promo
+OK: No matching price
+OK: Multiple campaigns even if one matches
+OK: Invalid catalog
+OK: Isolated candidate, limited to Lima day
+OK: Documented omitted fields accepted only in isolated terms
+OK: Explicit fiscal conflict held
+OK: Point mismatch held
+OK: Detail mismatch held
+OK: New capture held
+OK: Excess stock held
+OK: Manual offer held
+OK: Default live execution closed
+OK: Native expiry cleared, marker eligible for explicit cleanup
+OK: External sale never treated as expired
+
+=== tests/promotion-evidence-smoke.php ===
+OK: No sale and no ownership record
+OK: Existing manual sale preserved
+OK: Exact ownership record
+OK: Changed sale price
+OK: Changed date
+OK: Different SKU
+OK: Incomplete ownership
+OK: All prices match
+OK: Covered inventory and fiscal controls
+OK: Even reconciled evidence is disabled until Deltron confirms rules
+OK: Point price discrepancy
+OK: Unavailable point or stale detail not promoted to confirmed
+OK: Missing fiscal metadata
+OK: Two campaigns not selected
+OK: Excess inventory not eligible
+
+=== tests/promotion-executor-smoke.php ===
+OK: 15 cases
+OK: Apply with ownership and backup
+OK: Withdraw: Retirada por vencimiento confirmado
+OK: Withdraw: Retirada por stock cero confirmado
+OK: No write: Oferta propia vigente
+OK: No write: Oferta manual
+OK: No write: Edición externa
+OK: No write: Diferencia de precios
+OK: No write: Campañas múltiples
+OK: No write: Stock local supera cuota promocional
+OK: No write: Contrato no confirmado
+OK: No write: Sin autorización
+OK: No write: Copia previa fallida
+OK: No write: Cambio concurrente antes de escribir
+OK: No write: Respuesta API no verificable
+OK: Uncertain save not replayed
+OK: Real writer blocked without explicit authorization
+OK: Owned offer with insufficient stock coverage cannot be confirmed unchanged
+
+=== tests/promotion-general-smoke.php ===
+OK: Global list includes all rows beyond diagnostic sample
+OK: Multiple campaign membership order independent
+OK: Missing campaign blocks selection
+OK: No campaign distinguished from mismatch
+OK: Duplicate canonical campaign rejects global index
+OK: Malformed row rejects global index
+OK: Error response not interpreted as no offers
+OK: Valid empty result remains empty
+OK: Cache scoped to daily capture
+OK: Deferred quota_limit
+OK: Deferred quota_busy
+OK: Deferred quota_cooldown
+OK: Deferred promo_http_429
+OK: Deferred point_http_429
+OK: Invalid commercial evidence remains held
+
+=== tests/promotion-lifecycle-smoke.php ===
+OK: 21 scenarios
+OK: Oferta individual conciliada
+OK: Oferta propia sin cambios
+OK: Oferta propia vencida
+OK: Oferta propia desaparecida
+OK: Oferta propia sin stock
+OK: Oferta propia con precios contradictorios
+OK: Dos promociones para el mismo SKU
+OK: Oferta manual existente
+OK: Oferta propia editada manualmente
+OK: Proteccion manual activa
+OK: Captura no vigente
+OK: Stock aproximado o desconocido
+OK: Reglas Deltron sin confirmar
+OK: Promocion de varias unidades
+OK: Oferta propia con condiciones cambiadas
+OK: Producto sin aprobacion
+OK: Oferta propia con captura no vigente
+OK: Oferta propia con fallo de API
+OK: Oferta propia con estado desconocido
+OK: Oferta propia con stock aproximado
+OK: Oferta propia con reglas sin confirmar
+OK: Missing evidence fails closed
+OK: Unverified ownership does not withdraw
+
+=== tests/promotion-review-smoke.php ===
+OK: Estructura individual documentada
+OK: Cantidad superior a uno
+OK: Varios articulos
+OK: Muestra truncada
+OK: Tipo desconocido
+OK: SKU distinto
+OK: Precio unitario no coincide
+OK: Diferencia comercial real
+OK: Fecha posterior
+OK: Fecha exacta de vencimiento
+OK: Fecha imposible
+OK: Minimo entre stock normal y promocional menos reserva, por ID
+OK: Stock promocional cero
+OK: Cantidad aproximada no se convierte en exacta
+OK: Almacen duplicado
+OK: No hay politica autorizada
+OK: Filtro SKU usa solo una consulta
+OK: Filtro inseguro sin consulta
+OK: Filtro con respuesta de otro SKU rechazada
+OK: Filtro sin coincidencias valido
+OK: Captura de ensayo nunca autoriza y conserva discrepancia
+OK: Lectura de promociones guardadas por SKU
+OK: Simulacion usa calculador existente y distingue ausencia de vinculo
+OK: Vista de revision conserva las advertencias
+PRUEBAS DE EVALUACION DE PROMOCIONES CORRECTAS
+
+=== tests/promotions-smoke.php ===
+OK: Clasificacion: 80
+OK: Clasificacion: NULL
+OK: Clasificacion: 0
+OK: Clasificacion: 100
+OK: Clasificacion: 120
+OK: Clasificacion: 'abc'
+OK: Clasificacion: INF
+OK: Clasificacion: 10
+OK: Revision paginada, conteos y limite de ejemplos
+OK: Captura incompleta rechazada
+OK: SKU inconsistente rechazado
+OK: Captura no habilitada rechazada
+OK: Listado real simulado y estructura sin valores
+OK: Detalle y renovacion unica de token
+OK: Segundo 401 detiene consulta
+OK: Cuota bloquea segundo intento
+OK: HTTP 429 sin reintento
+OK: JSON invalido rechazado
+OK: ID invalido sin consulta
+OK: Permiso requerido
+OK: Muestra de IDs distintos sin campos sensibles
+OK: Detalle conserva solo estructura
+OK: Estado no exitoso no aporta IDs autorizables
+OK: Consulta puntual simulada protegida
+OK: No envia codigo_cliente
+OK: Consulta puntual renueva token una sola vez
+OK: Valores privados: result
+OK: Valores privados: result.items[0]
+OK: Metadatos ausentes no inventados
+OK: Respuesta no verificable retenida
+OK: Respuesta no verificable retenida
+OK: Respuesta no verificable retenida
+OK: Respuesta no verificable retenida
+OK: Respuesta no verificable retenida
+OK: Moneda distinta bloquea comparación
+OK: Promoción ausente conserva null
+OK: Precio puntual solo admite sku documentado
+OK: Stock conserva diagnóstico estructural
+OK: Estado e ID con espacios conservados
+OK: ID enviado con codificacion de URL
+OK: ID incompatible visible solo para diagnostico
+OK: Ruta separada bloqueada
+OK: IDs reales Deltron conservados y muestra sin duplicados
+OK: Detalle codifica el numeral sin convertirlo en fragmento
+OK: ID inseguro rechazado sin consulta: '#'
+OK: ID inseguro rechazado sin consulta: '##ABC'
+OK: ID inseguro rechazado sin consulta: 'ABC#DEF'
+OK: ID inseguro rechazado sin consulta: '#../bad'
+OK: ID inseguro rechazado sin consulta: '#A/B'
+OK: ID inseguro rechazado sin consulta: '#A?B'
+OK: ID inseguro rechazado sin consulta: '%23ABC'
+OK: ID inseguro rechazado sin consulta: '#ABC
+'
+OK: ID inseguro rechazado sin consulta: '#AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'
+OK: Detalle comercial controlado conserva valores y omite secretos
+OK: ID de respuesta distinto bloqueado
+OK: Estado no exitoso bloqueado
+OK: Tipos incompatibles y limites de muestra
+PRUEBAS DE PROMOCIONES CORRECTAS
+
+=== tests/release-admin-smoke.php ===
+OK: Fresh install off
+OK: Capability required
+OK: CSRF nonce required
+OK: Explicit confirmation required
+OK: Queue denied before grant
+OK: Portable local grant saved
+OK: Queue confirmation required
+OK: Automatic discovery saved
+OK: Revocation clears automatic authorization
+
+=== tests/start-day-smoke.php ===
+OK: Acepta estructura valida
+OK: Rechaza respuesta no exitosa
+OK: Rechaza SKU duplicado
+OK: Rechaza precio negativo
+OK: Rechaza promocion invalida
+OK: Rechaza inventario mal formado
+OK: Modo comercial rechaza precio nulo
+OK: Diagnostico conserva precio nulo sin convertirlo en cero
+OK: Diagnostico detecta precio negativo
+OK: Diagnostico mantiene bloqueo de SKU duplicados
+OK: Detecta duplicados sin distinguir mayusculas
+OK: Diagnostico rechaza respuestas fallidas
+OK: Excluye registros comerciales con precios nulos o cero
+OK: Rechaza captura sin registros comerciales elegibles
+
+PRUEBAS LOCALES CORRECTAS
+
+=== tests/status-field-smoke.php ===
+OK: Valor F
+OK: Valor ACTIVO
+OK: Sin estado
+OK: Sin SKU
+OK: Sin nombre
+OK: JSON sin reinterpretar
+OK: limites de lotes manuales y automaticos
+
+=== tests/smoke.php ===
+OK: Catálogo completo valido
+OK: Bloquea respuesta completa truncada
+OK: Pagina parcial valida en modo paginado
+OK: Bloquea offset incorrecto
+OK: Bloquea SKU duplicado
+OK: Bloquea moneda inesperada
+OK: Bloqueo de cuota en ventana 4h
+OK: Permite consulta dentro de ambas cuotas
+OK: Precio USD/PEN mas margen e IGV
+OK: Alerta de incremento de precio
+OK: No importa imagen blanco.jpg
+OK: Rechaza imagen de host ajeno
+OK: Permite host real de imagenes Deltron por HTTPS
+OK: Rechaza imagen no permitida: http://imagenes.deltron.com.pe/photo.jpg
+OK: Rechaza imagen no permitida: https://imagenes.deltron.com.pe.evil.example/photo.jpg
+OK: Rechaza imagen no permitida: https://imagenes.deltron.com.pe@evil.example/photo.jpg
+OK: Rechaza imagen no permitida: https://imagenes.deltron.com.pe:8443/photo.jpg
+OK: Rechaza imagen no permitida: https://imagenes.deltron.com.pe/photo.svg
+OK: Rechaza imagen no permitida: https://imagenes.deltron.com.pe/images/productos/items/blanco.jpg
+ALL OFFLINE CHECKS PASSED
+PHP archivos: 90
+Scripts de prueba: 28
+JavaScript: 3
+RESULTADO: todos los scripts y controles de sintaxis completados (exit 0).

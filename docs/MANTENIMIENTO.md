@@ -1,0 +1,9 @@
+# Mantenimiento
+
+Diariamente: verificar captura comercial vigente, último éxito, ausencia de capturas pendientes, cola de ofertas, errores, avisos y stock referencial. Revisar candidatos retenidos y precio inusual; no descargar todo nuevamente para buscar un producto. Consultar datos comerciales locales y Explorador, que no consumen API. Verificar que no se publique un borrador sin revisión.
+
+Periódicamente: confirmar límites y vigencia de credenciales con portal Deltron, IP de salida, cron de servidor, espacio de BD y medios, PHP/OpenSSL, WooCommerce y compatibilidad de tema. Actualizar TC y fuente, márgenes, términos y política de disponibilidad. Revisar logs resumidos y evitar acumular copias sin política de retención autorizada. No borrar tablas, historial, opciones o medios en masa. Mantener respaldo probado y registro de cambios. No usar plugin en producción si la fiscalidad o la identidad no son verificables.
+
+Si falla un endpoint, revisar HTTP y cooldown, no reintentar en bucle ni elevar cuota local por encima del proveedor. Si un precio queda retenido, comprobar datos, margen y variación; aprobar solo regular mediante el flujo explícito. Si una oferta queda retenida, revisar campaña, tolerancia, stock y vigencia; no desactivar controles globalmente. Si falla una tarea, comprobar cron y recuperación antes de forzarla; no reiniciar cursor de imágenes salvo revisión autorizada. Si falla el aviso, revisar correo del administrador, registro de envío y configuración SMTP, sin exponer secretos.
+
+Para desarrollo: crear rama, ejecutar pruebas, revisar diffs de PHP/JS, actualizar CHANGELOG y manual, empaquetar la carpeta raíz sin `.git`/secretos/volcados, probar instalación de staging y preparar rollback. Los identificadores del registro y metadatos son contrato interno; no renombrarlos sin migración explícita. No confundir prueba automatizada con validación de hosting. Revisar el contrato API al cambiar versión del proveedor.

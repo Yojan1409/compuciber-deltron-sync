@@ -1,0 +1,22 @@
+# No environment, credentials or generated runtime data
+.env
+.env.*
+!.env.example
+wp-config.php
+*.sql
+*.sql.gz
+*.log
+*.zip
+*.tar.gz
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+vendor/
+coverage/
+.cache/

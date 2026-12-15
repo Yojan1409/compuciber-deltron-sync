@@ -1,0 +1,48 @@
+<?php
+if (PHP_SAPI!=='cli') exit;
+define('ABSPATH',__DIR__);
+function add_action(){} function add_filter(){}
+require dirname(__DIR__).'/includes/api/promotions.php';
+require dirname(__DIR__).'/includes/pricing/price-guard.php';
+require dirname(__DIR__).'/includes/pricing/promotion-lifecycle.php';
+require dirname(__DIR__).'/includes/pricing/promotion-evidence.php';
+require dirname(__DIR__).'/includes/pricing/promotion-executor.php';
+require dirname(__DIR__).'/includes/pricing/promotion-cheapest.php';
+require dirname(__DIR__).'/includes/admin/category-terms.php';
+function check111($x,$label){if(!$x){fwrite(STDERR,"FAIL: $label\n");exit(1);}echo "OK: $label\n";}
+$now=1796900000;
+$c=['product_id'=>7,'sku'=>'TEST1','regular'=>'1000.00','sale'=>'','active'=>'1000.00','from'=>null,'to'=>null,'stock'=>2,'manage_stock'=>true,'backorders'=>'no','manual_price'=>false,'manual_stock'=>false,'ownership'=>'','prior_offer'=>''];
+$a=['id'=>'#P1','status'=>'verified','price'=>90,'quantity'=>2]; $b=['id'=>'#P2','status'=>'verified','price'=>85,'quantity'=>3];
+check111(ccds_cheapest_campaign(100,[$a,$b],$c)['campaign']['id']==='#P2','Minimum eligible campaign');
+check111(ccds_cheapest_campaign(100,[$a,array_replace($b,['quantity'=>1])],$c)['campaign']['id']==='#P1','Quantity coverage before minimum');
+check111(ccds_cheapest_campaign(100,[array_replace($a,['price'=>105])],$c)['state']==='regular','Regular cheaper than campaign');
+check111(ccds_cheapest_campaign(100,[array_replace($a,['status'=>'ineligible'])],$c)['state']==='regular','Combo excluded');
+check111(ccds_cheapest_campaign(100,[$a,array_replace($b,['status'=>'conflict'])],$c)['state']==='hold','Ambiguous cost held');
+check111(ccds_cheapest_campaign(100,[$a,array_replace($b,['id'=>'P1'])],$c)['state']==='hold','Duplicate canonical ID held');
+$p=ccds_cheapest_price_fields($c,1000,900,20,$now,'#P1',$now+3600);
+check111($p['action']==='apply' && $p['after']['regular']==='1000.00' && $p['after']['sale']==='900.00','First sale writes both Woo fields');
+$owned=array_replace($c,$p['after']);
+$next=ccds_cheapest_price_fields($owned,1000,850,20,$now,'#P2',$now+7200);
+check111($next['action']==='apply' && $next['after']['regular']==='1000.00' && $next['after']['sale']==='850.00' && $next['after']['ownership']['base_regular']==='1000.00','Better offer preserves current commercial regular, not previous sale');
+$improved=array_replace($owned,$next['after']);
+$same=ccds_cheapest_price_fields($improved,1000,850,20,$now,'#P2',$now+7200);
+check111($same['action']==='hold','Same campaign same terms idempotent');
+$higher=ccds_cheapest_price_fields($improved,1000,920,20,$now,'#P3',$now+7200);
+check111($higher['action']==='apply' && $higher['after']['regular']==='1000.00' && $higher['after']['sale']==='920.00','Weaker offer resets commercial reference');
+$end=ccds_cheapest_price_fields($improved,1000,null,20,$now);
+check111($end['action']==='withdraw' && $end['after']['regular']==='1000.00' && $end['after']['sale']==='','Withdrawal restores commercial base');
+$afterexpiry=array_replace($c,['prior_offer'=>['sale'=>'900.00','base'=>'1000.00','expired_at'=>$now-3600]]);
+check111(ccds_cheapest_price_fields($afterexpiry,1000,850,20,$now,'#P2',$now+3600)['after']['regular']==='1000.00','Overnight restoration uses current regular');
+$afterexpiry['prior_offer']['expired_at']=$now-90000;
+check111(ccds_cheapest_price_fields($afterexpiry,1000,850,20,$now,'#P2',$now+3600)['after']['regular']==='1000.00','Old reference is not reused');
+check111(ccds_cheapest_price_fields($owned,1000,800,20,$now,'#P2',$now+3600)['action']==='hold','Existing 20 percent threshold preserved');
+check111(ccds_cheapest_price_fields(array_replace($owned,['sale'=>'899.00']),1000,850,20,$now,'#P2',$now+3600)['action']==='hold','External price edit held');
+check111(ccds_cheapest_price_fields(array_replace($c,['manual_price'=>true]),1000,900,20,$now,'#P1',$now+3600)['action']==='hold','Manual protected price held');
+check111(ccds_cheapest_price_fields($c,1000,null,20,$now)['action']==='hold','Normal products untouched');
+$memory=$owned; $result=ccds_promo_execute_intent($next,$owned,function()use(&$memory){return $memory;},function(){return true;},function($after)use(&$memory){$memory=array_replace($memory,$after);return true;});
+check111($result['status']==='confirmed' && $memory['regular']==='1000.00','Shared backup/write/verify sequence accepts both fields');
+$r=['months'=>'12','text'=>'Texto']; $s=['months'=>'36','text'=>'Otro'];
+check111(ccds_terms_resolve([1],[1=>$r])===$r,'Category rule');
+check111(ccds_terms_resolve([1,2],[1=>$r,2=>$s])===null,'Conflicting category terms held');
+check111(ccds_terms_resolve([1,2],[1=>$r,2=>$s],$s)===$s,'Product override');
+check111(!ccds_promo_live_execution_available(),'Production defaults to closed');

@@ -19,7 +19,8 @@ add_action('admin_head', function () {
         #toplevel_page_compuciber-deltron-sync .wp-submenu li:has(> a[href*="page=ccds-catalog-audit"]),
         #toplevel_page_compuciber-deltron-sync .wp-submenu li:has(> a[href*="page=ccds-batch-planner"]),
         #toplevel_page_compuciber-deltron-sync .wp-submenu li:has(> a[href*="page=ccds-quota-preview"]),
-        #toplevel_page_compuciber-deltron-sync .wp-submenu li:has(> a[href*="page=ccds-fiscal-scenarios"]) {
+        #toplevel_page_compuciber-deltron-sync .wp-submenu li:has(> a[href*="page=ccds-fiscal-scenarios"]),
+        #toplevel_page_compuciber-deltron-sync .wp-submenu li:has(> a[href*="page=ccds-help"]) {
             display: none !important;
         }
     </style>
@@ -46,6 +47,9 @@ function ccds_tools_render() {
             array('ccds-catalog-audit','Vista previa de importación','SKU, coincidencias y duplicados'),
             array('ccds-batch-planner','Planificador de lotes','Organizar el procesamiento local')
         ),
+        'Ayuda y documentación'=>array(
+            array('ccds-help','Centro de ayuda y documentación','Guía de instalación, manual y preguntas frecuentes')
+        ),
         'API y mantenimiento'=>array(
             array('ccds-quota-preview','Simulador de cuotas','Evaluar los límites hipotéticos por endpoint'),
             array('ccds-diagnostics','Diagnóstico','Comprobar módulos y tablas'),
@@ -56,7 +60,7 @@ function ccds_tools_render() {
     <div class="wrap ccds-wrap"><header class="ccds-page-header"><div><p class="ccds-eyebrow">CENTRO DE HERRAMIENTAS</p><h1>Herramientas y simuladores</h1><p>Las pantallas originales siguen disponibles, organizadas por tarea. Nada se elimina del plugin.</p></div></header>
     <?php foreach($categories as $title=>$entries): ?>
       <section class="ccds-panel"><div class="ccds-panel-title"><div><h2><?php echo esc_html($title); ?></h2></div></div><div class="ccds-link-grid">
-      <?php foreach($entries as $entry): ?><a class="ccds-nav-tile" href="<?php echo esc_url(add_query_arg('page',$entry[0],admin_url('admin.php'))); ?>"><span class="dashicons dashicons-admin-tools"></span><strong><?php echo esc_html($entry[1]); ?></strong><small><?php echo esc_html($entry[2]); ?></small></a><?php endforeach; ?>
+      <?php foreach($entries as $entry): ?><a class="ccds-nav-tile" href="<?php echo esc_url(add_query_arg('page',$entry[0],admin_url('admin.php'))); ?>"><span class="dashicons <?php echo $entry[0] === 'ccds-help' ? 'dashicons-book-alt' : 'dashicons-admin-tools'; ?>" aria-hidden="true"></span><strong><?php echo esc_html($entry[1]); ?></strong><small><?php echo esc_html($entry[2]); ?></small></a><?php endforeach; ?>
       </div></section>
     <?php endforeach; ?></div>
     <?php

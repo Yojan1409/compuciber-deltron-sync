@@ -1,6 +1,14 @@
 # Historial de versiones
 
-El historial registra versiones conservadas y etapas reconstruidas a partir de registros de desarrollo; los intervalos no simulan commits ni fechas faltantes. Los estados «piloto» y «producción bloqueada» de versiones previas son históricos y no describen 1.0.0.
+El historial registra versiones conservadas y etapas reconstruidas a partir de registros de desarrollo; los intervalos no simulan commits ni fechas faltantes. Los estados «piloto» y «producción bloqueada» de versiones previas son históricos y no describen las versiones 1.0.x.
+
+## 1.0.1 — Cambio 119 (2026-12-15)
+
+- Centro de ayuda y documentación accesible desde Herramientas: 13 etapas de puesta en marcha, 82 fichas del manual y 174 preguntas frecuentes basadas en el código, especificación y reglas comerciales.
+- Búsqueda local por conceptos, variantes y sin tildes; filtro por categoría, desplegables, diez artículos por página, estado sin resultados y enlaces internos a pantallas con rutas detalladas.
+- Indicaciones sobre instalación en varias webs, cuotas, compatibilidad fiscal, discrepancias promocionales, stock, imágenes, procesamiento, errores, recuperación y cron.
+- Módulo solo administrativo con capacidad de administrador, contenido local escapado y recursos propios. No añade endpoints, opciones, tablas, tareas, consultas a Deltron ni escrituras sobre WooCommerce. No cambia motores de 1.0.0 ni sus autorizaciones.
+- Pruebas JS y comprobaciones estáticas específicas; prueba PHP de render incluida para ejecución en un entorno PHP. Ver informe de alcance y pendientes de validación de esta versión.
 
 ## 1.0.0 — Cambio 118 (2026-12-14)
 

@@ -17,4 +17,15 @@ foreach ($test in Get-ChildItem $PSScriptRoot -Filter '*-smoke.php' -File) {
 }
 & $php (Join-Path $PSScriptRoot 'smoke.php')
 if ($LASTEXITCODE -ne 0) { throw 'Prueba smoke.php fallida' }
+$node = Get-Command node -ErrorAction SilentlyContinue
+if ($node) {
+    foreach ($js in Get-ChildItem (Join-Path $root 'assets/js') -Filter '*.js' -File) {
+        & $node.Source --check $js.FullName
+        if ($LASTEXITCODE -ne 0) { throw "Error de sintaxis JS: $($js.Name)" }
+    }
+    & $node.Source (Join-Path $PSScriptRoot 'help-search.test.js')
+    if ($LASTEXITCODE -ne 0) { throw 'Prueba de búsqueda de ayuda fallida.' }
+    & $node.Source (Join-Path $PSScriptRoot 'help-interaction.test.js')
+    if ($LASTEXITCODE -ne 0) { throw 'Prueba de navegación de ayuda fallida.' }
+} else { Write-Warning 'Node.js no disponible; pruebas JS omitidas.' }
 Write-Host 'TODAS LAS PRUEBAS LOCALES CORRECTAS' -ForegroundColor Green

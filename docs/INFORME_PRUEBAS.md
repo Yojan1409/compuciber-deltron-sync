@@ -55,3 +55,8 @@ Progreso observado 135/154, confirmado 148/154 y finalmente 154/154 por operador
 ## 6. Regresión automatizada de esta entrega
 
 Ejecutar `sh tests/run.sh` o PowerShell `tests/run.ps1` con PHP CLI y OpenSSL. El registro adjunto [RESULTADOS_CLI.txt](RESULTADOS_CLI.txt) contiene salida de sintaxis y pruebas ejecutadas. Se prueban respuestas HTTP controladas, validadores, cuotas/mutex, pausa/reanudación, límite de borradores, identidad, impuestos, medios, selección de campañas, propietario/guardado incierto, autorización por instalación y revocación, permisos y nonce, avisos de errores y limitación diaria. El código de pruebas usa dobles de WordPress/transporte/almacenamiento donde corresponde; no se realizan llamadas a Deltron. El resultado automatizado es una prueba realizada y aprobada, no una recepción efectiva de correo ni un ensayo de servidor productivo. Ver [ACEPTACION.md](ACEPTACION.md) para ocho criterios y pendientes de despliegue.
+
+
+## Addendum 1.0.1 (cambio 119)
+
+Se conservan las pruebas y evidencias anteriores para 1.0.0/0.2.56 sin atribuirlas a una nueva ejecución. La verificación de la extensión administrativa se documenta en [PRUEBAS_1.0.1.md](PRUEBAS_1.0.1.md). Los controles de aceptación de producción siguen vigentes.

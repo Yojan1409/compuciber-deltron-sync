@@ -1,5 +1,7 @@
 # Manual de administración
 
+Desde **Deltron Sync → Herramientas → Centro de ayuda y documentación** está disponible el manual interactivo ampliado (v1.0.1). Incluye rutas, descripción de controles, efectos, guía de arranque y preguntas frecuentes; no realiza operaciones ni consume cuota. Ver [centro de ayuda](CENTRO_AYUDA.md).
+
 ## Panel principal
 
 Deltron Sync muestra estado de conexión local, captura, vinculaciones, solicitudes al catálogo en 24 horas y salud (WooCommerce, tablas, SKU únicos, sincronización, captura comercial, próxima descarga). Consultar las tarjetas no llama a Deltron. El estado «Configurada» no prueba una autenticación nueva. Comprobar identidad de producto por ID/SKU permite verificar origen sin escribir. La pausa general suspende las tareas autorizadas; al reanudar se recupera el trabajo válido.

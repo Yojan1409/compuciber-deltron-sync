@@ -1,6 +1,6 @@
 # CompuCiber Deltron Sync
 
-**Versión 1.0.0 · Cambio 118** — integración independiente de Deltron Partner API v1.0.0 con WordPress y WooCommerce.
+**Versión 1.0.1 · Cambio 119** — integración independiente de Deltron Partner API v1.0.0 con WordPress y WooCommerce.
 
 Importa y conserva productos Deltron en borrador, sincroniza precio e inventario diario de productos aprobados y administra ofertas autorizadas. Solo lee la API del proveedor: no compra, no crea pedidos en Deltron, no altera DNS, hosting ni otras webs. Los productos propios y las ediciones manuales protegidas quedan fuera de las escrituras.
 
@@ -16,8 +16,11 @@ Requisitos: WordPress con WooCommerce activo, PHP compatible con el entorno (pru
 
 ## Documentación
 
+En WordPress: **Deltron Sync → Herramientas → Centro de ayuda y documentación**. Incluye 13 etapas de puesta en marcha, 82 fichas por funcionalidad y 174 preguntas frecuentes con búsqueda local, filtros, desplegables, paginación y rutas directas. Leer la ayuda no consume API ni ejecuta operaciones comerciales.
+
 - [Instalación y configuración](docs/INSTALACION.md)
 - [Manual de administración](docs/MANUAL_USUARIO.md)
+- [Centro de ayuda integrado](docs/CENTRO_AYUDA.md), [verificaciones de 1.0.1](docs/PRUEBAS_1.0.1.md)
 - [Guía técnica](docs/GUIA_TECNICA.md)
 - [Almacenamiento y mapeo](docs/BASE_DE_DATOS.md)
 - [Integración API](docs/INTEGRACION_API.md)
@@ -34,6 +37,6 @@ Requisitos: WordPress con WooCommerce activo, PHP compatible con el entorno (pru
 
 ## Estado de entrega
 
-El paquete contiene el código fuente y documentación de operación. La autorización de ofertas es portable y no requiere cambiar el dominio ni `wp-config.php`. Las pruebas automatizadas de esta entrega y las comprobaciones de integración de la versión 0.2.56 se identifican por separado en el informe. El despliegue final, la IPv4 de salida, cron sin tráfico y recepción efectiva de avisos deben confirmarse en el entorno de destino; la disponibilidad de Deltron y las cuotas de cuenta no son garantías del plugin. No se incluyen secretos ni conversaciones privadas. Los datos comerciales históricos del informe son evidencias de pruebas, no valores actuales.
+El paquete contiene el código fuente y documentación de operación. La autorización de ofertas es portable y no requiere cambiar el dominio ni `wp-config.php`. Las comprobaciones de integración de 0.2.56 y la regresión CLI de 1.0.0 se preservan en sus informes. Las verificaciones de esta extensión administrativa 1.0.1 tienen un [informe separado](docs/PRUEBAS_1.0.1.md); no constituyen una prueba nueva de WordPress, PHP ni del servidor. El despliegue final, la IPv4 de salida, cron sin tráfico y recepción efectiva de avisos deben confirmarse en el entorno de destino; la disponibilidad de Deltron y las cuotas de cuenta no son garantías del plugin. No se incluyen secretos ni conversaciones privadas. Los datos comerciales históricos del informe son evidencias de pruebas, no valores actuales.
 
 El stock del proveedor es referencial, y las condiciones y precio de adquisición se confirman al realizar el pedido. No hay instalación ni publicación automática en GitHub; el ZIP permite crear un repositorio con su contenido extraído. La titularidad y licencia de distribución deben decidirse por el propietario antes de publicar el código.

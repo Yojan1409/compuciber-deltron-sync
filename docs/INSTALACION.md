@@ -20,3 +20,8 @@ Antes de instalar, conservar un respaldo de base y archivos, incluida biblioteca
 ## Actualización desde 0.2.56
 
 Pausar tareas, realizar respaldo, esperar a que termine cualquier escritura y revisar ofertas propias activas. Para evitar bloqueo temporal de compra por autorización nueva, retirar de forma controlada las ofertas propias antes del cambio, o reautorizar inmediatamente en una ventana de mantenimiento. Instalar reemplazando archivos; no borrar tablas ni opciones. Se mantienen capturas, vínculos, cursores, historial, reglas y preferencias. La autorización temporal anterior no habilita la nueva versión: confirmar localmente en Términos y ofertas; revisar la selección automática y guardar. El antiguo ajuste comercial exclusivo de una tienda ya no se ejecuta: se conservan valores previamente guardados y se configuran manualmente los de una instalación nueva. No forzar nueva descarga si existe captura vigente. Comprobar el siguiente ciclo natural. Ver [rollback](ROLLBACK.md).
+
+
+## Actualización 1.0.0 → 1.0.1
+
+La versión 1.0.1 añade documentación administrativa sin cambios de esquemas ni reglas. Respaldar, pausar tareas y esperar operaciones en curso antes de reemplazar los archivos en la misma carpeta; conservar credenciales, vínculos, capturas, reglas, cursores y autorizaciones de la instalación. No desinstalar. Abrir Deltron Sync → Herramientas → Centro de ayuda y documentación; comprobar sus tres apartados, una búsqueda y un enlace de navegación. Reanudar una vez verificado el entorno. No se necesita forzar otra captura.

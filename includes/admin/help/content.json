@@ -1,0 +1,2325 @@
+{
+  "routes": {
+    "panel": [
+      "Deltron Sync → Panel principal",
+      "admin.php?page=compuciber-deltron-sync"
+    ],
+    "health": [
+      "Deltron Sync → Panel principal → Salud de la instalación",
+      "admin.php?page=compuciber-deltron-sync"
+    ],
+    "identity": [
+      "Deltron Sync → Panel principal → Comprobar identidad de producto",
+      "admin.php?page=compuciber-deltron-sync"
+    ],
+    "settings": [
+      "Deltron Sync → Configuracion → Parametros comerciales",
+      "admin.php?page=compuciber-deltron-settings"
+    ],
+    "policy": [
+      "Deltron Sync → Configuracion → Política de precio y utilidad",
+      "admin.php?page=compuciber-deltron-settings"
+    ],
+    "availability": [
+      "Deltron Sync → Configuracion → Disponibilidad y datos antiguos",
+      "admin.php?page=compuciber-deltron-settings"
+    ],
+    "pause": [
+      "Deltron Sync → Configuracion → Control de sincronizacion",
+      "admin.php?page=compuciber-deltron-settings"
+    ],
+    "system": [
+      "Deltron Sync → Configuracion → Estado del sistema",
+      "admin.php?page=compuciber-deltron-settings"
+    ],
+    "quotas": [
+      "Deltron Sync → Configuracion → Cuotas reales de API (límites locales)",
+      "admin.php?page=compuciber-deltron-settings"
+    ],
+    "cat": [
+      "Deltron Sync → Catalogo y lotes → Captura del catálogo",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "cathead": [
+      "Deltron Sync → Catalogo y lotes",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "categories": [
+      "Deltron Sync → Catalogo y lotes → Equivalencias de categorías → Gestionar equivalencias de categorías",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "brands": [
+      "Deltron Sync → Catalogo y lotes → Equivalencias de marcas → Agregar o actualizar equivalencia",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "cathealth": [
+      "Deltron Sync → Catalogo y lotes → Salud del catalogo y productos ausentes (solo lectura)",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "monitor": [
+      "Deltron Sync → Catalogo y lotes → Monitor de procesamiento y operaciones (solo lectura)",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "approval": [
+      "Deltron Sync → Catalogo y lotes → Configuración y aprobaciones",
+      "admin.php?page=ccds-catalog-manager#ccds-approval-panel"
+    ],
+    "fresh": [
+      "Deltron Sync → Catalogo y lotes → Configuración y aprobaciones → Vigencia de datos para la sincronización comercial",
+      "admin.php?page=ccds-catalog-manager#ccds-approval-panel"
+    ],
+    "prices": [
+      "Deltron Sync → Catalogo y lotes → Configuración y aprobaciones → Opciones de precio (solo productos vinculados y aprobados)",
+      "admin.php?page=ccds-catalog-manager#ccds-approval-panel"
+    ],
+    "stock": [
+      "Deltron Sync → Catalogo y lotes → Configuración y aprobaciones → Almacenes y reserva de seguridad (política activa)",
+      "admin.php?page=ccds-catalog-manager#ccds-approval-panel"
+    ],
+    "schedule": [
+      "Deltron Sync → Catalogo y lotes → Configuración y aprobaciones → Programación diaria de Deltron (desactivada por defecto)",
+      "admin.php?page=ccds-catalog-manager#ccds-approval-panel"
+    ],
+    "drafts": [
+      "Deltron Sync → Catalogo y lotes → Preparación de productos → Importar productos",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "retry": [
+      "Deltron Sync → Catalogo y lotes → Preparación de productos → Reevaluar candidatos retenidos",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "taxbatch": [
+      "Deltron Sync → Catalogo y lotes → Preparación de productos → Clase fiscal de borradores Deltron",
+      "admin.php?page=ccds-catalog-manager#ccds-fiscal-tools"
+    ],
+    "sync": [
+      "Deltron Sync → Catalogo y lotes → Preparación de productos → Actualizar productos aprobados",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "media": [
+      "Deltron Sync → Catalogo y lotes → Preparación de productos → Importar imágenes por lotes",
+      "admin.php?page=ccds-catalog-manager#ccds-media-tools"
+    ],
+    "catpreview": [
+      "Deltron Sync → Catalogo y lotes → Vista previa comercial (5 productos, solo lectura)",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "received": [
+      "Deltron Sync → Catalogo y lotes → Ver productos recibidos (página …)",
+      "admin.php?page=ccds-catalog-manager"
+    ],
+    "explorer": [
+      "Deltron Sync → Explorador comercial",
+      "admin.php?page=ccds-commercial-explorer"
+    ],
+    "explorerall": [
+      "Deltron Sync → Explorador comercial",
+      "admin.php?page=ccds-commercial-explorer&ex_scope=all"
+    ],
+    "credentials": [
+      "Deltron Sync → Conexion API → Conexión y acceso → Credenciales protegidas → Guardar o reemplazar credenciales",
+      "admin.php?page=ccds-api-connection#ccds-api-credentials"
+    ],
+    "auth": [
+      "Deltron Sync → Conexion API → Conexión y acceso → Prueba de autenticacion",
+      "admin.php?page=ccds-api-connection#ccds-api-authentication"
+    ],
+    "activation": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Activacion comercial diaria",
+      "admin.php?page=ccds-api-connection#ccds-api-activation"
+    ],
+    "preview": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Vista previa comercial diaria",
+      "admin.php?page=ccds-api-connection#ccds-daily-preview"
+    ],
+    "sku": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Consulta individual de Deltron",
+      "admin.php?page=ccds-api-connection"
+    ],
+    "point": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Consulta puntual de precio y stock → Diagnóstico de respuesta API (solo lectura)",
+      "admin.php?page=ccds-api-connection"
+    ],
+    "tests": [
+      "Deltron Sync → Conexion API → Diagnóstico y ensayos",
+      "admin.php?page=ccds-api-connection#ccds-api-tests"
+    ],
+    "initdiag": [
+      "Deltron Sync → Conexion API → Diagnóstico y ensayos → Diagnostico de inicio del dia",
+      "admin.php?page=ccds-api-connection#ccds-api-tests"
+    ],
+    "inittest": [
+      "Deltron Sync → Conexion API → Diagnóstico y ensayos → Guardar inicio del dia como prueba",
+      "admin.php?page=ccds-api-connection#ccds-api-save-test"
+    ],
+    "local": [
+      "Deltron Sync → Conexion API → Diagnóstico y ensayos → Consulta local de datos comerciales",
+      "admin.php?page=ccds-api-connection#ccds-api-tests"
+    ],
+    "testlookup": [
+      "Deltron Sync → Conexion API → Diagnóstico y ensayos → Consultar datos reales de ensayo",
+      "admin.php?page=ccds-api-connection#ccds-api-tests"
+    ],
+    "promos": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron",
+      "admin.php?page=ccds-api-connection"
+    ],
+    "promosaved": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron → Resumen de promociones guardadas",
+      "admin.php?page=ccds-api-connection"
+    ],
+    "reconcile": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron → Diagnóstico técnico: conciliación por SKU",
+      "admin.php?page=ccds-api-connection"
+    ],
+    "p_lifecycle": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron → Gestión segura de ofertas — ensayo local",
+      "admin.php?page=ccds-api-connection"
+    ],
+    "p_remote": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron → Consultar estructura de promociones en Deltron",
+      "admin.php?page=ccds-api-connection"
+    ],
+    "p_evidence": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron → Diagnóstico técnico: detalle y precio puntual",
+      "admin.php?page=ccds-api-connection#ccds-promo-evidence"
+    ],
+    "p_executor": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron → Diagnóstico técnico: simulación del ejecutor (sin escrituras)",
+      "admin.php?page=ccds-api-connection#ccds-promo-executor"
+    ],
+    "p_preflight": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron → Comprobar adaptador WooCommerce (solo lectura)",
+      "admin.php?page=ccds-api-connection#ccds-promo-woo-preflight"
+    ],
+    "p_daily": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Revision de promociones Deltron → Gestión de ofertas — referencia comercial diaria",
+      "admin.php?page=ccds-api-connection#ccds-promo-daily"
+    ],
+    "terms": [
+      "Deltron Sync → Términos y ofertas → Términos por categoría WooCommerce",
+      "admin.php?page=ccds-terms-offers"
+    ],
+    "p_policy": [
+      "Deltron Sync → Términos y ofertas → Política de costo de promociones",
+      "admin.php?page=ccds-terms-offers"
+    ],
+    "p_auth": [
+      "Deltron Sync → Términos y ofertas → Autorización de ofertas en esta instalación",
+      "admin.php?page=ccds-terms-offers"
+    ],
+    "p_auto": [
+      "Deltron Sync → Términos y ofertas → Gestión automática de ofertas",
+      "admin.php?page=ccds-terms-offers"
+    ],
+    "tools": [
+      "Deltron Sync → Herramientas",
+      "admin.php?page=ccds-tools"
+    ],
+    "sim": [
+      "Deltron Sync → Herramientas → Simulador de precios",
+      "admin.php?page=ccds-price-preview"
+    ],
+    "margin": [
+      "Deltron Sync → Herramientas → Reglas de margen",
+      "admin.php?page=ccds-margin-rules"
+    ],
+    "review": [
+      "Deltron Sync → Herramientas → Revisión de precios",
+      "admin.php?page=ccds-price-review"
+    ],
+    "fiscal": [
+      "Deltron Sync → Herramientas → Escenarios fiscales",
+      "admin.php?page=ccds-fiscal-scenarios"
+    ],
+    "audit": [
+      "Deltron Sync → Herramientas → Vista previa de importación",
+      "admin.php?page=ccds-catalog-audit"
+    ],
+    "planner": [
+      "Deltron Sync → Herramientas → Planificador de lotes",
+      "admin.php?page=ccds-batch-planner"
+    ],
+    "quotasim": [
+      "Deltron Sync → Herramientas → Simulador de cuotas",
+      "admin.php?page=ccds-quota-preview"
+    ],
+    "diagnostics": [
+      "Deltron Sync → Herramientas → Diagnóstico",
+      "admin.php?page=ccds-diagnostics"
+    ],
+    "history": [
+      "Deltron Sync → Herramientas → Historial de precios",
+      "admin.php?page=ccds-price-history"
+    ],
+    "plugins": [
+      "Plugins → Añadir plugin → Subir plugin",
+      "plugin-install.php"
+    ],
+    "products": [
+      "Productos → Todos los productos → Editar producto",
+      "edit.php?post_type=product"
+    ],
+    "product": [
+      "Productos → Todos los productos → Editar producto → Datos del producto → General",
+      "edit.php?post_type=product"
+    ],
+    "wc": [
+      "WooCommerce → Ajustes → General",
+      "admin.php?page=wc-settings&tab=general"
+    ],
+    "wctax": [
+      "WooCommerce → Ajustes → Impuesto",
+      "admin.php?page=wc-settings&tab=tax"
+    ],
+    "general": [
+      "Ajustes → Generales",
+      "options-general.php"
+    ],
+    "actions": [
+      "WooCommerce → Estado → Acciones programadas",
+      "admin.php?page=wc-status&tab=action-scheduler"
+    ],
+    "hosting": [
+      "Panel del hosting → tareas Cron de esta instalación (ruta según proveedor)",
+      ""
+    ],
+    "deltron": [
+      "Portal Deltron Partners → Credenciales API",
+      ""
+    ],
+    "storetest": [
+      "Deltron Sync → Conexion API → Diagnóstico y ensayos → Prueba local de almacenamiento comercial",
+      "admin.php?page=ccds-api-connection#ccds-api-store-test"
+    ],
+    "priceapprove": [
+      "Deltron Sync → Conexion API → Operaciones comerciales → Vista previa comercial diaria → Revisión de precio inusual",
+      "admin.php?page=ccds-api-connection#ccds-daily-preview"
+    ]
+  },
+  "guide": [
+    [
+      [
+        "plugins",
+        "diagnostics"
+      ],
+      "Preparar e instalar",
+      "Haz una copia de seguridad de archivos, base de datos y medios. Comprueba WordPress, WooCommerce activo, permisos de administrador, PHP compatible y salida HTTPS. Usa una copia de pruebas autorizada antes de producción. En Plugins, pulsa Añadir plugin, Subir plugin, elige el ZIP y activa. No borres versiones ni tablas al actualizar.\nNo instales otros sincronizadores sobre los mismos productos durante la comprobación.",
+      "Diagnóstico muestra módulos, tablas e índices disponibles; se puede abrir Deltron Sync."
+    ],
+    [
+      [
+        "general",
+        "wc",
+        "wctax",
+        "pause"
+      ],
+      "Definir moneda, impuestos y seguridad inicial",
+      "En Ajustes → Generales configura la zona horaria de Lima (o la zona acordada; el corte comercial se valida en Lima). En WooCommerce → Ajustes → General verifica moneda PEN y que la configuración fiscal esté habilitada y aprobada. En Impuesto revisa que los precios introducidos sean sin impuestos; crea o comprueba la clase IGV Deltron con la tasa correcta. No modifiques otras tasas sin autorización. En Configuracion deja marcada Mantener sincronizacion pausada y guarda.",
+      "La tienda tiene moneda y fiscalidad compatibles y no hay escrituras automáticas durante la preparación."
+    ],
+    [
+      [
+        "deltron",
+        "credentials",
+        "auth"
+      ],
+      "Conectar la cuenta Deltron",
+      "En Credenciales API del portal obtén API Key y API Secret y revisa las IPv4 de salida permitidas y las cuotas vigentes. El propietario ingresa ambas directamente en Guardar o reemplazar credenciales y pulsa Guardar credenciales. En Prueba de autenticacion pulsa Probar conexion una vez. Confirma la IP reportada y autorízala en Deltron si procede; hay hasta tres IP según especificación. Si falla 403, revisa permisos/IP con el administrador del hosting; no cambies DNS.",
+      "La autenticación está correcta; las claves y el token no aparecen en pantalla. Cada tienda necesita verificar su conexión real."
+    ],
+    [
+      [
+        "settings",
+        "policy",
+        "margin",
+        "sim"
+      ],
+      "Configurar precio de venta",
+      "Introduce TC USD/PEN, su fuente manual, tipo de utilidad general (porcentaje sobre costo o monto fijo), utilidad e IGV aprobado. En Política de precio y utilidad define comisiones, mínimo y redondeo. Pulsa Guardar configuracion. Si necesitas excepciones, usa Reglas de margen. Simula un costo en USD y Woo ID opcional antes de autorizar escrituras.\nEjemplo: USD100 × 3,75 = S/375; utilidad 20% = S/75; neto S/450; IGV 18% = S/81; total S/531, sin otras comisiones.",
+      "El simulador reproduce el cálculo aprobado. No suma IGV dos veces."
+    ],
+    [
+      [
+        "approval",
+        "fresh",
+        "prices",
+        "stock",
+        "quotas",
+        "availability"
+      ],
+      "Configurar límites y política de inventario",
+      "En Configuración y aprobaciones elige Completa (documentación Xpand). Configura vigencia (24 horas de referencia), umbral de revisión de precio, almacén o grupo y reserva. Por ejemplo Lima combinada y reserva 10, si corresponde. Mantén las escrituras automáticas desactivadas hasta aceptar las pruebas. Pulsa Guardar preferencias. En Configuracion revisa cuotas reales por endpoint con los límites de la cuenta; guarda límites por separado. Define Conservar datos y mostrar advertencia o Impedir compra hasta contar con datos válidos.",
+      "La política guardada coincide con el negocio y no permite saltarse la cuota real."
+    ],
+    [
+      [
+        "cat",
+        "schedule",
+        "health"
+      ],
+      "Obtener la captura diaria",
+      "Para la primera carga autorizada, decide la ventana de descarga. Si existe captura completa y vigente, úsala; no fuerces otra. La operación Iniciar nueva captura (consume API) está en Captura del catálogo; continúa una captura pendiente únicamente cuando el guard lo permita. La pausa bloquea descargas programadas y escrituras comerciales; la captura manual de administrador se puede iniciar sin levantar la pausa. Mantén desactivadas las escrituras no aprobadas.\nAlternativa: habilita la descarga programada a las 02:30 y aguarda el corte natural. El catálogo es distinto de inicio-día.",
+      "Catálogo completo validado y captura comercial del día; no hay descarga pendiente incompleta ni duplicada."
+    ],
+    [
+      [
+        "inittest",
+        "activation",
+        "preview"
+      ],
+      "Verificar datos comerciales",
+      "Si la captura comercial ya se activó mediante la programación diaria, no consultes inicio-día otra vez. Si se requiere comprobación inicial manual autorizada y hay cuota, Guardar inicio del dia como prueba almacena datos reales en test_real. En pausa, Activacion comercial diaria permite Validar y activar captura comercial solo si el guard la considera elegible y se confirma; no publica productos. En Vista previa comercial diaria usa Woo ID y SKU de un vinculado; pulsa Calcular vista previa diaria sin marcar Utilizar datos reales de ensayo para verificar la captura activa.",
+      "Fecha y vigencia correctas, datos reales activos separados de ensayos; sin escritura por la vista previa."
+    ],
+    [
+      [
+        "categories",
+        "brands",
+        "audit",
+        "drafts"
+      ],
+      "Mapear e importar una muestra de diez",
+      "Relaciona categorías y marcas de Deltron con taxonomías existentes, guarda y comprueba las equivalencias. En Vista previa de importación → Comprobar lote (maximo 10 SKU) pega diez códigos internos, uno por línea, y pulsa Analizar lote. Resuelve colisiones y categorías ambiguas. En Preparación de productos → Importar productos selecciona lote 10, confirma Crear borradores ocultos, sin precios ni stock comercial y pulsa Crear borradores revisables. Esta acción toma los candidatos elegibles del catálogo, no una selección arbitraria de SKU del simulador.",
+      "Registra los diez SKU/ID reales creados; comprueba que repetir el procesamiento no crea un segundo producto para el mismo SKU. Si alguno queda retenido, revisa el motivo."
+    ],
+    [
+      [
+        "received",
+        "taxbatch",
+        "media",
+        "products",
+        "identity"
+      ],
+      "Revisar los borradores y aprobar",
+      "Comprueba título, descripción, SKU, categoría, marca, foto/galería y clase fiscal. Clase fiscal de borradores Deltron permite Asignar IGV Deltron por lote a elegibles con confirmación. Importar imágenes por lotes permite procesar 5 o 10 con confirmación; conserva el cursor. En Productos edita únicamente los borradores aprobados, elige visibilidad y publica manualmente; verifica identidad y registro activo. No vincules por coincidencia de nombre.",
+      "Los borradores no aprobados siguen ocultos sin precio/stock comercial; los publicados tienen identidad Deltron validada."
+    ],
+    [
+      [
+        "prices",
+        "stock",
+        "sync",
+        "preview",
+        "product",
+        "history"
+      ],
+      "Probar actualización comercial",
+      "Autoriza precio y/o inventario según política, guarda preferencias, verifica que el estado permita la operación y que no haya un trabajo en curso. En Actualizar productos aprobados selecciona lote 5 o 10, confirma y pulsa Sincronizar lote aprobado. Compara un vinculado con la vista comercial, propia ficha, stock después de reserva e historial; comprueba además un producto ajeno sin cambios. Protege campos manuales cuando corresponda.",
+      "Precio neto, impuesto, stock y copia previa coherentes; el producto ajeno no cambia."
+    ],
+    [
+      [
+        "terms",
+        "p_policy",
+        "p_auth",
+        "p_auto"
+      ],
+      "Configurar condiciones y promociones",
+      "Crea garantías y condiciones por categoría si existen. Guarda el modo de discrepancias y tolerancia (5% ilustrativo, 0–20% admitido). Autoriza ofertas por instalación con Habilitar gestión de ofertas en esta instalación y su confirmación, Guarda autorización. Para automatizar, marca Buscar automáticamente todos los candidatos publicados y vinculados, confirma y pulsa Guardar automatización de ofertas. Los SKU prioritarios son opcionales y no limitan el descubrimiento.",
+      "Estado Gestión de ofertas habilitada y búsqueda guardada si se desea. No confundir casillas de confirmación vacías al recargar con ajustes desactivados."
+    ],
+    [
+      [
+        "schedule",
+        "pause",
+        "health",
+        "actions",
+        "hosting"
+      ],
+      "Programar y comprobar automatización",
+      "En Programación diaria marca descarga 02:30 y actualización de aprobados. Opcionalmente prepara borradores (máximo diario 1–500), imágenes y correo. Guarda preferencias y desmarca Mantener sincronizacion pausada; guarda configuración. Confirma próxima descarga en Salud de la instalación. Con acceso autorizado al hosting, identifica o crea una invocación periódica al wp-cron.php de este sitio exclusivamente, con binario y ruta verificados. Una frecuencia de 5 minutos es orientativa; no significa llamar a Deltron cada 5 minutos. No desactives WP-Cron hasta verificar el sustituto.",
+      "Siguiente corte real, sin tráfico si se exige; tareas finalizan sin duplicidad y sin afectar otras webs."
+    ],
+    [
+      [
+        "monitor",
+        "health",
+        "p_auto",
+        "history",
+        "diagnostics"
+      ],
+      "Validar antes de operar en producción",
+      "Revisa la captura y el monitor, una muestra de diez productos, actualización de una ficha aprobada, una ajena intacta, imágenes sin duplicación, cola de ofertas, expiración y checkout. Prueba recepción de correo con el responsable sin provocar fallos reales de Deltron. Conserva evidencias sin secretos. Documenta credenciales autorizadas por cada instalación sin copiar claves, límites, fiscalidad y cron.\nSi hay fallo, pausa, evalúa historial y respaldo. No repitas una escritura incierta ni elimines tablas.",
+      "La instalación se acepta solo cuando se validan los requisitos en ese entorno; los ensayos locales no certifican el hosting ni la facturación del proveedor."
+    ]
+  ],
+  "manual": [
+    [
+      "Inicio y seguridad",
+      "panel",
+      "Panel principal: estado y accesos",
+      "Las cuatro tarjetas resumen conexión local, catálogo activo, vinculaciones y consultas al catálogo en 24 h. Accesos principales abre Explorador comercial, Catálogo y lotes, Conexión API, Configuracion, Diagnóstico, Vista previa e Historial. Una tarjeta de conexión configurada no afirma que se haya hecho una autenticación nueva.",
+      "inicio dashboard menu estado",
+      "Lectura local, sin API ni escrituras."
+    ],
+    [
+      "Inicio y seguridad",
+      "health",
+      "Salud de la instalación",
+      "Revisa WooCommerce, tablas de catálogo, índices únicos, captura pendiente, estado de sincronización, programación habilitada, captura comercial vigente, próxima descarga y último evento. Fecha prevista no es fecha real de ejecución. Consultar la pantalla no fuerza el cron.",
+      "salud estado horario version",
+      "Lectura local."
+    ],
+    [
+      "Inicio y seguridad",
+      "identity",
+      "Comprobar identidad de producto",
+      "Introduce ID WooCommerce y SKU interno Deltron, pulsa Comprobar sin modificar. Una coincidencia válida requiere identidad, metadatos de origen y vínculo activo exacto; SKU global, nombre o part_number solos no autorizan escritura. Reglas que protege el plugin explica los controles.",
+      "ID sku comprobar origen no coincide",
+      "Lectura local."
+    ],
+    [
+      "Inicio y seguridad",
+      "tools",
+      "Herramientas y simuladores",
+      "Comercio y precios agrupa simulador, reglas de margen, revisión y escenarios fiscales; Catálogo y calidad agrupa vista previa y planificador; API y mantenimiento contiene simulador de cuotas, diagnóstico e historial. Ayuda y documentación abre este centro. Volver a Herramientas regresa al índice sin repetir la operación anterior.",
+      "tarjetas ayuda manual",
+      "Navegación, cada herramienta tiene su propio efecto."
+    ],
+    [
+      "Conexión y cuotas",
+      "credentials",
+      "API Key, API Secret y Guardar credenciales",
+      "Abre Guardar o reemplazar credenciales. Introduce ambas claves directamente en WordPress. Se almacenan protegidas en servidor; no se recuperan visualmente y al reemplazar se invalida el token guardado. Si el propietario cambia secretos o salts, reingrésalas. No uses contraseña del portal como API Secret sin confirmación de Deltron.",
+      "login claves seguridad secreto",
+      "Guardar modifica credenciales locales, no productos."
+    ],
+    [
+      "Conexión y cuotas",
+      "auth",
+      "Prueba de autenticacion y Probar conexion",
+      "Solicita o reutiliza token vigente; lee el resultado de autenticación y la IP que Deltron reporta. No es una descarga de catálogo. El token es opaco y nunca se copia. Si la IP está fuera de whitelist, coordina autorización y prueba una vez tras resolver la causa.",
+      "403 401 token ip whitelist",
+      "Puede consumir autenticación; no escribe productos."
+    ],
+    [
+      "Conexión y cuotas",
+      "quotas",
+      "Cuotas reales de API (límites locales)",
+      "Por operación muestra ventana móvil, referencia y límite local editable. Configura límites oficiales vigentes, no los valores orientativos si difieren. Cero bloquea el endpoint. Guardar límites de API no borra solicitudes registradas ni Retry-After; no cuenta llamadas externas.",
+      "429 limite cuota dia hora minuto",
+      "Guarda opciones locales, no llama API."
+    ],
+    [
+      "Conexión y cuotas",
+      "quotasim",
+      "Simulador de cuotas",
+      "Selecciona operación, solicitudes hipotéticas y consumos previos por ventana disponible; ejecuta el cálculo para saber permitido o bloqueado. No reserva llamadas ni muestra necesariamente el consumo real. Comprueba referencias contra límites activos.",
+      "simular limite api",
+      "Simulación local sin API."
+    ],
+    [
+      "Conexión y cuotas",
+      "sku",
+      "Consulta individual de Deltron",
+      "Introduce SKU interno en Consulta individual de Deltron y ejecuta la consulta. Resultado de Deltron muestra datos, origen, referencias de costo y secciones de comprobación y categoría si están disponibles. Consulta de detalle no importa ni habilita precio. No se usa part_number ni codigo_cliente como parámetros.",
+      "detalle producto individual",
+      "Consulta remota autorizada y sujeta a cuota."
+    ],
+    [
+      "Conexión y cuotas",
+      "point",
+      "Consulta puntual de precio y stock",
+      "En Diagnóstico de respuesta API (solo lectura) elige Stock puntual o precio puntual, SKU, nombre de parámetro SKU confirmado y opcionalmente parámetro adicional no sensible. Confirma documentación y pulsa Consultar diagnóstico. No inventes parámetros ni envíes codigo_cliente. Revisa HTTP y estructura/comparación local.",
+      "stock puntual precio endpoint",
+      "Consulta remota sujeta a cuota; no escribe WooCommerce."
+    ],
+    [
+      "Conexión y cuotas",
+      "initdiag",
+      "Diagnostico de inicio del dia",
+      "Consulta la respuesta remota de inicio-día y muestra estructura general, primer producto y result. Diagnóstico técnico no equivale a activación comercial. Utilízalo solo si hace falta comprobar formato, no para ver información ya capturada.",
+      "inicio dia estructura json",
+      "Consume API; no modifica productos."
+    ],
+    [
+      "Conexión y cuotas",
+      "inittest",
+      "Guardar inicio del dia como prueba",
+      "Consultar y guardar en modo prueba (consume API) almacena una respuesta real con estado test_real, separada de la captura comercial activa. No es autorización de uso comercial ni reemplaza la programación diaria.",
+      "test_real ensayo prueba",
+      "Consume API y guarda snapshot de ensayo local."
+    ],
+    [
+      "Conexión y cuotas",
+      "local",
+      "Consulta local de datos comerciales",
+      "Busca SKU en los datos locales de inicio-día disponibles. La fecha y el estado importan; una lectura de ensayo no justifica una escritura real.",
+      "consulta local inicio dia",
+      "Lectura local sin API."
+    ],
+    [
+      "Conexión y cuotas",
+      "testlookup",
+      "Consultar datos reales de ensayo",
+      "Permite revisar registros de la captura de ensayo. Si no existe el SKU o la captura no es utilizable, no presupongas stock cero ni ausencia de producto. No hace falta repetir descarga para consultar el mismo dato guardado.",
+      "ensayo test real",
+      "Lectura local."
+    ],
+    [
+      "Conexión y cuotas",
+      "activation",
+      "Activacion comercial diaria",
+      "Muestra captura activa y, si existe, ensayo real con fecha/registros y hora Lima/UTC. En pausa y con datos elegibles, marca Confirmo la activacion de los datos comerciales elegibles y pulsa Validar y activar captura comercial. El guard rechaza datos antiguos o incompletos. No repetir si el corte diario ya está activo.",
+      "activar comercial test real",
+      "Activa localmente datos validados; no escribe productos ni consume API por la validación."
+    ],
+    [
+      "Precios e impuestos",
+      "settings",
+      "Tipo de cambio USD/PEN y fuente",
+      "Introduce el número de soles por dólar con hasta cuatro decimales. Fuente del tipo de cambio (referencia manual) registra el origen acordado; no actualiza valor automáticamente. Guardar configuracion afecta futuros cálculos, no reescribe todos los productos.",
+      "dolar moneda tc cambio",
+      "Guarda configuración local."
+    ],
+    [
+      "Precios e impuestos",
+      "settings",
+      "Tipo de utilidad general e IGV",
+      "Porcentaje sobre costo (%) añade un porcentaje del costo convertido. Monto fijo por unidad (S/) añade soles. Utilidad general es el valor y no la ganancia neta final sobre venta. IGV (%) debe coincidir con fiscalidad WooCommerce; no habilita impuestos globales. Guarda configuración y simula.",
+      "margen ganancia 2% 18 igv",
+      "Guarda reglas; no actualiza precios inmediatamente."
+    ],
+    [
+      "Precios e impuestos",
+      "policy",
+      "Comisiones y precio mínimo",
+      "Comisión sobre costo (%) se calcula sobre costo convertido; Comisión fija por unidad (S/) añade soles. Precio mínimo sin IGV (S/) establece piso del importe neto; no es porcentaje ni utilidad mínima. Cero desactiva el ajuste opcional. No representa todas las obligaciones ni comisiones del negocio.",
+      "gasto comisión utilidad minima suelo",
+      "Guarda reglas para cálculos futuros."
+    ],
+    [
+      "Precios e impuestos",
+      "policy",
+      "Redondeo del precio sin IGV",
+      "Al céntimo más cercano conserva precisión de dos decimales. Hacia arriba a S/ 0.10 o S/ 1.00 eleva el neto al siguiente múltiplo cuando sea necesario. El impuesto se calcula después. S/118,63 pasa a S/119 con redondeo a 1; con 18% total S/140,42.",
+      "redondear decimal entero céntimo",
+      "Guarda política futura."
+    ],
+    [
+      "Precios e impuestos",
+      "margin",
+      "Reglas de margen por categoría, marca y producto",
+      "En Margen por categoria elige categoría WooCommerce; en Margen por marca elige marca compatible; en Margen por producto elige ID del producto. Define tipo y valor, pulsa Guardar regla o Quitar regla para eliminar la excepción. Reglas guardadas permite consultar lo registrado. Prioridad producto > categoría > marca > general; no se acumulan. Conflictos de categorías o marcas se retienen.",
+      "excepcion regla general prioridad",
+      "Guarda o elimina reglas locales; no cambia precios actuales."
+    ],
+    [
+      "Precios e impuestos",
+      "sim",
+      "Simulador de precios y detalle del calculo",
+      "Ingresa costo USD y, opcionalmente, ID WooCommerce para resolver su regla aplicable. Simular precio muestra resultado orientativo y Ver detalle del calculo: costo convertido, utilidad, comisiones, neto, impuesto y total. Usar un ejemplo no crea productos ni se conecta a Deltron.",
+      "simular margen ganancia precio igv",
+      "Simulación local."
+    ],
+    [
+      "Precios e impuestos",
+      "fiscal",
+      "Escenarios fiscales de ensayo",
+      "Introduce importe neto y compara escenarios de introducción y visualización de impuestos. Sirve para entender neto y bruto, no configura tasas ni corrige WooCommerce. Confirma la clase/tasa real y el cálculo en la ficha/checkout antes de escribir.",
+      "sin igv escenario fiscal",
+      "Simulación local."
+    ],
+    [
+      "Precios e impuestos",
+      "prices",
+      "Opciones de precio y umbral de revisión",
+      "Autorizar cálculo y actualización automática de precios en productos Deltron publicados habilita el campo precio solo para elegibles. Umbral de revisión de variación de precio (%) compara precio previo con propuesto; cambios inusuales se retienen. Guarda preferencias. El permiso no suprime fiscalidad, identidad, vigencia, protección ni historial.",
+      "autorizar precio sube baja umbral",
+      "Guarda permiso; la escritura ocurre en una operación comercial posterior."
+    ],
+    [
+      "Precios e impuestos",
+      "review",
+      "Revisión de precios (simulador)",
+      "Ingresa precio anterior, nuevo y límite porcentual para evaluar una subida o bajada. No aprueba ningún producto ni cambia el límite real guardado; para ello usa Opciones de precio en Catálogo y lotes.",
+      "umbral variacion alza baja",
+      "Simulación local."
+    ],
+    [
+      "Precios e impuestos",
+      "preview",
+      "Vista previa comercial diaria y controles de sincronizacion",
+      "Introduce ID WooCommerce y SKU Deltron. Consulta la captura validada sin marcar ensayo para datos comerciales reales. Compara precio normal guardado y calculado, datos originales y variación, stock y protecciones. Si aparece una acción de aprobación de variación, solo úsala después de revisar el cálculo y respaldo; no confundir vista previa con escritura.",
+      "comparacion precio regular aprobar",
+      "La consulta es local; la aprobación explícita que pueda mostrarse sí permite una escritura protegida."
+    ],
+    [
+      "Precios e impuestos",
+      "wctax",
+      "WooCommerce: configuración fiscal y clase IGV Deltron",
+      "Verifica que la tienda use PEN, cálculo de impuestos activo, precios introducidos sin impuestos y tasa de la clase compatible. No introduzcas un precio con IGV si WooCommerce añade la tasa. Valida zona y cálculo en checkout con el responsable fiscal. Las reglas del plugin no cambian las tasas globales.",
+      "igv clase impuesto pen fiscal",
+      "Ajustes WooCommerce: cambios globales solo con autorización."
+    ],
+    [
+      "Catálogo e identidad",
+      "cathead",
+      "Catálogo y sincronización: cabecera y accesos",
+      "Resume catálogo activo, captura comercial, modo, conteos y catálogo pendiente. Buscar en todo el catálogo abre el Explorador comercial con ámbito de todos los productos. Un registro recibido no es necesariamente un producto publicado.",
+      "catalogo total captura productos",
+      "Lectura local."
+    ],
+    [
+      "Catálogo e identidad",
+      "cat",
+      "Captura del catálogo",
+      "Iniciar nueva captura (consume API) descarga/almacena registros del proveedor; no crea productos. Continuar captura #ID trabaja sobre captura pendiente cuando es admisible. Un catálogo incompleto no sustituye al activo. Respeta máximo una descarga diaria y guard de cuota; no reinicies por impaciencia.",
+      "descargar continuar captura snapshot",
+      "Consume API y guarda snapshot local; no escribe WooCommerce."
+    ],
+    [
+      "Catálogo e identidad",
+      "approval",
+      "Modo de descarga",
+      "Completa (documentación Xpand) es el modo normal. Paginada (experimental) exige confirmación y cada página consume consulta; no usar para eludir la recomendación diaria. Guardar preferencias conserva selección.",
+      "xpand paginacion modo",
+      "Guarda configuración; la descarga usa cuota."
+    ],
+    [
+      "Catálogo e identidad",
+      "fresh",
+      "Vigencia de datos para la sincronización comercial",
+      "Antigüedad máxima de la captura (horas) acepta 1–168, 24 por defecto. También se valida el corte comercial del día. Un dato viejo puede verse, pero no autoriza nuevas escrituras. No aumentes la antigüedad para simular vigencia de un corte incorrecto.",
+      "vencido antiguo antiguedad",
+      "Guarda límite local."
+    ],
+    [
+      "Catálogo e identidad",
+      "brands",
+      "Equivalencias de marcas",
+      "Agregar o actualizar equivalencia relaciona marca de Deltron con marca/taxonomía existente en WooCommerce. Guarda asociación y revisa equivalencias guardadas; no crea una marca a partir de un nombre ambiguo sin decisión.",
+      "marca brand taxonomia",
+      "Guarda mapeo local."
+    ],
+    [
+      "Catálogo e identidad",
+      "categories",
+      "Equivalencias de categorías",
+      "En Gestionar equivalencias de categorías selecciona equivalencias según taxonomías reales. Usa las opciones de búsqueda/paginación y Guardar cambios de esta página. Una equivalencia no es publicar producto; resuelve categorías ausentes o ambiguas antes de reevaluar.",
+      "categoria mapear mapeo",
+      "Guarda equivalencias locales."
+    ],
+    [
+      "Catálogo e identidad",
+      "audit",
+      "Comprobar un SKU y Comprobar lote (maximo 10 SKU)",
+      "Introduce SKU individual y pulsa Evaluar SKU, o un SKU por línea (hasta diez) y Analizar lote. Detecta coincidencia, colisiones globales, identidad y duplicados del propio lote. No crea vínculos, no importa y no ejecuta consultas Deltron.",
+      "auditoria duplicado prueba 10",
+      "Solo lectura local."
+    ],
+    [
+      "Catálogo e identidad",
+      "audit",
+      "Simular productos completos / Crear borradores ficticios",
+      "Formato de ensayo SKU, nombre, costo USD y stock separados por barra vertical; hasta 10. Simular productos no importa ni es JSON oficial. Crear borradores ficticios (solo LocalWP) está restringido por código a entorno de desarrollo autorizado y SKU ficticios; sí crea borradores de prueba independientes. No usar en producción ni cambiar la restricción.",
+      "mock ensayo localwp",
+      "Simular es lectura; crear ficticios escribe borradores solo si el entorno lo permite."
+    ],
+    [
+      "Catálogo e identidad",
+      "planner",
+      "Planificador de lotes",
+      "Indica total (1–100000) y tamaño 5, 10, 20 o 50. Calcula número y distribución de lotes de forma hipotética; no encola tareas, no descarga e informa checkpoints de planificación.",
+      "lotes paginacion tamaño",
+      "Simulación local."
+    ],
+    [
+      "Catálogo e identidad",
+      "drafts",
+      "Importar productos: Crear borradores revisables",
+      "Elige lote 5, 10, 25 o 50. Marca Crear borradores ocultos, sin precios ni stock comercial y pulsa crear. El motor toma candidatos de captura completa, comprueba SKU, origen, equivalencias y colisiones y crea productos simples ocultos. Los vinculados se reconocen; no se importan todos automáticamente en una llamada.",
+      "nuevo producto borrador 10 prueba",
+      "Escritura WooCommerce local; no publica ni asigna precio/stock comercial."
+    ],
+    [
+      "Catálogo e identidad",
+      "retry",
+      "Reevaluar candidatos retenidos",
+      "Marca Reevaluar únicamente filas en revisión sin ID de producto y pulsa Revisar de nuevo candidatos tras resolver mapeo o conflicto. No elimina productos, no vincula ajenos y no fuerza una creación. Revisar el monitor luego.",
+      "revision pendientes reintentar",
+      "Modifica estados locales elegibles; operación confirmada."
+    ],
+    [
+      "Catálogo e identidad",
+      "taxbatch",
+      "Clase fiscal de borradores Deltron",
+      "Elige lote 10, 25 o 50, confirma asignación exclusiva y pulsa Asignar IGV Deltron por lote. Requiere contexto fiscal compatible y borrador elegible. Reiniciar recorrido solo para revisión de casos omitidos o errores; no modifica tasa global ni producto ajeno.",
+      "clase fiscal borrador igv",
+      "Escritura de clase fiscal en borradores elegibles."
+    ],
+    [
+      "Catálogo e identidad",
+      "products",
+      "Publicar un borrador y revisar visibilidad",
+      "En Productos edita el borrador creado: valida identidad, nombre, texto, categoría, marca, imágenes, clase fiscal y decide visibilidad comercial. Publica solo tras aprobación explícita. El cambio de estado permite que el vínculo propio sea activo si supera controles. La programación no publica borradores automáticamente.",
+      "publicar oculto visible aprobacion",
+      "Acción manual WooCommerce; publicar altera estado de producto."
+    ],
+    [
+      "Catálogo e identidad",
+      "product",
+      "Proteger precio, inventario e imagen manual",
+      "En Datos del producto → General de un producto simple creado por Deltron aparecen Proteger precio manual, Proteger inventario manual y Proteger imagen manual. Marca las que correspondan y guarda el producto; se respetan en las futuras operaciones. Precio/inventario protegidos pueden retener ofertas. Un producto ajeno no necesita estas casillas para estar protegido por origen.",
+      "bloquear proteger campo manual",
+      "Guarda metadatos locales; no llama a Deltron."
+    ],
+    [
+      "Catálogo e identidad",
+      "sync",
+      "Actualizar productos aprobados",
+      "Selecciona lote 5 o 10, marca Actualizar solo productos activos y vinculados y pulsa Sincronizar lote aprobado. Requiere captura comercial vigente, políticas y permisos aplicables, identidad validada, ausencia de conflictos y protecciones. Solo escribe campos autorizados; no publica ni reemplaza título/descripción.",
+      "sincronizar lote manual",
+      "Escrituras locales de precio/stock elegibles; no llama a Deltron por cada SKU."
+    ],
+    [
+      "Catálogo e identidad",
+      "catpreview",
+      "Vista previa comercial (5 productos, solo lectura)",
+      "Muestra una pequeña muestra de cálculo/candidatos sobre información guardada. No indica que toda la captura sea aprobada ni representa todo Deltron. Usa el Explorador comercial para buscar más y la vista comercial diaria para comparar WooCommerce.",
+      "5 productos simulacion",
+      "Lectura local."
+    ],
+    [
+      "Catálogo e identidad",
+      "received",
+      "Ver productos recibidos y Detalle",
+      "Despliega listado por página; utiliza filtros/búsqueda disponibles. Revisa SKU, nombre, costo, estado, ID e información de origen. Los detalles de imagen permiten comprobar URLs y medios, y las acciones de importación requieren una operación explícita. No confundas una fila recibida con una ficha pública.",
+      "tabla catalogo productos detalle",
+      "Lectura local salvo botones Importar foto/galeria."
+    ],
+    [
+      "Catálogo e identidad",
+      "cathealth",
+      "Salud del catálogo y productos ausentes",
+      "Muestra antigüedad y datos de vínculos que no figuran en nueva captura, más Último procesamiento programado. El registro previo no se elimina al desaparecer. Investiga causas y aplica política de disponibilidad configurada.",
+      "desaparecido ausente descontinuado",
+      "Lectura local."
+    ],
+    [
+      "Catálogo e identidad",
+      "monitor",
+      "Monitor: estados, motivos y ejecuciones",
+      "Estados de la captura activa resume procesados; Motivos de candidatos en revision indica causas; Ultimas operaciones administrativas y Ultimas ejecuciones automaticas muestran registros recientes, duración y resultado. No extrapoles su ventana limitada al historial completo. pending = sin preparar; review = revisar; draft_created = borrador vinculado; updated = procesado; excluded = excluido.",
+      "log historial contador errores",
+      "Lectura local."
+    ],
+    [
+      "Stock y disponibilidad",
+      "stock",
+      "Almacén o grupo permitido y reserva de seguridad",
+      "Autoriza inventario Deltron según almacenes y reserva; selecciona la opción acordada. LIMA COMBINADA suma Principal (000), Surquillo (005) y Compuplaza (007), con referencia conservadora de hasta 20 por almacén si indica que hay más. Descuenta reserva una vez, mínimo cero. Datos ausentes o duplicados no se inventan. Guarda preferencias.",
+      "lima reserva 20 stock",
+      "Guarda política; escritura en sincronización posterior."
+    ],
+    [
+      "Stock y disponibilidad",
+      "availability",
+      "Disponibilidad y datos antiguos",
+      "Conservar datos y mostrar advertencia mantiene última información y aviso; Impedir compra hasta contar con datos válidos añade protección de compra si captura inválida o producto ausente. No cambia inventario, visibilidad o precio almacenado. Solo aplica a vínculos propios verificados.",
+      "checkout bloqueo dato antiguo",
+      "Guarda política; condiciona disponibilidad pública futura."
+    ],
+    [
+      "Stock y disponibilidad",
+      "preview",
+      "Comparar stock calculado, local y corte comercial",
+      "La vista comercial diaria muestra política, cálculo y controles. Se preservan ventas del mismo corte mediante checkpoint; no se restablece stock por repetir el mismo corte. Verifica cantidad local en ficha y estado de gestión de inventario. No garantiza stock del proveedor en tiempo real.",
+      "pedido cancelacion cantidad stock local",
+      "Consulta local."
+    ],
+    [
+      "Imágenes",
+      "media",
+      "Importar imágenes por lotes",
+      "En Preparación de productos elige tamaño 5 o 10; revisa Candidatos recorridos, confirma revisión de imágenes y pulsa Procesar lote de imágenes. No reinicies recorrido salvo para revisar omisiones/errores. Se procesa foto principal y galería, deduplicación por bytes SHA-256; respeta imágenes manuales y puede reanudar el cursor.",
+      "foto galeria cursor sha256",
+      "Descarga medios remotos y escribe biblioteca/medios asociados; no es endpoint de catálogo."
+    ],
+    [
+      "Imágenes",
+      "received",
+      "Importar foto, Importar galeria y Diagnostico de imagenes",
+      "Abre Ver productos recibidos, localiza SKU/vínculo y Detalle. Importar foto e Importar galeria actúan sobre el producto elegible. Diagnostico de imagenes ayuda a verificar URLs y resultados. Imagen disponible significa referencia del proveedor, no foto ya importada. blanco.jpg se omite; no borrar medios manuales.",
+      "imagen no aparece url blanco",
+      "Diagnóstico local; importación descarga medios y modifica asociaciones elegibles."
+    ],
+    [
+      "Imágenes",
+      "schedule",
+      "Importación automática de imágenes",
+      "Marca Importar y revisar automáticamente imágenes de borradores y publicados Deltron; guarda preferencias. Usa lotes reanudables, pocos medios nuevos por ejecución y respeta protección de imagen. Requiere programación y tareas funcionando.",
+      "imagen automática cron",
+      "Guarda permiso; medios se procesan después."
+    ],
+    [
+      "Promociones",
+      "explorer",
+      "Explorador comercial: ámbito, búsqueda y filtros",
+      "Busca SKU, nombre, parte, ID de campaña, ID Woo o descripción. El ámbito de promociones muestra campañas; todos los productos incluye sin campaña. Filtra categoría, marca, vínculo, estado de producto/importación, almacén, stock, tipo, vigencia, coincidencias, imagen, protección, candidatos locales, detalle, múltiples campañas y rangos de costos/descuento/stock/compra mínima. Buscar aplica filtros; Limpiar filtros vuelve al estado inicial. Orden y tamaño de página no consultan Deltron.",
+      "buscador productos promociones filtros",
+      "Lectura local de catálogo completo."
+    ],
+    [
+      "Promociones",
+      "explorer",
+      "Explorador: columnas, referencia y diagnóstico",
+      "Una fila por campaña (o producto sin campaña). Regular/promo general USD se compara con costo catálogo/detalle e ID, Referencia según política de costo, tipo/mínimo/fecha, stock normal/promocional y por almacén Lima. Candidato local no equivale a apto para escritura. Seleccionar primeras 5 sin detalle solo marca filas; Consultar detalle de seleccionadas (máx. 5) realiza consultas secuenciales. Tras ellas pulsa Buscar para aplicar nuevos filtros. Revisar oferta abre la vista local y Editar Woo abre la ficha.",
+      "comparar detalle campaña coste usd stock",
+      "Buscar/seleccionar es local; consultar detalle consume API."
+    ],
+    [
+      "Promociones",
+      "promosaved",
+      "Resumen de promociones guardadas",
+      "Pulsa Revisar promociones guardadas para inspeccionar las campañas del catálogo local. Precio promocional general no garantiza pertenencia a una campaña individual y antigüedad no certifica vigencia.",
+      "resumen consulta promo",
+      "Lectura local."
+    ],
+    [
+      "Promociones",
+      "reconcile",
+      "Conciliación por SKU",
+      "Introduce SKU interno y pulsa Conciliar datos guardados. Compara regular, precio promocional general, lista de campañas e ID guardados. Un precio general no explicado o datos inconsistentes requieren revisión. No aplica ninguna oferta.",
+      "conciliar precio diferencia",
+      "Lectura local."
+    ],
+    [
+      "Promociones",
+      "p_lifecycle",
+      "Gestión segura de ofertas — ensayo local",
+      "Simular gestion de ofertas ejecuta escenarios de aplicación, conservación, retirada y retención con datos hipotéticos para entender controles. No modifica precios ni activa la automatización.",
+      "simulacion ciclo oferta",
+      "Simulación local sin API."
+    ],
+    [
+      "Promociones",
+      "p_remote",
+      "Consultar estructura de promociones en Deltron",
+      "SKU Deltron (opcional) permite listado por SKU o consulta general explícita; ID de promocion confirmado permite detalle. Botones Consultar listado de promociones y Consultar detalle de promocion consumen cuota. Ver estructura JSON es diagnóstico, no copia de credenciales. Compara identificación, fechas, stock y valores comerciales sin habilitar escritura.",
+      "detalle id json promoción",
+      "Consulta remota de lectura."
+    ],
+    [
+      "Promociones",
+      "p_evidence",
+      "Diagnóstico técnico: detalle y precio puntual",
+      "Introduce SKU interno e ID de promoción, confirma consultas de lectura y pulsa Evaluar evidencias reales. Compara evidencia de detalle y precio puntual con datos guardados, tipo, vigencia y costos. No autoriza oferta ni sustituye la política.",
+      "evidencia reconciliar promo",
+      "Consulta remota bajo cuota; no cambia producto."
+    ],
+    [
+      "Promociones",
+      "p_executor",
+      "Simulación del ejecutor",
+      "Probar ejecutor de ofertas ejecuta escenarios locales de validación, copia, lectura previa, escritura simulada y lectura posterior. Sirve para entender salvaguardas; no crea oferta real.",
+      "prueba ejecutor offline",
+      "Simulación sin API ni escrituras WooCommerce."
+    ],
+    [
+      "Promociones",
+      "p_preflight",
+      "Comprobar adaptador WooCommerce",
+      "Introduce SKU y pulsa Comprobar adaptador. Revisa identidad, estado publicado, fiscalidad, precio/stock, protecciones y copias sin ejecutar oferta. Un resultado local correcto todavía necesita evidencia comercial vigente.",
+      "adaptador preflight proteccion",
+      "Lectura local."
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "Gestión de ofertas — referencia comercial diaria",
+      "Revisar oferta del día por SKU consulta la referencia local. En el formulario de operación, Validar y aplicar/actualizar la oferta más económica o Retirar oferta propia de Deltron requieren confirmación y autorización vigente. Ejecutar gestión de oferta puede efectuar hasta siete consultas comerciales más autenticación/renovación y una modificación real. Verifica resultado y no repitas una escritura incierta.",
+      "aplicar retirar oferta ejecutar",
+      "Revisar es lectura local; ejecutar es consulta API y posible escritura de oferta."
+    ],
+    [
+      "Promociones",
+      "p_policy",
+      "Política de costo de promociones",
+      "Discrepancias del mismo ID: Mayor costo informado (provisional) o Retener toda discrepancia. Diferencia máxima (%) respecto al menor costo admite 0–20; 5% es una referencia. Guardar política de ofertas solo guarda regla. Se concilia cada ID, después se elige el menor costo entre campañas individuales elegibles; no se elige el mínimo bruto de dos fuentes contradictorias.",
+      "desfase tolerancia discrepancia mayor menor",
+      "Guarda política local; no habilita escritura."
+    ],
+    [
+      "Promociones",
+      "p_auth",
+      "Autorización de ofertas en esta instalación",
+      "Marca Habilitar gestión de ofertas en esta instalación y Confirmo que autorizo cambios...; pulsa Guardar autorización de ofertas. La autorización es local, sin dominio fijo, y depende de permisos/veto de servidor. Antes de desactivar retira ofertas propias y detén gestión diaria; revocar vacía lista automática y puede bloquear compra de ofertas pendientes.",
+      "activar autorizar bloqueo dominio",
+      "Guarda o revoca autorización; no fuerza una oferta."
+    ],
+    [
+      "Promociones",
+      "p_auto",
+      "Gestión automática de ofertas",
+      "SKU prioritarios opcional, hasta diez publicados/vinculados. Marca Buscar automáticamente todos los candidatos publicados y vinculados y confirmación; Guardar automatización de ofertas. Requiere autorización, sincronización y actualización de precios. Después de procesamiento diario usa cola de elegibles (un SKU por turno, al menos dos minutos, hasta cinco campañas), respeta cuotas; revisa captura anterior y actual.",
+      "automatico cola campañas prioridad",
+      "Guarda opciones; procesamiento posterior puede consultar API/escribir ofertas."
+    ],
+    [
+      "Términos y garantías",
+      "terms",
+      "Términos por categoría WooCommerce",
+      "Selecciona Categoría, pulsa Editar categoría; completa Garantía en meses (vacío: no informar) y Términos y condiciones (texto), luego Guardar condiciones. Categorías configuradas muestra reglas. Ambos vacíos eliminan una regla. Solo se añade dinámicamente a la descripción pública estándar de publicados Deltron vinculados.",
+      "garantia condiciones categoria",
+      "Guarda reglas; visualización pública cambia sin reescribir descripción."
+    ],
+    [
+      "Términos y garantías",
+      "product",
+      "Condiciones propias del producto",
+      "En Datos del producto → General, Condiciones propias del producto sustituye la regla de categoría; Garantía (meses) y Términos propios permiten definir excepción, incluso vacíos. Quita la excepción para heredar categoría cuando sea inequívoca. Guarda ficha. No inventes garantía.",
+      "excepcion garantia producto",
+      "Guarda metadatos del producto."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "pause",
+      "Control de sincronizacion",
+      "Mantener sincronizacion pausada bloquea tareas automáticas y las escrituras comerciales protegidas. Guarda configuración. Al desmarcar se recupera el trabajo autorizado cuando corresponde; no crea una ejecución duplicada. No uses pausa como sustituto de copia de seguridad.",
+      "pausar detener reanudar",
+      "Guarda opción; la recuperación puede programar tareas existentes."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "schedule",
+      "Programar descarga diaria y actualización de aprobados",
+      "Marca Programar la descarga diaria de catálogo y datos comerciales a las 02:30 de la zona horaria de WordPress; autoriza actualización automática de precio/inventario de publicados y aprobados. Guarda preferencias. Debe estar sin pausa y con permisos de cada campo. No publica nuevos ni garantiza minuto exacto si depende de visitas.",
+      "madrugada horario 2:30 cron",
+      "Guarda y programa tareas; al ejecutarse realizan API y escrituras elegibles."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "schedule",
+      "Preparar borradores nuevos durante la ejecución diaria",
+      "Marca la opción y el Máximo de candidatos por día (1–500), guarda. Tandas de hasta diez candidatos. No garantiza ese número de creaciones; algunos pueden retenerse. Habilitar después de la prueba de diez SKU.",
+      "automatizar borradores limite diario",
+      "Guarda política; crea borradores en tareas posteriores."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "schedule",
+      "Avisar por correo al administrador",
+      "Marca Avisar por correo al administrador ante fallos automáticos (máximo un aviso por tipo al día), guarda preferencias. Envío a correo administrativo WordPress; resultado wp_mail no garantiza recepción. Verifica SMTP y spam con responsable, sin provocar fallos externos.",
+      "email aviso alerta correo",
+      "Guarda permiso; avisos posteriores."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "actions",
+      "Acciones programadas y recuperación",
+      "En WooCommerce → Estado → Acciones programadas busca ccds o grupo compuciber-deltron. Revisa pendientes, completadas y fallidas. Algunos hooks WP-Cron no aparecen aquí; panel y monitor ayudan. No ejecutar repetidamente tareas pendientes ni borrarlas para reiniciar recorrido; el plugin usa cursor y bloqueo.",
+      "action scheduler wpcron pendiente",
+      "Consulta local; los botones nativos de ejecución sí pueden iniciar trabajo."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "hosting",
+      "Cron del hosting",
+      "La programación de WordPress puede depender de visitas. El responsable verifica o crea tarea periódica al wp-cron.php de esta instalación con binario PHP y ruta real, sin modificar otra web. Ejemplo conceptual: /ruta/php /ruta/wordpress/wp-cron.php. No copiar rutas ilustrativas ni desactivar WP-Cron antes de verificar alternativa. Comprueba ciclo sin visitas.",
+      "hostinger cron sin trafico ruta php",
+      "Configuración del servidor solo con autorización."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "system",
+      "Estado del sistema y diagnóstico",
+      "Estado del sistema muestra lecturas de componentes. En Herramientas → Diagnóstico revisa módulos, tablas, índices y prueba matemática ficticia. Un diagnóstico correcto no prueba autenticación actual, cron sin tráfico ni todos los fallos de transporte reales.",
+      "diagnostico instalacion salud",
+      "Lectura local y prueba matemática."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "history",
+      "Historial de precios: Consultar un producto",
+      "Introduce ID WooCommerce y pulsa Consultar. Revisa las copias recientes y Ver comparacion; copias previas conservan valores para reversión. Guardar copia de prueba registra ensayo para producto simple elegible, no restaurable como copia comercial. No equivale a copia integral de la tienda.",
+      "historial snapshot backup",
+      "Consulta local; guardar copia de prueba escribe registro local."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "history",
+      "Restaurar precio y protección de recuperación",
+      "Abre Ver proteccion de recuperacion de una copia elegible, revisa condiciones, estado actual y diferencias. Marca Confirmo restaurar esta copia y reemplazar los importes actuales y pulsa Restaurar precio solo si procede. Se guarda respaldo previo y se respetan guardas de identidad/propiedad. Una copia de ensayo no es restaurable; no fuerces una restauración.",
+      "rollback restaurar precio anterior",
+      "Escritura real protegida de precio local; no restaura todo WooCommerce."
+    ],
+    [
+      "Conexión y cuotas",
+      "storetest",
+      "Prueba local de almacenamiento comercial",
+      "Pulsa Probar almacenamiento local solo cuando necesites comprobar persistencia. Guarda un único dato ficticio con estado test; no llama Deltron, no modifica WooCommerce ni autoriza la activación de datos comerciales.",
+      "ficticio almacenamiento base datos",
+      "Escritura de un registro de prueba local."
+    ],
+    [
+      "Precios e impuestos",
+      "priceapprove",
+      "Aprobar precio revisado",
+      "Tras Calcular vista previa diaria, la sección Revisión de precio inusual aparece solo para candidato elegible: sin pausa, precio autorizado, captura vigente, vínculo válido, fiscalidad compatible, sin protección manual ni oferta existente. Comprueba precio regular sin IGV anterior/nuevo y cambio porcentual, marca Autorizo exclusivamente este precio regular, sin cambiar stock ni ofertas y pulsa Aprobar precio revisado. Si cambió el corte, cálculo o precio se solicita una vista nueva. Revisa copia y resultado.",
+      "aprobacion umbral variacion precio",
+      "Escritura real de precio regular con copia previa; no cambia stock ni ofertas."
+    ],
+    [
+      "Conexión y cuotas",
+      "sku",
+      "Asignar categoria WooCommerce (borrador)",
+      "Tras una consulta individual pueden aparecer los detalles Asignar categoria WooCommerce (borrador), Diagnostico fiscal de WooCommerce (solo lectura) y Comprobacion de precio WooCommerce (solo lectura). Elige una categoría válida y pulsa Guardar asignacion (no importar); conserva la asignación local, no crea un producto. Los diagnósticos comparan datos y fiscalidad, no conceden permisos.",
+      "asignacion categoria consulta individual precio fiscal",
+      "Consulta de SKU consume API; guardar asignación actúa localmente."
+    ],
+    [
+      "Catálogo e identidad",
+      "received",
+      "Revisión individual del producto recibido",
+      "Revisa código interno, origen, estado, producto Woo y posición en captura; comprueba comparación y controles antes de decidir publicación. Los enlaces de editar producto abren WooCommerce; los de medios son acciones independientes y no significan aprobar precio o stock. No trates la referencia de catálogo como costo actual de facturación.",
+      "detalle producto revisar identidad",
+      "Lectura local salvo acciones expresas."
+    ],
+    [
+      "Precios e impuestos",
+      "preview",
+      "Utilizar datos reales de ensayo (solo simulacion)",
+      "Al introducir ID y SKU, deja esta casilla vacía para consultar captura real validada. Marcada, Calcular vista previa diaria lee ensayo separado; no autoriza precio, inventario ni revisión real. Si no hay datos activos, no presentes el valor de ensayo como vigente.",
+      "ensayo prueba precio vista",
+      "Lectura local sin API."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "schedule",
+      "Guardar preferencias frente a Guardar configuracion",
+      "Guardar preferencias en Catálogo y lotes conserva modo, vigencia, stock y permisos de tareas. Guardar configuracion en Configuracion conserva tipo de cambio, margen, política fiscal/disponibilidad y pausa. Guardar límites de API pertenece a otro formulario. Guarda solamente el formulario editado y comprueba valores después de recargar.",
+      "guardar casillas preferencias formulario",
+      "Guarda opciones de su propio formulario."
+    ],
+    [
+      "Automatización y mantenimiento",
+      "monitor",
+      "Interpretar ejecución, duración y resultado",
+      "Comprueba captura vinculada a la fila, fecha prevista vs fecha ejecutada y conteos de cambios, omitidos o revisión. Cero actualizaciones puede significar datos iguales o ningún elegible, no necesariamente fallo. No fuerces nueva descarga; revisa detalle y guardas.",
+      "0 cambios duración monitor",
+      "Lectura local."
+    ]
+  ],
+  "faq": [
+    [
+      "Inicio y seguridad",
+      "panel",
+      "¿Qué hace el plugin y qué no hace?",
+      "Importa información comercial de Deltron y actualiza campos autorizados de sus propios productos en WooCommerce. No compra, no crea pedidos ni modifica productos en Deltron, no elimina productos por su cuenta, no garantiza stock en tiempo real y no cambia el hosting de otras webs.",
+      "alcance funcionamiento objetivo"
+    ],
+    [
+      "Inicio y seguridad",
+      "plugins",
+      "¿Puedo utilizarlo en varias tiendas o dominios?",
+      "Sí, en instalaciones WordPress/WooCommerce compatibles. Cada una tiene sus opciones, capturas, credenciales, autorización de ofertas y cron. Comprueba las IPv4 de salida y coordina las cuotas compartidas si usan la misma cuenta. La versión 1.0.0 eliminó el dominio fijo para autorizar ofertas, no todos los controles de seguridad.",
+      "otro sitio dominio tienda multisitio"
+    ],
+    [
+      "Inicio y seguridad",
+      "plugins",
+      "¿Cómo actualizo el ZIP sin perder configuración?",
+      "Haz copia de seguridad de archivos, base y medios; pausa, espera tareas en curso y comprueba ofertas propias. En Plugins → Añadir plugin → Subir plugin instala el ZIP de la misma carpeta y elige reemplazar con el subido si WordPress lo ofrece. No desinstales ni borres tablas. Después revisa estado y reanuda. Si hubo revocación revisa las ofertas.",
+      "actualización instalar zip version"
+    ],
+    [
+      "Inicio y seguridad",
+      "plugins",
+      "¿Se pierde GitHub si reemplazo archivos localmente?",
+      "Git vive en la carpeta oculta .git del repositorio. Sustituye solo los archivos actualizados dentro de la carpeta existente, conserva .git, revisa git status/diff y haz commit/push. Un ZIP instalable no debe incluir .git ni secretos. No sustituyas el directorio entero borrando .git.",
+      "git push repositorio vscode"
+    ],
+    [
+      "Inicio y seguridad",
+      "panel",
+      "¿Tengo que trasladar la base de datos de pruebas a la tienda oficial?",
+      "No. Instala en la tienda destino, configura sus credenciales, políticas y capturas propias. La base local almacena snapshots, vínculos, cursores e historial. No copies pedidos o precios de ensayo a producción. Solo una migración autorizada de la tienda completa requiere plan de respaldo y revalidación.",
+      "base datos migracion de prueba"
+    ],
+    [
+      "Inicio y seguridad",
+      "diagnostics",
+      "¿El plugin requiere WooCommerce, PHP o permisos especiales?",
+      "Requiere WooCommerce activo, WordPress con capacidad manage_options para administración, PHP compatible con OpenSSL, recursos suficientes y base de datos con permisos para tablas propias y bloqueos. Verifica salida HTTPS/IPv4 y el diagnóstico. No debe requerir alterar DNS o CDN.",
+      "requisitos compatibilidad acceso"
+    ],
+    [
+      "Inicio y seguridad",
+      "panel",
+      "¿Qué significa Configurada en el panel?",
+      "Indica credenciales almacenadas, no una nueva autenticación ni prueba de vigencia del token. Mira Prueba de autenticacion si necesitas validar la conexión y respeta cuota.",
+      "conectado estado autenticacion"
+    ],
+    [
+      "Inicio y seguridad",
+      "identity",
+      "¿El plugin puede cambiar un producto propio porque coincide el SKU?",
+      "No debe. La escritura requiere origen, ID, SKU y vínculo activo verificados. Si el SKU global coincide con un producto sin origen Deltron, se retiene como conflicto; no lo vincules por nombre ni le pongas metadatos a mano.",
+      "propios otro proveedor colision"
+    ],
+    [
+      "Inicio y seguridad",
+      "products",
+      "¿Se pueden combinar otros proveedores o sincronizadores?",
+      "Los productos propios y ajenos quedan fuera del registro Deltron. Otros sincronizadores que escriben en los mismos productos pueden interferir con precios, stock u ofertas; evita solapamientos y acuerda propiedad de campos. El bloqueo del plugin no controla universalmente otros plugins ni pedidos.",
+      "coexistencia concurrencia plugin externo"
+    ],
+    [
+      "Inicio y seguridad",
+      "credentials",
+      "¿Por qué no debo enviar claves al desarrollador?",
+      "El propietario introduce las credenciales directamente en la configuración protegida. No pongas claves, token, cookies ni datos personales en chat, capturas, código, GitHub o correo. Si se compartieron sin autorización, rota los secretos con Deltron y reemplázalos.",
+      "secreto github chat rotacion"
+    ],
+    [
+      "Inicio y seguridad",
+      "identity",
+      "¿Qué diferencia hay entre SKU Deltron, part_number y Woo ID?",
+      "SKU interno Deltron identifica el artículo ante la API. part_number identifica un modelo del fabricante y puede repetirse. Woo ID identifica una fila de la tienda. Ninguno sustituye la comprobación de origen y vínculo exactos.",
+      "codigo modelo producto ID"
+    ],
+    [
+      "Inicio y seguridad",
+      "panel",
+      "¿Qué debo mostrar para entregar el plugin?",
+      "Muestra conexión y captura vigente, configuración comercial, un cálculo, una importación en borrador, un producto publicado y vinculado, un producto ajeno intacto, inventario y ofertas, historial y monitor. Confirma cron del hosting y recepción de avisos antes de afirmar aceptación de producción.",
+      "reunion demostracion entrega"
+    ],
+    [
+      "Conexión y cuotas",
+      "credentials",
+      "¿Dónde obtengo API Key y API Secret?",
+      "En el portal Deltron Partners, apartado Credenciales API de la cuenta habilitada. El propietario las introduce en la tarjeta Credenciales protegidas. La contraseña de acceso al portal no es necesariamente una credencial API; usa las claves que indica Deltron.",
+      "api key secret contraseña"
+    ],
+    [
+      "Conexión y cuotas",
+      "auth",
+      "¿Qué IP se registra en Deltron?",
+      "La IPv4 pública DE SALIDA que Deltron reporta como client_ip en una autenticación desde el servidor. No asumas que coincide con la IP del dominio o de tu PC. Revisa el registro permitido y máx. tres IP según especificación; pide al hosting confirmación de estabilidad.",
+      "whitelist ip servidor hostinger"
+    ],
+    [
+      "Conexión y cuotas",
+      "auth",
+      "¿Dos sitios en Hostinger tienen la misma IPv4 de salida?",
+      "No necesariamente. Comprueba la IP reportada por cada instalación bajo sus credenciales autorizadas. Si comparten IP o cuenta, las cuotas remotas pueden compartirse aunque cada plugin mida solo su uso local.",
+      "hosting compartido ip paginas"
+    ],
+    [
+      "Conexión y cuotas",
+      "credentials",
+      "¿Qué hago cuando Deltron cambia la contraseña o las claves?",
+      "Si cambian API Key/API Secret, el propietario guarda ambas nuevas en Credenciales protegidas y prueba conexión una vez. Si solo cambió el password del portal, confirma si las credenciales API también se rotaron. No copies la contraseña del portal a un campo distinto sin verificar.",
+      "nueva clave password cambiar"
+    ],
+    [
+      "Conexión y cuotas",
+      "auth",
+      "¿Qué es un token? ¿Lo tengo que renovar a mano?",
+      "Es una autorización temporal opaca entregada por Deltron. El plugin reutiliza token vigente y renueva cuando corresponde; no lo decodifiques ni copies. No uses prueba de conexión repetida para forzar renovaciones.",
+      "bearer expires auth"
+    ],
+    [
+      "Conexión y cuotas",
+      "auth",
+      "¿Qué hago si aparece HTTP 401?",
+      "Revisa expiración, credenciales y hora del servidor. El transporte puede renovar el token una vez si procede; si persiste, detén repeticiones y verifica cuenta y conexión. No borres opciones a mano.",
+      "error 401 unauthorized token"
+    ],
+    [
+      "Conexión y cuotas",
+      "auth",
+      "¿Qué hago si aparece HTTP 403?",
+      "Revisa IP de salida autorizada, cuenta y permisos en Deltron; una IP desconocida o permisos insuficientes pueden causar 403. Coordina con el proveedor antes de volver a consultar. No cambies DNS, firewall ni IP del sitio para intentar resolverlo.",
+      "error 403 forbidden permisos whitelist"
+    ],
+    [
+      "Conexión y cuotas",
+      "point",
+      "¿Qué hago si aparece HTTP 400?",
+      "La petición fue rechazada. Comprueba parámetros documentados, SKU interno y valores admitidos; no reintentes la misma petición indefinidamente. Si ocurrió en descarga automática, conserva captura y revisa el motivo en el monitor antes de recuperar.",
+      "error 400 bad request"
+    ],
+    [
+      "Conexión y cuotas",
+      "sku",
+      "¿Qué hago si aparece HTTP 404?",
+      "Recurso o SKU no encontrado: verifica el código interno, no el número de parte; comprueba si la campaña o producto existe. No implica eliminarlo de WooCommerce ni convertir stock desconocido en cero.",
+      "error 404 not found"
+    ],
+    [
+      "Conexión y cuotas",
+      "point",
+      "¿Qué hago si aparece HTTP 422?",
+      "Corrige parámetros según la documentación de Deltron. Verifica nombre exacto del parámetro SKU, formato y operación; no envíes codigo_cliente. Repite solo tras solucionar la causa y con cuota.",
+      "error 422 validacion parametros"
+    ],
+    [
+      "Conexión y cuotas",
+      "quotas",
+      "¿Qué hago si aparece HTTP 429?",
+      "Es límite remoto. Respeta Retry-After y cooldown; no reintentes en bucle ni subas límite local para forzar. Revisa ventanas móviles y otros consumidores de la misma cuenta. Las colas recuperables esperan cuando procede.",
+      "error 429 demasiadas peticiones cooldown"
+    ],
+    [
+      "Conexión y cuotas",
+      "monitor",
+      "¿Qué hago si aparece HTTP 500, 502, 503 o 504?",
+      "El proveedor o intermediario puede fallar. Conserva último dato válido, revisa el monitor y espera los reintentos limitados/backoff del transporte si aplican. No asumas que una respuesta fallida confirma ausencia de producto u oferta.",
+      "error servidor 5xx temporal"
+    ],
+    [
+      "Conexión y cuotas",
+      "monitor",
+      "¿Qué pasa si hay timeout o no responde Deltron?",
+      "La captura no debe convertirse en una actualización parcial. Se conserva el último snapshot válido y se registra fallo; recuperación/backoff cuando procede. Revisa conectividad, recursos PHP y política de disponibilidad. Si una escritura local dejó resultado incierto, verifica la ficha/historial antes de repetir.",
+      "timeout corte red espera"
+    ],
+    [
+      "Conexión y cuotas",
+      "initdiag",
+      "¿Qué pasa si Deltron devuelve HTML, JSON incorrecto o incompleto?",
+      "No se debe activar una captura que no cumpla formato y conteos. Conserva los datos válidos anteriores; revisa el monitor y comunica a soporte solo estructura anonimizada. No inventes campos ni cargues la respuesta a mano en tablas.",
+      "json invalido estructura incompleta"
+    ],
+    [
+      "Conexión y cuotas",
+      "point",
+      "¿Es lo mismo error_id que el estado HTTP?",
+      "No. El código HTTP (por ejemplo 403 o 429) controla la respuesta a nivel de transporte; error_id es un dato del cuerpo. Diagnostica ambos sin equipararlos.",
+      "codigo http error_id"
+    ],
+    [
+      "Conexión y cuotas",
+      "quotas",
+      "¿Puede el plugin superar la cuota por subir el límite local?",
+      "No convierte la cuota del proveedor en una cuota mayor. El guard local sólo limita solicitudes del plugin, y el servidor puede responder 429 incluso si hay capacidad local. Ajusta referencia con los límites reales.",
+      "ampliar cuota aumentar"
+    ],
+    [
+      "Conexión y cuotas",
+      "quotas",
+      "¿Qué pasa si pongo 0 en una cuota?",
+      "Bloquea las solicitudes del endpoint para esa ventana. No equivale a ilimitado. Corrige solo si la política y la cuota real lo permiten.",
+      "cero api sin limite"
+    ],
+    [
+      "Conexión y cuotas",
+      "quotasim",
+      "¿El simulador de cuotas gasta solicitudes?",
+      "No. Evalúa cantidades hipotéticas sobre reglas locales. Para uso real revisa el panel, cuotas y avisos, y observa consumo de otras instalaciones por separado.",
+      "simular llamada api"
+    ],
+    [
+      "Conexión y cuotas",
+      "cat",
+      "¿Cada clic en el catálogo gasta cuota?",
+      "Abrir página y buscar registros guardados no. Iniciar nueva captura y continuar una descarga real sí pueden consumir catálogo. La recomendación y guard conservador son una descarga completa cada 24 h; no repetir si ya hay una captura vigente.",
+      "consumo consulta descarga"
+    ],
+    [
+      "Conexión y cuotas",
+      "point",
+      "¿Puedo consultar precio o stock de miles de SKU uno por uno?",
+      "No es el flujo apropiado. Usa captura inicio-día para precios/stock generales y consultas puntuales solo cuando hagan falta dentro de cuotas. El plugin no promete stock en tiempo real.",
+      "masivo peticiones"
+    ],
+    [
+      "Conexión y cuotas",
+      "auth",
+      "¿Por qué no veo token o claves guardadas?",
+      "Es intencional. Credenciales protegidas no las muestra y token se maneja en servidor; usa estado y prueba de conexión para verificar. Si se pierde un secreto, el propietario obtiene o rota el correcto.",
+      "mostrar api secret"
+    ],
+    [
+      "Conexión y cuotas",
+      "auth",
+      "¿Qué pasa si cambia el dominio, salts o servidor?",
+      "Revalida IP y credenciales (puede ser necesario reingresarlas si cambian salts), revisa autorización de ofertas ligada a instalación, cron y fiscalidad. No asumas que un clon conserva permiso comercial válido. Evita operar dos clones sobre la misma cuenta sin coordinación.",
+      "migracion dominio claves salts"
+    ],
+    [
+      "Precios e impuestos",
+      "settings",
+      "¿Cómo se calcula el precio de venta?",
+      "Costo PEN = costo USD × TC, redondeado a céntimos; añade utilidad fija o porcentaje sobre costo y comisiones. Aplica mínimo neto y redondeo elegido. IGV se calcula sobre el neto final. WooCommerce recibe neto cuando fiscalidad es compatible.",
+      "formula precio venta"
+    ],
+    [
+      "Precios e impuestos",
+      "sim",
+      "¿Qué pasa si configuro utilidad del 2%?",
+      "Si es Porcentaje sobre costo y el costo convertido es S/100, añade S/2: neto S/102 sin comisiones, mínimo ni redondeo extra. Con IGV 18% el total sería S/120,36. El 2% sobre costo no significa 2% de la venta ni beneficio neto después de gastos.",
+      "ganancia margen dos porciento 2%"
+    ],
+    [
+      "Precios e impuestos",
+      "settings",
+      "¿Qué diferencia hay entre margen sobre costo y margen sobre venta?",
+      "El plugin usa utilidad sobre costo. Si cuesta S/100 y vendes a S/120 netos, añadiste 20% sobre costo, pero el margen sobre venta sería 20/120 ≈ 16,67% antes de gastos. No intercambies ambos porcentajes.",
+      "porcentaje rentabilidad markup"
+    ],
+    [
+      "Precios e impuestos",
+      "settings",
+      "¿Cómo pongo S/20 de utilidad por unidad?",
+      "Tipo de utilidad general (margen) → Monto fijo por unidad (S/), Utilidad general = 20, Guardar configuracion. El mismo valor puede variar por regla de producto/categoría/marca. Simula antes de sincronizar.",
+      "soles monto fijo ganancia"
+    ],
+    [
+      "Precios e impuestos",
+      "settings",
+      "¿Cómo pongo un porcentaje distinto de utilidad general?",
+      "Selecciona Porcentaje sobre costo (%) e introduce valor; la utilidad se calcula por unidad sobre costo convertido. Si quieres una excepción usa Reglas de margen. No uses signo negativo; el valor se valida como no negativo.",
+      "utilidad porcentaje ajustar"
+    ],
+    [
+      "Precios e impuestos",
+      "margin",
+      "¿Qué pasa si pongo utilidad general, categoría, marca y producto a la vez?",
+      "No se suman: producto tiene prioridad, luego categoría, marca y general. Si varias reglas del nivel aplicable son ambiguas, se retiene para revisión. Simula con el Woo ID para verificar origen.",
+      "jerarquia prioridad varias reglas"
+    ],
+    [
+      "Precios e impuestos",
+      "margin",
+      "¿Cómo cambio utilidad únicamente de una marca?",
+      "Abre Reglas de margen → Margen por marca, elige una marca compatible, tipo y valor, guarda. Una regla específica de producto o categoría tiene mayor prioridad. Revisa Reglas guardadas.",
+      "marca utilidad excepcion"
+    ],
+    [
+      "Precios e impuestos",
+      "margin",
+      "¿Cómo cambio utilidad de una categoría o producto?",
+      "Utiliza Margen por categoria o Margen por producto. Elige categoría WooCommerce o ID correcto, define valor y guarda. No cambia inmediatamente productos existentes; se aplica a la siguiente escritura válida.",
+      "categoria regla producto"
+    ],
+    [
+      "Precios e impuestos",
+      "margin",
+      "¿Cómo vuelvo a usar la utilidad general?",
+      "Elimina la excepción de producto, categoría o marca en la herramienta y revisa si hay otra regla prioritaria. Simula el producto con su ID. Eliminar regla no restaura precios ya escritos.",
+      "eliminar regla general"
+    ],
+    [
+      "Precios e impuestos",
+      "policy",
+      "¿Qué representa la comisión sobre costo y la comisión fija?",
+      "La porcentual se aplica sobre costo convertido, más el monto fijo en soles por unidad; ambas se suman como gastos, no reemplazan la utilidad. Ejemplo S/100, 3%, fija S/2: comisiones S/5. No equivale necesariamente a comisión de pasarela sobre precio final.",
+      "comision gastos cobro pasarela"
+    ],
+    [
+      "Precios e impuestos",
+      "policy",
+      "¿El precio mínimo es lo mismo que utilidad mínima?",
+      "No. Precio mínimo sin IGV establece un piso de venta neto, no ganancia mínima. Si costo+utilidad+comisiones resulta S/90 y el mínimo es S/100, se usa al menos S/100 antes de redondear. Para utilidad utiliza la regla adecuada.",
+      "precio minimo piso utilidad"
+    ],
+    [
+      "Precios e impuestos",
+      "policy",
+      "¿Qué pasa si dejo comisiones y mínimo en cero?",
+      "No añaden costo ni piso adicional. Se calcula con costo convertido, utilidad, redondeo e IGV según reglas. Cero no desactiva obligaciones externas del negocio.",
+      "comisiones cero precio"
+    ],
+    [
+      "Precios e impuestos",
+      "policy",
+      "¿Cómo hago que los precios terminen sin céntimos antes del IGV?",
+      "Selecciona Hacia arriba a S/ 1.00 en Redondeo del precio sin IGV y guarda. Un neto de S/118,63 pasa a S/119. IGV posterior puede generar céntimos en el precio mostrado, no es redondeo del total bruto.",
+      "redondeo entero"
+    ],
+    [
+      "Precios e impuestos",
+      "policy",
+      "¿Cómo redondeo a diez céntimos o al céntimo?",
+      "Elige Hacia arriba a S/ 0.10 o Al céntimo más cercano. La opción superior no baja el neto para alcanzar un múltiplo. Simula con un costo que tenga decimales.",
+      "redondeo decimales"
+    ],
+    [
+      "Precios e impuestos",
+      "settings",
+      "¿El tipo de cambio se actualiza solo?",
+      "No. Fuente del tipo de cambio registra referencia manual; el administrador actualiza el valor según su política. Revisar antes del corte si cambió. No necesita llamar a un servicio externo desde el plugin.",
+      "tc dolar automatico"
+    ],
+    [
+      "Precios e impuestos",
+      "settings",
+      "¿Los precios de Deltron incluyen IGV?",
+      "Según la especificación se interpretan USD sin IGV. El plugin convierte y calcula el neto y la tasa configurada. Verifica las condiciones reales del proveedor y el tratamiento fiscal de la tienda con el responsable antes de aprobar.",
+      "usd impuesto incluido"
+    ],
+    [
+      "Precios e impuestos",
+      "wctax",
+      "¿Qué pasa si mi tienda no tiene IGV activado?",
+      "La descarga de catálogo y preparación de borradores pueden funcionar, pero no se deben habilitar escrituras de precio si el guard fiscal no es compatible. Revisa WooCommerce → Ajustes → General e Impuesto y el IGV del plugin. No inventes tasa ni desactives fiscalidad para saltar el bloqueo.",
+      "sin igv impuesto desactivado"
+    ],
+    [
+      "Precios e impuestos",
+      "wctax",
+      "¿Puedo trabajar con un IGV de 0%?",
+      "El campo admite cero, pero esto no implica que toda venta sea exonerada ni elimina el guard fiscal. La moneda, configuración de impuestos, clase/tasa y política comercial deben ser compatibles. Confirma régimen fiscal con el responsable antes de autorizar precio.",
+      "exonerado cero impuestos"
+    ],
+    [
+      "Precios e impuestos",
+      "wctax",
+      "¿Por qué parece que se suma IGV dos veces?",
+      "Comprueba si WooCommerce espera precios introducidos con impuestos o sin ellos. El plugin escribe neto en una configuración compatible de entrada sin impuestos; WooCommerce calcula el total. Revisa clase, tasa, país y dirección de cálculo; no sumes IGV manualmente al neto.",
+      "doble igv precio bruto"
+    ],
+    [
+      "Precios e impuestos",
+      "sim",
+      "¿Qué diferencia existe entre precio neto y precio final?",
+      "Neto es antes de IGV. Bruto es neto más impuesto. Ejemplo S/450 neto y 18% = S/531 bruto. La tienda puede mostrar un formato distinto según sus ajustes; compara ambos correctamente.",
+      "neto bruto subtotal"
+    ],
+    [
+      "Precios e impuestos",
+      "preview",
+      "¿Por qué mi precio guardado difiere del simulado?",
+      "Revisa costo del corte vigente, moneda, TC, reglas específicas, comisiones, mínimo, redondeo, clase fiscal, umbral, protección manual y ofertas propias. Comprueba normal vs rebajado y neto vs bruto. El simulador no escribe ni certifica elegibilidad.",
+      "diferencia precio actual"
+    ],
+    [
+      "Precios e impuestos",
+      "prices",
+      "¿Qué pasa si el precio sube o baja mucho?",
+      "Se retiene si incumple el umbral de revisión configurado u otro control. Revisa Vista previa comercial diaria y origen del nuevo importe; aprueba la variación solo mediante el flujo explícito y copia previa si es elegible. No subas el umbral a ciegas.",
+      "variacion 20% precio sospechoso"
+    ],
+    [
+      "Precios e impuestos",
+      "review",
+      "¿El simulador de revisión cambia el umbral real?",
+      "No. Es un cálculo hipotético. Para cambiar el umbral operativo entra en Configuración y aprobaciones → Opciones de precio y guarda preferencias después de acordar el valor.",
+      "simulador revisar variacion"
+    ],
+    [
+      "Precios e impuestos",
+      "prices",
+      "¿Se actualizan todos los precios al guardar utilidad o TC?",
+      "No inmediatamente. Los ajustes se usan en posteriores operaciones comerciales autorizadas y vigentes. El umbral y protecciones pueden retener cambios; no fuerces una descarga para eso.",
+      "guardar configuracion actualizar precio"
+    ],
+    [
+      "Precios e impuestos",
+      "product",
+      "¿Cómo conservar mi precio manual aunque el proveedor cambie?",
+      "En producto Deltron simple, marca Proteger precio manual y guarda. El motor omite actualizaciones protegidas; puede retener ofertas que necesitarían modificar importe. Evalúa antes de quitar protección.",
+      "bloquear precio personal"
+    ],
+    [
+      "Precios e impuestos",
+      "history",
+      "¿Cómo vuelvo al precio que tenía antes?",
+      "Consulta Woo ID en Historial de precios, revisa comparación y protección de recuperación. Usa Restaurar precio solo si copia elegible y confirmada; habrá copia previa. No uses copias ficticias ni modifiques DB a mano.",
+      "rollback precio anterior"
+    ],
+    [
+      "Precios e impuestos",
+      "wctax",
+      "¿Funciona en dólares o con precios introducidos incluyendo impuestos?",
+      "El guard real exige política compatible con PEN y precios introducidos sin impuestos. La simulación fiscal puede mostrar otros escenarios, pero no habilita la escritura real en configuraciones incompatibles. No cambies moneda de una tienda en operación sin plan comercial.",
+      "moneda usd fiscal"
+    ],
+    [
+      "Catálogo e identidad",
+      "cat",
+      "¿Qué es una captura o snapshot?",
+      "Una copia local de los datos recibidos que tiene fecha, estado y conteo. Permite revisar sin llamar otra vez a Deltron. Catálogo (identidad/atributos/campañas) e inicio-día (precio/stock comercial) son independientes. Una captura incompleta no sustituye a una validada.",
+      "base datos cache almacen"
+    ],
+    [
+      "Catálogo e identidad",
+      "cathead",
+      "¿Deltron tiene un millón de productos y solo estamos descargando tres mil?",
+      "El modo Completa recibe el catálogo que la API autorizada entrega en ese corte. No representa necesariamente todos los productos que existan en el negocio de Deltron; el alcance depende de su cuenta, API y disponibilidad. Verifica declarados/recibidos y estado completo, no supongas que existen páginas adicionales.",
+      "3000 cantidad productos millones"
+    ],
+    [
+      "Catálogo e identidad",
+      "cat",
+      "¿Por qué no aparecen todos los productos en WooCommerce al descargar?",
+      "La descarga guarda catálogo; no equivale a crear ni publicar. Preparación crea candidatos elegibles en borrador, mapeos y conflictos pueden retener otros. El explorador muestra datos guardados aunque no haya ficha publicada.",
+      "importacion productos faltan"
+    ],
+    [
+      "Catálogo e identidad",
+      "cat",
+      "¿Por qué no puedo descargar otra vez hoy?",
+      "Se limita la descarga completa por ventana de 24 horas conforme a política conservadora y cuota. Usa catálogo activo y explorador; espera si corresponde. No borres historial ni cambies cuota para forzar otra.",
+      "una descarga dia"
+    ],
+    [
+      "Catálogo e identidad",
+      "cat",
+      "¿Qué pasa si se interrumpe la captura a mitad?",
+      "Una incompleta se mantiene pendiente y no reemplaza la activa. Revisa el monitor y usa Continuar captura cuando el guard lo permita; no elimines checkpoint ni declares completo un resultado parcial.",
+      "interrumpida corte reanudar"
+    ],
+    [
+      "Catálogo e identidad",
+      "approval",
+      "¿Debo utilizar descarga paginada?",
+      "El modo Completa (documentación Xpand) es normal. Paginada es experimental y cada página gasta cuota; no usar para probar límites con una cuenta real. Si Deltron modifica contrato, coordina con soporte técnico.",
+      "paginacion api xpand"
+    ],
+    [
+      "Catálogo e identidad",
+      "explorerall",
+      "¿Cómo busco entre todos los productos recibidos?",
+      "Abre Explorador comercial con ámbito todos los productos (también disponible desde Buscar en todo el catálogo en Catálogo y lotes). Busca SKU/nombre/parte y aplica filtros. La búsqueda local no consume API ni se restringe a los primeros veinte.",
+      "buscar todos catalogo filtro"
+    ],
+    [
+      "Catálogo e identidad",
+      "received",
+      "¿Qué significa pending, review, draft_created, updated o excluded?",
+      "pending está pendiente de procesamiento; review necesita revisión; draft_created tiene borrador creado; updated indica procesamiento comercial; excluded excluido. Revisa ID y motivos en el monitor. Un estado no implica publicación o precio modificado necesariamente.",
+      "estatus codigo estado"
+    ],
+    [
+      "Catálogo e identidad",
+      "categories",
+      "¿Qué pasa si falta una categoría o no existe en WooCommerce?",
+      "El candidato puede quedar en revisión. Decide la categoría real desde Equivalencias de categorías; crea taxonomía en WooCommerce si está autorizada y guarda mapeo. Reevaluar candidatos tras corregir, no asignar categoría arbitraria por fuerza.",
+      "categoria ausente mapeo"
+    ],
+    [
+      "Catálogo e identidad",
+      "brands",
+      "¿Cómo asigno marcas de Deltron a mi catálogo?",
+      "En Equivalencias de marcas → Agregar o actualizar equivalencia, selecciona origen y destino existentes, guarda. Verifica que el destino pertenezca a la taxonomía de marca correcta en tu instalación.",
+      "marca equivalencia"
+    ],
+    [
+      "Catálogo e identidad",
+      "retry",
+      "¿Cómo recupero candidatos retenidos por categoría o duplicado?",
+      "Soluciona causa específica; después Reevaluar candidatos retenidos confirma solo estados en revisión sin ID de producto. Verifica monitor. Si colisión pertenece a producto ajeno, no la resuelvas apropiándote del SKU.",
+      "revisar nuevamente retenidos"
+    ],
+    [
+      "Catálogo e identidad",
+      "audit",
+      "¿Cómo compruebo diez productos sin crearlos?",
+      "En Vista previa de importación → Comprobar lote (maximo 10 SKU), pega un código interno por línea, Analizar lote. No gasta API ni crea productos. Luego, una prueba separada de importación real debe verificar IDs creados y no duplicados.",
+      "dry run prueba 10"
+    ],
+    [
+      "Catálogo e identidad",
+      "drafts",
+      "¿Cómo hago la prueba real de diez productos?",
+      "Tras mapear y validar captura, en Preparación de productos → Importar productos elige lote 10, confirma y crea borradores revisables. Registra los SKU/ID realmente creados; revisa fichas y repite procesamiento autorizado para comprobar que el mismo SKU no se duplica. El lote selecciona pendientes elegibles, no los SKU pegados al simulador.",
+      "importar 10 acceptance idempotencia"
+    ],
+    [
+      "Catálogo e identidad",
+      "drafts",
+      "¿Necesito publicar todos los productos recibidos?",
+      "No. Los nuevos llegan como borradores ocultos, sin precio ni inventario comercial; verifica y publica solo los que correspondan a tu tienda. No hay publicación masiva automática en este flujo.",
+      "publicacion masiva nuevos"
+    ],
+    [
+      "Catálogo e identidad",
+      "products",
+      "¿Por qué el producto publicado sigue sin aparecer en la tienda?",
+      "Revisa visibilidad del catálogo, estado publicado, categoría y stock en WooCommerce. Los borradores nacen ocultos; publicar no obliga a cambiar visibilidad. También pueden existir filtros del tema o caché. Confirma identidad y autorización de precio/stock antes de mostrar a clientes.",
+      "visible oculto tienda"
+    ],
+    [
+      "Catálogo e identidad",
+      "identity",
+      "¿Cómo evito un SKU duplicado si ya tengo el mismo modelo?",
+      "Comprueba ID Woo y SKU Deltron, y revisa Vista previa de importación. Un modelo/part_number puede repetirse en diferentes productos; si un SKU global pertenece a otro origen, no se importa ni vincula automáticamente por coincidencia. Requiere decisión del administrador sin alterar ajenos.",
+      "duplicado part number colision"
+    ],
+    [
+      "Catálogo e identidad",
+      "drafts",
+      "¿Qué pasa si vuelvo a importar un producto ya creado?",
+      "El registro de vínculo e identidad identifica el SKU y evita un segundo borrador cuando todo coincide. Si hay conflicto o registro incompleto, lo retiene. Revisa IDs y no borres vínculos para reintentar.",
+      "reimportar idempotencia duplicar"
+    ],
+    [
+      "Catálogo e identidad",
+      "products",
+      "¿Puedo convertir un borrador en publicado directamente?",
+      "Sí, el administrador lo revisa en WooCommerce y publica manualmente si aprueba. Comprueba visibilidad, clase fiscal, identidad y situación comercial. No uses publicación como sustituto de la revisión; el producto seguirá sujeto a la sincronización autorizada.",
+      "aprobar borrador publicar"
+    ],
+    [
+      "Catálogo e identidad",
+      "product",
+      "¿Si edito el nombre o descripción lo vuelve a sobrescribir?",
+      "La sincronización comercial de vinculados actualiza precio/stock autorizados, no nombre ni descripción. Las condiciones se agregan dinámicamente. No uses herramientas de importación ajenas que reescriban la misma ficha.",
+      "nombre descripcion manual"
+    ],
+    [
+      "Catálogo e identidad",
+      "taxbatch",
+      "¿Cómo asigno la clase fiscal a muchos borradores?",
+      "Usa Clase fiscal de borradores Deltron, elige lote 10, 25 o 50, confirma asignación fiscal y pulsa Asignar IGV Deltron por lote. Asegura clase compatible; no modifica otros productos ni tasas globales.",
+      "asignar igv lote"
+    ],
+    [
+      "Catálogo e identidad",
+      "cathealth",
+      "¿Qué pasa si Deltron elimina o descontinúa un artículo?",
+      "No se elimina ni despublica automáticamente. Salud del catálogo muestra ausentes, y la política de disponibilidad conserva datos con aviso o impide compra. Decide manualmente si ocultar o retirar cuando corresponda.",
+      "ausente descontinuado desaparecido"
+    ],
+    [
+      "Catálogo e identidad",
+      "received",
+      "¿Por qué el monitor muestra pocos creados aunque haya miles de pendientes?",
+      "La creación está limitada por tamaño del lote, máximo diario, identidad y categorías. Los demás permanecen pendientes o revisión; no significa que se hayan perdido. Revisar estado del corte y cola.",
+      "pocos productos cantidad limite"
+    ],
+    [
+      "Catálogo e identidad",
+      "planner",
+      "¿El planificador ejecuta los lotes automáticamente?",
+      "No, únicamente calcula distribución hipotética. Configura programación y permisos en Catálogo y lotes, no en el simulador.",
+      "planificar simulación lote"
+    ],
+    [
+      "Stock y disponibilidad",
+      "stock",
+      "¿Cómo se calcula el stock de Lima combinada?",
+      "Usa Principal 000, Surquillo 005 y Compuplaza 007; si hay más de 20 usa referencia conservadora de hasta 20 por almacén. Suma cantidades verificadas y resta reserva una sola vez. Ejemplo 12+8+10 = 30, reserva 10 → stock 20.",
+      "lima combinada sumar almacenes"
+    ],
+    [
+      "Stock y disponibilidad",
+      "stock",
+      "¿Puedo usar un solo almacén?",
+      "Sí, selecciona un almacén/grupo permitido por la configuración y confirma autorización de inventario. Usa la reserva acordada. No sumes provincias si la política comercial no las incluye.",
+      "almacen principal surquillo compuplaza"
+    ],
+    [
+      "Stock y disponibilidad",
+      "stock",
+      "¿Qué pasa si la reserva es 10 y hay solamente 8 unidades?",
+      "El stock utilizable es cero, nunca -2. Cantidades desconocidas no son cero confirmado. Si los datos faltan o no son verificables, se retienen en vez de inventar disponibilidad.",
+      "stock negativo reserva menor"
+    ],
+    [
+      "Stock y disponibilidad",
+      "stock",
+      "¿Qué significa que Deltron tenga 20+ o hay_mas?",
+      "Para Lima combinada se usa un límite inferior conservador, hasta 20 por almacén, respetando valores inferiores informados. No se promete stock exacto ni se multiplica una cantidad desconocida.",
+      "20+ hay mas cantidad"
+    ],
+    [
+      "Stock y disponibilidad",
+      "stock",
+      "¿Por qué el stock del proveedor y WooCommerce no coinciden?",
+      "WooCommerce usa almacenes autorizados, reserva, límites conservadores y deducciones de ventas del mismo corte. Además puede haber protección manual o datos antiguos. Compara captura comercial, cálculo y ficha; no igualar stock bruto a ciegas.",
+      "stock diferente inventario"
+    ],
+    [
+      "Stock y disponibilidad",
+      "preview",
+      "¿Qué pasa si vendo una unidad hoy y sincronizo otra vez?",
+      "El checkpoint comercial evita restablecer inventario ya descontado dentro del mismo corte. Por ejemplo 20 → venta de 1 → 19; repetir el trabajo del mismo corte no vuelve a 20. WooCommerce gestiona reducción/restauración de pedidos según su estado/configuración.",
+      "pedido orden sep compra cancelar"
+    ],
+    [
+      "Stock y disponibilidad",
+      "preview",
+      "¿Qué pasa si cancelo un pedido?",
+      "WooCommerce puede devolver stock según gestión del pedido y su estado. Comprueba la ficha y el registro de pedido; el plugin no crea compras ni confirma disponibilidad con Deltron. No ajustes DB para simular devolución.",
+      "cancelacion reponer pedido"
+    ],
+    [
+      "Stock y disponibilidad",
+      "availability",
+      "¿El plugin asegura stock en tiempo real?",
+      "No. Inicio-día representa el corte inicial; la tienda muestra disponibilidad referencial. Precio y stock finales se confirman con Deltron al realizar el pedido. Reserva reduce riesgo, no reserva físicamente unidades.",
+      "tiempo real garantia inventario"
+    ],
+    [
+      "Stock y disponibilidad",
+      "availability",
+      "¿Qué pasa si falla la API y el producto sigue vendiéndose?",
+      "Conservar datos y mostrar advertencia mantiene datos previos con aviso; Impedir compra hasta contar con datos válidos bloquea la compra cuando corresponda. Acordar política con el responsable de la tienda; el plugin no hace desaparecer la ficha.",
+      "api caida compra datos viejos"
+    ],
+    [
+      "Stock y disponibilidad",
+      "product",
+      "¿Puedo cambiar stock manualmente y evitar que se sobrescriba?",
+      "Marca Proteger inventario manual en Datos del producto → General y guarda, si es un producto elegible. Revisa stock local y ofertas, porque cambiar protección puede afectar aptitud promocional. No quites protección sin validar.",
+      "inventario manual bloqueo"
+    ],
+    [
+      "Stock y disponibilidad",
+      "products",
+      "¿Por qué el borrador muestra cantidad pero no puedo venderlo?",
+      "La gestión de stock puede estar desactivada y el estado sin existencias. Los borradores no tienen inventario comercial ni precio apto para venta. Revisa gestión y estado de la ficha, no interpretes cualquier número como disponibilidad.",
+      "borrador stock cero sin precio"
+    ],
+    [
+      "Imágenes",
+      "received",
+      "¿Por qué dice Imagen disponible y no aparece una foto en mi producto?",
+      "Significa que existe referencia de origen; no demuestra importación. Comprueba Diagnostico de imagenes del SKU, imagen principal y galería de WooCommerce. Procesa lote de imágenes si es elegible y autorizado.",
+      "imagen disponible foto no carga"
+    ],
+    [
+      "Imágenes",
+      "media",
+      "¿Se duplican imágenes si proceso un lote otra vez?",
+      "Se comprueban asociaciones y huellas SHA-256 de bytes para reutilizar medios, incluso cuando cambie la URL pero sean los mismos bytes. No se garantiza deduplicar medios de otros plugins ajenos. Revisa cursor y resultado.",
+      "duplicar fotos hash"
+    ],
+    [
+      "Imágenes",
+      "media",
+      "¿Qué ocurre si Deltron cambia la imagen manteniendo la misma URL?",
+      "El motor revisa bytes/huella al procesar imágenes, de modo que una URL idéntica no basta para asumir imagen idéntica. Sólo cambia medios elegibles controlados y conserva los manuales.",
+      "url igual contenido diferente"
+    ],
+    [
+      "Imágenes",
+      "media",
+      "¿Por qué me dice cero procesadas o cero descargas nuevas?",
+      "Puede haber terminado el cursor, omitido referencias inválidas, encontrado medios iguales o estar protegido. Los recorridos no equivalen a descargas. No reinicies por cero cambios si todo ya estaba correcto.",
+      "0 descargas cursor terminado"
+    ],
+    [
+      "Imágenes",
+      "received",
+      "¿Qué es blanco.jpg o una foto no válida?",
+      "blanco.jpg es un marcador omitido. Si la URL no devuelve un medio permitido, falla o no está disponible, el proceso lo omite o retiene. No sustituye imágenes con archivos desconocidos; revisa diagnóstico.",
+      "placeholder imagen blanca"
+    ],
+    [
+      "Imágenes",
+      "product",
+      "¿Cómo conservar una foto o galería editada manualmente?",
+      "Marca Proteger imagen manual en Datos del producto → General y guarda. Se conserva la foto principal y galería; el importador solo trabaja espacios vacíos o medios propios elegibles. No borrar medios de otros productos.",
+      "proteger foto manual galeria"
+    ],
+    [
+      "Imágenes",
+      "media",
+      "¿Cuántas imágenes se importan y consume cuota?",
+      "La lógica de medios importa foto principal y hasta cinco de galería según referencias elegibles, en tandas y con límite de nuevas descargas por ejecución. Descargar medios usa red/hosting y no implica llamada al endpoint catálogo por cada imagen.",
+      "galeria cinco limite API"
+    ],
+    [
+      "Imágenes",
+      "media",
+      "¿Cuándo uso Reiniciar recorrido (para revisar omisiones o errores anteriores)?",
+      "Solo cuando necesitas volver a examinar omisiones/errores después de corregir su causa. El recorrido normal se reanuda desde cursor. Reiniciar no obliga a duplicar imágenes ni sustituye revisar protecciones.",
+      "reiniciar cursor fotos"
+    ],
+    [
+      "Imágenes",
+      "received",
+      "¿Puedo importar solo la foto de un SKU?",
+      "Si existe acción disponible para el vínculo elegible en Ver productos recibidos → Detalle, pulsa Importar foto o Importar galeria según corresponda; modifica medios locales y puede realizar descargas. Confirma que es el producto correcto.",
+      "foto individual galeria sku"
+    ],
+    [
+      "Promociones",
+      "p_auth",
+      "¿Las promociones se activan solas al instalar?",
+      "No. Se necesita autorización de ofertas de ESTA instalación y, para la automatización, autorización específica de descubrimiento o SKU. Requiere captura vigente, actualización de precios y controles comerciales. Guardar política de costos no basta.",
+      "activar ofertas por defecto"
+    ],
+    [
+      "Promociones",
+      "p_auth",
+      "¿Se puede habilitar en otro dominio?",
+      "Sí, 1.0.0 y posteriores permiten autorización local explícita sin dominio específico, respetando permisos y veto de servidor. No se transfiere automáticamente la autorización de otro sitio o de versiones de piloto.",
+      "dominio desbloquear instalacion"
+    ],
+    [
+      "Promociones",
+      "p_auto",
+      "¿Por qué la casilla de confirmación se desmarca al guardar?",
+      "Es intencional: confirmación autoriza esa operación de guardado, no es un ajuste persistente. Comprueba que Habilitar gestión de ofertas en esta instalación y Buscar automáticamente todos los candidatos publicados y vinculados sigan activos según corresponda.",
+      "confirmacion checkbox desmarcado"
+    ],
+    [
+      "Promociones",
+      "p_policy",
+      "¿Cómo resuelvo una diferencia de precios entre el catálogo y el detalle de una misma campaña?",
+      "Configura Discrepancias del mismo ID y Diferencia máxima (%) respecto al menor costo. En modo Mayor costo informado (provisional), dentro del límite se toma el mayor costo del mismo ID para proteger utilidad. Si excede, se retiene; no aumentar tolerancia a ciegas. Es política local, no confirmación de factura.",
+      "desfase diferencia costo promocion"
+    ],
+    [
+      "Promociones",
+      "p_policy",
+      "¿Cómo se calcula el porcentaje de desfase?",
+      "Se compara diferencia absoluta respecto al menor: (mayor - menor) / menor × 100. Ejemplo USD1149 vs USD1146: 3/1146 × 100 ≈ 0,262%. Con tolerancia 5% podría aceptarse el mayor si se cumplen demás controles.",
+      "formula diferencia tolerancia 5%"
+    ],
+    [
+      "Promociones",
+      "p_policy",
+      "¿Qué pasa si la diferencia es mayor al 5%?",
+      "Si 5% es la tolerancia guardada y la diferencia la supera, la campaña queda retenida. Ejemplo 100 vs 108 = 8%, no se toma automáticamente. Revisa factura/condiciones con proveedor, el mismo ID y evidencia; no fuerces una rebaja.",
+      "8% discrepancia retenida"
+    ],
+    [
+      "Promociones",
+      "p_policy",
+      "¿Puedo poner tolerancia 0% o un porcentaje distinto?",
+      "Admite 0–20%. Cero o modo estricto impide aceptar discrepancias según modo. Ajusta solo tras decisión comercial y valida con ejemplos. No reemplaza la confirmación de facturación ni cubre otras inconsistencias.",
+      "limite cero modo estricto"
+    ],
+    [
+      "Promociones",
+      "p_policy",
+      "¿Se elige el precio mayor o el menor cuando hay varias promociones?",
+      "Primero se concilia cada ID por separado: mayor costo de sus fuentes cuando es tolerable. Después se elige el menor costo entre campañas individuales válidas, no el mayor de todas ni el mínimo de valores contradictorios. Debe ser inferior al regular.",
+      "elegir campaña economica mayor menor"
+    ],
+    [
+      "Promociones",
+      "reconcile",
+      "¿Por qué el precio promocional general no coincide con una campaña?",
+      "Puede resumir otra condición, combinación o valor de la API que no identifica por sí solo un ID elegible. Usa Conciliar datos guardados, Explorador y detalle si hay cuota. Si no se explica la referencia o falta evidencia, se retiene.",
+      "promo general no coincide"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Qué pasa con una promoción de 2x1, 3+1 o compra mínima?",
+      "No se aplica automáticamente como descuento individual si exige comprar varias unidades o combo pagado. Solo una campaña individual confirmada puede aplicar a una unidad; regalos gratuitos verificables y diferentes pueden admitirse bajo condiciones estrictas.",
+      "combo multipack volumen cantidad"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Qué pasa si Deltron regala un producto adicional?",
+      "Si es distinto, explícitamente gratuito y acreditado en detalle con una sola unidad principal, puede admitirse la promoción individual. No se crea producto regalo ni se resta su valor del costo principal. Si condiciones no son claras, se retiene.",
+      "regalo gratis gift"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Cómo calcula el precio normal y el precio rebajado?",
+      "Normal = costo regular comercial del día con TC, margen, comisiones, mínimo y redondeo. Rebajado = costo promocional válido con la misma política. El precio rebajado debe quedar por debajo del normal. No se usa la rebaja anterior como precio normal.",
+      "precio regular sale descuento"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Qué pasa si el redondeo o precio mínimo deja normal y rebajado iguales?",
+      "No hay una rebaja real válida. El motor no inventa un descuento para que se vean dos precios; conserva/gestiona el regular según evidencias y propiedad.",
+      "redondeo promocion precio igual"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Por qué una promoción aparece disponible en Deltron pero no se aplica?",
+      "Revisa vigencia, SKU/ID, regular y promo general, detalle, tipo individual, cobertura de stock, políticas de almacén/reserva, utilidad/fiscalidad, protecciones, cuota, enlace activo, autorización e historial. Ver una campaña no es prueba de que sea apta.",
+      "oferta no aplica retenida"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Qué pasa si la promoción tiene menos stock que mi inventario local?",
+      "Una oferta global WooCommerce afectaría todas las unidades vendibles; el motor exige cobertura de la cantidad local dentro de stock promocional utilizable. Si falta cobertura, se retiene en vez de vender unidades sin respaldo. No cambia inventario para hacerla entrar.",
+      "cobertura stock promo menor"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Cómo se calcula stock promocional combinado?",
+      "Se usa la intersección ordinaria y promocional por almacén autorizado, antes de descontar la reserva una sola vez. No se atribuye stock de un almacén que no tiene campaña. Existencia desconocida no equivale a cero ni a cobertura.",
+      "lima campaña inventario"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Qué ocurre cuando vence una promoción?",
+      "El motor verifica propiedad de la oferta y programa retirada/restauración de regular validado al vencer. No la extiende más allá de la fecha de campaña o siguiente medianoche Lima, la que ocurra primero. Si retirada pendiente o estado incierto, puede bloquear compra; el siguiente corte reevalúa normal.",
+      "expirar vencimiento medianoche"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Qué pasa si se renueva la misma promoción al día siguiente?",
+      "Se reevaluará con el corte comercial nuevo, detalle, costo, stock y vigencia. Si supera controles se puede aplicar de nuevo. No se conserva a ciegas el precio de ayer ni se asume mismo descuento.",
+      "renovacion campaña siguiente dia"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Qué pasa si Deltron no responde cuando vence la oferta?",
+      "Fallo no confirma inexistencia de campaña. El plugin no extiende una oferta vencida por falta de evidencia; revisa restauración y propiedad. Si la retirada no se completa, consulta estado, pausa/coordina si procede, no fuerces escrituras repetidas.",
+      "fallo API vencimiento oferta"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Se respeta una oferta que yo creé manualmente?",
+      "Sí, una oferta manual o alterada externamente no se considera propiedad verificada de Deltron y se conserva/retiene. No borrar metadatos ni marcarla como propia para forzar una retirada.",
+      "descuento manual propiedad"
+    ],
+    [
+      "Promociones",
+      "p_policy",
+      "¿El mayor costo asegura que Deltron me facture ese importe?",
+      "No. Es una política provisional conservadora para proteger utilidad ante datos discrepantes, no garantía contractual. Confirma condiciones, zona de fecha, factura y stock al hacer el pedido.",
+      "factura precio proveedor"
+    ],
+    [
+      "Promociones",
+      "explorer",
+      "¿El Explorador comercial consulta Deltron al buscar o paginar?",
+      "No. Recorre la captura completa local; filtros y paginación no consumen API. El detalle remoto solo cuando pulsas el botón explícito de consultar seleccionadas o una operación remota autorizada.",
+      "buscar filtro consulta libre"
+    ],
+    [
+      "Promociones",
+      "explorer",
+      "¿Por qué un producto sale varias veces en el Explorador?",
+      "Cada fila puede representar una campaña del mismo SKU. Compara por ID; eso no significa fichas Woo duplicadas. Los productos sin campaña pueden aparecer una vez con ámbito completo.",
+      "varias filas campaña"
+    ],
+    [
+      "Promociones",
+      "explorer",
+      "¿Qué significa Candidata local, Sin detalle o Referencia?",
+      "Candidata local o controles locales correctos no autorizan oferta. Sin detalle indica que no hay evidencia suficiente guardada. Referencia usa la regla por ID para comparar costos, no reemplaza la fuente original. Consulta detalle solo cuando sea necesario.",
+      "shortlist candidato evidencia"
+    ],
+    [
+      "Promociones",
+      "explorer",
+      "¿Puedo consultar los detalles de cien promociones a la vez?",
+      "No desde el lote de detalle del explorador: selecciona máximo cinco y consulta secuencialmente. El guard mantiene cuotas y puede detener por error. La automatización tiene su cola propia y no conviene duplicar peticiones manuales.",
+      "5 promociones limite lote"
+    ],
+    [
+      "Promociones",
+      "p_preflight",
+      "¿Cómo compruebo que una oferta puede aplicarse sin tocar el producto?",
+      "Comprobar adaptador WooCommerce verifica controles locales. Revisar oferta del día y conciliación usan datos guardados; evaluar evidencias reales consulta API. La simulación del ejecutor no escribe; ninguna reemplaza la validación final de una operación real.",
+      "dry run promocion simulación"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Cómo aplico una promoción de un solo producto manualmente?",
+      "Autoriza primero ofertas en la instalación. En Gestión de ofertas — referencia comercial diaria, usa SKU interno y Revisar oferta del día. Elige Validar y aplicar/actualizar la oferta más económica, confirma las consultas y modificación real, pulsa Ejecutar gestión de oferta. Verifica la lectura posterior. Respeta cuotas y no repitas si queda incierto.",
+      "ejecutar aplicar oferta sku"
+    ],
+    [
+      "Promociones",
+      "p_daily",
+      "¿Cómo retiro manualmente una oferta aplicada por Deltron?",
+      "En la misma gestión por SKU elige Retirar oferta propia de Deltron, confirma y ejecuta si la propiedad está verificada. No retira ofertas de terceros o cambios externos. Revisa resultado y copia regular recuperada.",
+      "retirar desactivar rebaja propia"
+    ],
+    [
+      "Promociones",
+      "p_auto",
+      "¿Debo rellenar los SKU prioritarios?",
+      "No para descubrimiento automático. El campo admite hasta diez publicados y vinculados; solo ordena/prioriza autorizaciones explícitas. Para todos los candidatos, marca búsqueda automática y confirma. Prioridad no significa total máximo diario diez.",
+      "lista vacia prioridad 10"
+    ],
+    [
+      "Promociones",
+      "p_auto",
+      "¿Cómo funciona la cola automática y cuánto tarda?",
+      "Tras lotes comerciales se genera cola de todos los candidatos elegibles y ofertas propias si búsqueda activa. Procesa un SKU por turno con separación mínima de dos minutos, hasta cinco campañas; cuotas/errores pueden aplazar. No hay hora exacta de fin garantizada.",
+      "cola tiempo demora automatica"
+    ],
+    [
+      "Promociones",
+      "p_auto",
+      "¿Por qué la cola está esperando por cuota?",
+      "El guard puede esperar a que pase una ventana o cooldown 429; se reprograma el SKU pendiente, no debe repetirse en bucle. Revisa cuotas reales y última ejecución; no limpies la tabla ni fuerces la misma acción.",
+      "esperando 429 reanudar cola"
+    ],
+    [
+      "Promociones",
+      "p_auto",
+      "¿Qué pasa si llega un nuevo corte con la cola anterior incompleta?",
+      "Se conserva resumen de la anterior y se genera cola del nuevo corte elegible. Comprueba captura anterior y actual y los resultados. No prolongues una oferta sin validar por tratar de terminar una lista vieja.",
+      "captura anterior cola incompleta"
+    ],
+    [
+      "Promociones",
+      "p_auth",
+      "¿Qué pasa si desactivo la autorización mientras existen ofertas propias?",
+      "Revocar bloquea nuevas escrituras y vacía autorización automática; ofertas propias pendientes pueden impedir compras. Antes de revocar, detén automatización y retira las propias de manera controlada. Si ya revocaste, coordina revisión de propiedad/restauración bajo autorización.",
+      "revocar bloqueo compra"
+    ],
+    [
+      "Promociones",
+      "p_auth",
+      "¿Por qué no puedo habilitar ofertas aunque marco la casilla?",
+      "Revisa permiso administrador, confirmación expresa, identificación de instalación y veto de servidor. Si el servidor ha bloqueado la ejecución no lo eludas; consulta al responsable. Guardar automatización tampoco sustituye la autorización.",
+      "bloqueo autorizacion permiso"
+    ],
+    [
+      "Promociones",
+      "preview",
+      "¿Una promoción cambia también el stock o el nombre?",
+      "La escritura de oferta cambia importes/fechas propios verificados, no el inventario ni nombre. La sincronización ordinaria de stock es otra operación con sus permisos. El regalo no se importa como artículo.",
+      "campo producto sale"
+    ],
+    [
+      "Términos y garantías",
+      "terms",
+      "¿Cómo configuro garantía por categoría?",
+      "Elige categoría WooCommerce, pulsa Editar categoría, indica meses y texto aprobados; Guardar condiciones. Vacío significa no informar garantía si corresponde. Revisa ficha pública de producto propio vinculado publicado.",
+      "garantia meses configurar"
+    ],
+    [
+      "Términos y garantías",
+      "terms",
+      "¿Cómo elimino los términos y garantía de una categoría?",
+      "Selecciona la categoría, deja ambos campos vacíos y pulsa Guardar condiciones. Se elimina la regla local; no se modifica la descripción guardada del producto.",
+      "quitar terminos categoria"
+    ],
+    [
+      "Términos y garantías",
+      "product",
+      "¿Puedo poner una garantía diferente para un producto?",
+      "Sí. Condiciones propias del producto permite sustituir términos de categoría, define Garantía (meses) y Términos propios o ambos vacíos. Guarda la ficha. La excepción tiene prioridad.",
+      "excepcion garantia"
+    ],
+    [
+      "Términos y garantías",
+      "terms",
+      "¿Qué pasa si un producto tiene dos categorías con condiciones distintas?",
+      "El motor evita mostrar condiciones contradictorias; define excepción clara por producto o corrige reglas de categorías. No presume garantía por el nombre del fabricante.",
+      "varias categorias conflicto"
+    ],
+    [
+      "Términos y garantías",
+      "terms",
+      "¿Se altera la descripción original del producto?",
+      "No, el texto de condiciones se añade dinámicamente en la descripción pública estándar de productos Deltron publicados vinculados. Tema personalizado puede mostrar contenido de otra manera; comprueba ficha real. No aplica a productos ajenos.",
+      "descripcion tema ficha"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "schedule",
+      "¿A qué hora sincroniza diariamente?",
+      "La descarga se programa a las 02:30 de la zona horaria WordPress, si habilitada y sin pausa; el corte comercial se valida en America/Lima. Los lotes posteriores son asíncronos y no finalizan necesariamente a la misma hora prevista.",
+      "horario madrugada cron"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "hosting",
+      "¿Por qué es importante cron de Hostinger?",
+      "WP-Cron puede depender de visitas. Una tarea de servidor periódica invoca el programador de esa instalación incluso sin tráfico, de modo que los trabajos programados tengan oportunidad de ejecutarse. Requiere acceso del responsable al hosting y verificación real.",
+      "cron hosting trafico"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "hosting",
+      "¿Debo tener mi PC encendida de madrugada?",
+      "No. El trabajo lo ejecutan WordPress y servidor de hosting cuando el programador funciona. No depende de que Visual Studio Code esté abierto ni del PC del administrador.",
+      "pc apagado automatico"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "hosting",
+      "¿Si cron se ejecuta cada cinco minutos gasta API cada cinco minutos?",
+      "No por el mero cron. WP-Cron despacha tareas vencidas; la descarga diaria mantiene su horario, cuota y guard. Algunos lotes/reintentos/ofertas pueden tener sus propios tiempos y consultas; no programes llamada directa a Deltron cada cinco minutos.",
+      "5 minutos cuota cron"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "hosting",
+      "¿Qué comando tengo que poner en el cron del hosting?",
+      "El administrador confirma binario PHP y ruta absoluta de wp-cron.php de ESTE WordPress. Ejemplo conceptual: /ruta/php /ruta/wordpress/wp-cron.php. No copies esa ruta literal. WP-CLI puede ejecutar eventos vencidos si disponible; verifica logs y ciclo sin visitas antes de desactivar WP-Cron.",
+      "comando cron php ruta"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "hosting",
+      "¿Debo desactivar WP-Cron o cambiar DNS?",
+      "No antes de confirmar alternativa funcional, permisos y plan de rollback. No cambia DNS, CDN, firewall ni cron de otras webs. Invoca únicamente el programador del sitio autorizado.",
+      "disable wp cron dns"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "health",
+      "¿Por qué no aparece próxima descarga diaria?",
+      "Verifica Programación diaria de Deltron guardada y estado de pausa. Revisa WooCommerce/diagnóstico, zona WordPress, eventos programados y cron de servidor. No provoques descargas manuales repetidas para crear el evento.",
+      "sin programacion proxima tarea"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "monitor",
+      "¿Por qué se programó 02:30 pero procesó después?",
+      "La hora planificada no garantiza ejecución exacta. WP-Cron depende de disparadores y las operaciones se separan en lotes/colas. Comprueba tiempos reales del monitor y cron sin tráfico, recursos PHP y cuotas.",
+      "retraso cron madrugada"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "pause",
+      "¿Cómo detengo el plugin sin desinstalarlo?",
+      "Marca Mantener sincronizacion pausada y guarda. Espera a que finalice cualquier escritura ya iniciada y revisa trabajos en monitor. La pausa no es una reversión; las ofertas propias que deban retirarse requieren revisión. No borres opciones o tablas.",
+      "pausar cancelar detenido"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "pause",
+      "¿Cómo reanudo la automatización?",
+      "Desmarca Mantener sincronizacion pausada y guarda una vez. Revisa que programación y permisos sigan activos. El mecanismo de recuperación retoma trabajo válido cuando corresponda; no fuerces otro proceso al mismo tiempo.",
+      "despausar recuperar"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "actions",
+      "¿Qué pasa si hay dos trabajos simultáneos?",
+      "El plugin emplea bloqueos para serializar lotes y escrituras, y guard de transporte. Si una tarea se encuentra ocupada se retiene o recupera cuando procede. No supone exclusión universal de pedidos y otros plugins; no dispares acciones manuales en paralelo.",
+      "concurrencia bloqueo get_lock"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "actions",
+      "¿Qué hago si Action Scheduler tiene una tarea fallida?",
+      "Consulta el error y el monitor, verifica cuota, datos, cron y estado de pausa. El plugin recupera trabajo autorizado y cursores cuando puede; no pulses Ejecutar repetidamente ni borres las acciones para reiniciar a ciegas. Algunos trabajos pertenecen a WP-Cron y no aparecen allí.",
+      "as fallida pendiente error"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "monitor",
+      "¿Qué hago si una escritura quedó incierta?",
+      "No repitas el guardado. Comprueba ficha WooCommerce, importe, fechas, propiedad, stock e historial y mensajes del monitor. Si hay inconsistencia, pausa y coordina recuperación o restauración elegible. Es más seguro retener que duplicar escritura.",
+      "incertidumbre timeout escritura"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "schedule",
+      "¿Cómo creo más borradores de forma automática?",
+      "Activa Preparar borradores nuevos durante la ejecución diaria y define Máximo de candidatos por día de 1 a 500, guarda. Tandas hasta diez; no equivale a publicar ni a crear el máximo si candidatos están retenidos.",
+      "lote automatico 500 borradores"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "schedule",
+      "¿Cómo habilito avisos de fallos por correo?",
+      "Marca la casilla de aviso en Programación diaria y guarda. Se envía al correo administrativo WordPress cuando procede, máximo uno por tipo/día. Comprueba la configuración en Ajustes → Generales y la entrega con el responsable.",
+      "email notificacion error"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "general",
+      "¿Por qué no llega un correo aunque el monitor dice enviado?",
+      "wp_mail puede aceptar el mensaje sin confirmar llegada al buzón. Revisa correo administrativo, spam, SMTP y registros de entrega del hosting con autorización. La limitación por tipo/día puede evitar repeticiones. No provoques errores API reales para probar.",
+      "correo enviado no llega smtp"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "history",
+      "¿Una copia de precios es igual a una copia de seguridad de toda la tienda?",
+      "No. Historial guarda importes y datos relevantes para recuperación comercial de un producto. Respaldo de sitio incluye DB, archivos y biblioteca. Conserva ambos y haz prueba en staging antes de restaurar.",
+      "backup sitio snapshot precio"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "history",
+      "¿Puedo restaurar cualquier registro de historial?",
+      "No, solo copias reales elegibles que superan protección de recuperación y confirmación. Una copia de ensayo no es restaurable. Si se modificó externamente el producto u oferta, revisa propiedad y respaldo antes de actuar.",
+      "restaurar copia test"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "monitor",
+      "¿Por qué el monitor no muestra todo el historial?",
+      "Las tablas muestran ventanas limitadas de operaciones y ejecuciones recientes, además de conteos del corte activo. No es una bitácora ilimitada. Guarda evidencias anonimizadas cuando se requiera aceptación.",
+      "logs limitados historial"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "diagnostics",
+      "¿Qué comprueba realmente Diagnóstico?",
+      "Verifica componentes, tablas, índices y prueba matemática local. No prueba que cron sin tráfico funcione, que Deltron responda hoy, que llegue correo, ni que una promoción facture igual. Las pruebas reales deben documentarse por separado.",
+      "diagnostico 13 pruebas"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "plugins",
+      "¿Cómo vuelvo a una versión anterior si algo falla?",
+      "Pausa, espera trabajo en curso, respalda DB/archivos, verifica propiedad de ofertas y restaura código compatible y datos según plan. No desinstales ni borres tablas. Si la versión anterior no permite retirar ofertas registradas, coordina la recuperación antes de revertir; valida en copia.",
+      "rollback version anterior"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "panel",
+      "¿Qué falta comprobar al pasar a otra tienda real?",
+      "Conexión e IP autorizada, cuotas reales, fiscalidad, productos propios intactos, importación sin duplicados, medios, stock/precio, ofertas autorizadas y vencimiento, checkout, cron sin tráfico, no concurrencia, correos y rollback. Los ensayos de software no son aprobación de la infraestructura del nuevo sitio.",
+      "produccion checklist aceptacion"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "tools",
+      "¿A quién recurro si no encuentro respuesta?",
+      "Contacta al desarrollador o responsable de mantenimiento. Incluye versión del plugin, pantalla exacta, fecha/hora, estado del corte, mensaje anonimizado y pasos previos. No envíes claves, tokens, datos de clientes o secretos del hosting.",
+      "soporte contacto ayuda"
+    ],
+    [
+      "Conexión y cuotas",
+      "storetest",
+      "¿La prueba local de almacenamiento consulta Deltron?",
+      "No. Probar almacenamiento local crea un registro ficticio de estado test para comprobar tablas locales. No activa datos reales ni modifica productos. No hace falta repetirla para ver la captura diaria.",
+      "almacenar test ficticio"
+    ],
+    [
+      "Precios e impuestos",
+      "priceapprove",
+      "¿Dónde apruebo un precio retenido por variación inusual?",
+      "En Conexion API → Operaciones comerciales → Vista previa comercial diaria, introduce ID y SKU y pulsa Calcular vista previa diaria sin marcar ensayo. Si aparece Revisión de precio inusual, revisa importe y marca Autorizo exclusivamente este precio regular, sin cambiar stock ni ofertas; pulsa Aprobar precio revisado. Si no aparece, revisa pausa, permiso, captura, protección y ofertas existentes.",
+      "aprobar precio revisado umbral"
+    ],
+    [
+      "Precios e impuestos",
+      "priceapprove",
+      "¿Qué pasa si el precio cambia mientras reviso la aprobación?",
+      "La aprobación compara corte, precio anterior y nuevo con lo revisado. Si cambió, pide calcular una nueva vista previa. No confirmes datos antiguos ni repitas después de un resultado incierto; verifica historial y ficha.",
+      "precio cambió vista previa concurrencia"
+    ],
+    [
+      "Catálogo e identidad",
+      "retry",
+      "¿Sirve la pausa para bloquear toda operación manual?",
+      "La pausa detiene programación y escrituras comerciales protegidas; ciertas operaciones de administración como descarga manual autorizada, lectura, configuración y creación manual de borradores siguen disponibles según sus controles. No sustituye retirar permisos ni evitar acciones manuales.",
+      "pausa manual descargar"
+    ],
+    [
+      "Catálogo e identidad",
+      "activation",
+      "¿Necesito activar manualmente la captura comercial cada madrugada?",
+      "No si el ciclo automático está habilitado, funciona y valida el corte. La activación manual existe para una captura real elegible en pausa, no para uso diario repetitivo. Consulta el panel y monitor antes de gastar otra solicitud.",
+      "activar inicio dia automatico"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "schedule",
+      "¿Qué significa cero actualizados en una ejecución correcta?",
+      "Puede que no existan diferencias respecto a lo almacenado, que los productos estén protegidos o que no haya candidatos elegibles. Revisa motivos y resultados del corte; no fuerces una descarga adicional solo por el número cero.",
+      "0 actualizados sin cambios"
+    ],
+    [
+      "Automatización y mantenimiento",
+      "panel",
+      "¿Qué debo hacer si encuentro diferencias entre el manual y el plugin?",
+      "Verifica que el ZIP instalado sea la misma versión del centro de ayuda y la ruta actual. Notifica el texto y pantalla al responsable; no uses una instrucción dudosa para habilitar una acción comercial. Las configuraciones de WooCommerce pueden variar por versión o extensión.",
+      "documentacion desactualizada ruta"
+    ]
+  ]
+}

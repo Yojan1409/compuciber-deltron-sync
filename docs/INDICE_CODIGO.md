@@ -249,3 +249,8 @@ Módulo de integración, vista o registro de hooks.
 ## `includes/scheduler/recovery.php`
 
 `ccds_automatic_state`, `ccds_automatic_state_label`, `ccds_automatic_alert`, `ccds_recovery_schedule`, `ccds_recover_automatic_work`
+
+
+## `includes/admin/help-page.php` (1.0.1)
+
+`ccds_help_route`, `ccds_help_article`, `ccds_help_collection`, `ccds_help_render`. Registra pantalla con capacidad manage_options y assets propios. Lee solo `includes/admin/help/content.json`. `assets/js/help-center.js` gestiona navegación, búsqueda, categorías y paginación del contenido en memoria; `assets/css/help-center.css` define la presentación aislada. No registra endpoints ni tareas.

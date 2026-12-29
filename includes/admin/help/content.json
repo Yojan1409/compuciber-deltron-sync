@@ -295,6 +295,22 @@
     "priceapprove": [
       "Deltron Sync → Conexion API → Operaciones comerciales → Vista previa comercial diaria → Revisión de precio inusual",
       "admin.php?page=ccds-api-connection#ccds-daily-preview"
+    ],
+    "full_auto": [
+      "Deltron Sync → Automatización integral → Modo de funcionamiento y horarios",
+      "admin.php?page=ccds-full-automation"
+    ],
+    "full_history": [
+      "Deltron Sync → Resultados e historial",
+      "admin.php?page=ccds-full-history"
+    ],
+    "full_retained": [
+      "Deltron Sync → Resultados e historial → Estado: Retenido sin imagen",
+      "admin.php?page=ccds-full-history&result=image_held"
+    ],
+    "full_prices": [
+      "Deltron Sync → Precios y promociones",
+      "admin.php?page=ccds-full-prices"
     ]
   },
   "guide": [
@@ -380,7 +396,7 @@
         "drafts"
       ],
       "Mapear e importar una muestra de diez",
-      "Relaciona categorías y marcas de Deltron con taxonomías existentes, guarda y comprueba las equivalencias. En Vista previa de importación → Comprobar lote (maximo 10 SKU) pega diez códigos internos, uno por línea, y pulsa Analizar lote. Resuelve colisiones y categorías ambiguas. En Preparación de productos → Importar productos selecciona lote 10, confirma Crear borradores ocultos, sin precios ni stock comercial y pulsa Crear borradores revisables. Esta acción toma los candidatos elegibles del catálogo, no una selección arbitraria de SKU del simulador.",
+      "En modo anterior (opcional; conserva el flujo manual): Relaciona categorías y marcas de Deltron con taxonomías existentes, guarda y comprueba las equivalencias. En Vista previa de importación → Comprobar lote (maximo 10 SKU) pega diez códigos internos, uno por línea, y pulsa Analizar lote. Resuelve colisiones y categorías ambiguas. En Preparación de productos → Importar productos selecciona lote 10, confirma Crear borradores ocultos, sin precios ni stock comercial y pulsa Crear borradores revisables. Esta acción toma los candidatos elegibles del catálogo, no una selección arbitraria de SKU del simulador.",
       "Registra los diez SKU/ID reales creados; comprueba que repetir el procesamiento no crea un segundo producto para el mismo SKU. Si alguno queda retenido, revisa el motivo."
     ],
     [
@@ -392,7 +408,7 @@
         "identity"
       ],
       "Revisar los borradores y aprobar",
-      "Comprueba título, descripción, SKU, categoría, marca, foto/galería y clase fiscal. Clase fiscal de borradores Deltron permite Asignar IGV Deltron por lote a elegibles con confirmación. Importar imágenes por lotes permite procesar 5 o 10 con confirmación; conserva el cursor. En Productos edita únicamente los borradores aprobados, elige visibilidad y publica manualmente; verifica identidad y registro activo. No vincules por coincidencia de nombre.",
+      "En modo anterior (opcional; conserva el flujo manual): Comprueba título, descripción, SKU, categoría, marca, foto/galería y clase fiscal. Clase fiscal de borradores Deltron permite Asignar IGV Deltron por lote a elegibles con confirmación. Importar imágenes por lotes permite procesar 5 o 10 con confirmación; conserva el cursor. En Productos edita únicamente los borradores aprobados, elige visibilidad y publica manualmente; verifica identidad y registro activo. No vincules por coincidencia de nombre.",
       "Los borradores no aprobados siguen ocultos sin precio/stock comercial; los publicados tienen identidad Deltron validada."
     ],
     [
@@ -405,7 +421,7 @@
         "history"
       ],
       "Probar actualización comercial",
-      "Autoriza precio y/o inventario según política, guarda preferencias, verifica que el estado permita la operación y que no haya un trabajo en curso. En Actualizar productos aprobados selecciona lote 5 o 10, confirma y pulsa Sincronizar lote aprobado. Compara un vinculado con la vista comercial, propia ficha, stock después de reserva e historial; comprueba además un producto ajeno sin cambios. Protege campos manuales cuando corresponda.",
+      "En modo anterior (opcional; conserva el flujo manual): Autoriza precio y/o inventario según política, guarda preferencias, verifica que el estado permita la operación y que no haya un trabajo en curso. En Actualizar productos aprobados selecciona lote 5 o 10, confirma y pulsa Sincronizar lote aprobado. Compara un vinculado con la vista comercial, propia ficha, stock después de reserva e historial; comprueba además un producto ajeno sin cambios. Protege campos manuales cuando corresponda.",
       "Precio neto, impuesto, stock y copia previa coherentes; el producto ajeno no cambia."
     ],
     [
@@ -428,8 +444,18 @@
         "hosting"
       ],
       "Programar y comprobar automatización",
-      "En Programación diaria marca descarga 02:30 y actualización de aprobados. Opcionalmente prepara borradores (máximo diario 1–500), imágenes y correo. Guarda preferencias y desmarca Mantener sincronizacion pausada; guarda configuración. Confirma próxima descarga en Salud de la instalación. Con acceso autorizado al hosting, identifica o crea una invocación periódica al wp-cron.php de este sitio exclusivamente, con binario y ruta verificados. Una frecuencia de 5 minutos es orientativa; no significa llamar a Deltron cada 5 minutos. No desactives WP-Cron hasta verificar el sustituto.",
+      "En modo anterior (opcional; conserva el flujo manual): En Programación diaria marca descarga 02:30 y actualización de aprobados. Opcionalmente prepara borradores (máximo diario 1–500), imágenes y correo. Guarda preferencias y desmarca Mantener sincronizacion pausada; guarda configuración. Confirma próxima descarga en Salud de la instalación. Con acceso autorizado al hosting, identifica o crea una invocación periódica al wp-cron.php de este sitio exclusivamente, con binario y ruta verificados. Una frecuencia de 5 minutos es orientativa; no significa llamar a Deltron cada 5 minutos. No desactives WP-Cron hasta verificar el sustituto.",
       "Siguiente corte real, sin tráfico si se exige; tareas finalizan sin duplicidad y sin afectar otras webs."
+    ],
+    [
+      [
+        "full_auto",
+        "full_prices",
+        "full_history"
+      ],
+      "Activar modo integral (tienda dedicada a Deltron)",
+      "Tras validar configuración fiscal, almacén, margen y una muestra, habilita descarga diaria, actualización automática, precio y stock en Catálogo y lotes. Desactiva pausa en Configuración. En Automatización integral marca Activar modo integral y autoriza publicación; selecciona hora Lima y ventana de lotes (inicio igual a fin = 24 h). Las categorías se crean automáticamente. Las fichas sin imagen quedan retenidas; se revisan en siguientes capturas. No hay máximo diario de candidatos, pero sí lotes internos y límites API.",
+      "Ver avance, catálogo y comercial vigentes, publicados, retenciones, incidencias e historial. El monitor se actualiza cada 15 segundos si la pestaña está visible; su pausa visual no detiene los lotes. No confundir la programación con ejecución confirmada."
     ],
     [
       [
@@ -689,7 +715,7 @@
       "Catálogo e identidad",
       "brands",
       "Equivalencias de marcas",
-      "Agregar o actualizar equivalencia relaciona marca de Deltron con marca/taxonomía existente en WooCommerce. Guarda asociación y revisa equivalencias guardadas; no crea una marca a partir de un nombre ambiguo sin decisión.",
+      "Modo anterior (funcionalidad conservada): Agregar o actualizar equivalencia relaciona marca de Deltron con marca/taxonomía existente en WooCommerce. Guarda asociación y revisa equivalencias guardadas; no crea una marca a partir de un nombre ambiguo sin decisión. En modo integral, las fichas Deltron y sus categorías se procesan automáticamente.",
       "marca brand taxonomia",
       "Guarda mapeo local."
     ],
@@ -697,7 +723,7 @@
       "Catálogo e identidad",
       "categories",
       "Equivalencias de categorías",
-      "En Gestionar equivalencias de categorías selecciona equivalencias según taxonomías reales. Usa las opciones de búsqueda/paginación y Guardar cambios de esta página. Una equivalencia no es publicar producto; resuelve categorías ausentes o ambiguas antes de reevaluar.",
+      "Modo anterior (funcionalidad conservada): En Gestionar equivalencias de categorías selecciona equivalencias según taxonomías reales. Usa las opciones de búsqueda/paginación y Guardar cambios de esta página. Una equivalencia no es publicar producto; resuelve categorías ausentes o ambiguas antes de reevaluar. En modo integral, las fichas Deltron y sus categorías se procesan automáticamente.",
       "categoria mapear mapeo",
       "Guarda equivalencias locales."
     ],
@@ -729,7 +755,7 @@
       "Catálogo e identidad",
       "drafts",
       "Importar productos: Crear borradores revisables",
-      "Elige lote 5, 10, 25 o 50. Marca Crear borradores ocultos, sin precios ni stock comercial y pulsa crear. El motor toma candidatos de captura completa, comprueba SKU, origen, equivalencias y colisiones y crea productos simples ocultos. Los vinculados se reconocen; no se importan todos automáticamente en una llamada.",
+      "Modo anterior (funcionalidad conservada): Elige lote 5, 10, 25 o 50. Marca Crear borradores ocultos, sin precios ni stock comercial y pulsa crear. El motor toma candidatos de captura completa, comprueba SKU, origen, equivalencias y colisiones y crea productos simples ocultos. Los vinculados se reconocen; no se importan todos automáticamente en una llamada. En modo integral, las fichas Deltron y sus categorías se procesan automáticamente.",
       "nuevo producto borrador 10 prueba",
       "Escritura WooCommerce local; no publica ni asigna precio/stock comercial."
     ],
@@ -753,7 +779,7 @@
       "Catálogo e identidad",
       "products",
       "Publicar un borrador y revisar visibilidad",
-      "En Productos edita el borrador creado: valida identidad, nombre, texto, categoría, marca, imágenes, clase fiscal y decide visibilidad comercial. Publica solo tras aprobación explícita. El cambio de estado permite que el vínculo propio sea activo si supera controles. La programación no publica borradores automáticamente.",
+      "Modo anterior (funcionalidad conservada): En Productos edita el borrador creado: valida identidad, nombre, texto, categoría, marca, imágenes, clase fiscal y decide visibilidad comercial. Publica solo tras aprobación explícita. El cambio de estado permite que el vínculo propio sea activo si supera controles. La programación no publica borradores automáticamente. En modo integral, las fichas Deltron y sus categorías se procesan automáticamente.",
       "publicar oculto visible aprobacion",
       "Acción manual WooCommerce; publicar altera estado de producto."
     ],
@@ -769,7 +795,7 @@
       "Catálogo e identidad",
       "sync",
       "Actualizar productos aprobados",
-      "Selecciona lote 5 o 10, marca Actualizar solo productos activos y vinculados y pulsa Sincronizar lote aprobado. Requiere captura comercial vigente, políticas y permisos aplicables, identidad validada, ausencia de conflictos y protecciones. Solo escribe campos autorizados; no publica ni reemplaza título/descripción.",
+      "En el flujo clásico o en esta operación manual: Selecciona lote 5 o 10, marca Actualizar solo productos activos y vinculados y pulsa Sincronizar lote aprobado. Requiere captura comercial vigente, políticas y permisos aplicables, identidad validada, ausencia de conflictos y protecciones. Solo escribe campos autorizados; no publica ni reemplaza título/descripción. Para publicación masiva automática, revisar Automatización integral.",
       "sincronizar lote manual",
       "Escrituras locales de precio/stock elegibles; no llama a Deltron por cada SKU."
     ],
@@ -985,7 +1011,7 @@
       "Automatización y mantenimiento",
       "schedule",
       "Programar descarga diaria y actualización de aprobados",
-      "Marca Programar la descarga diaria de catálogo y datos comerciales a las 02:30 de la zona horaria de WordPress; autoriza actualización automática de precio/inventario de publicados y aprobados. Guarda preferencias. Debe estar sin pausa y con permisos de cada campo. No publica nuevos ni garantiza minuto exacto si depende de visitas.",
+      "En el flujo clásico o en esta operación manual: Marca Programar la descarga diaria de catálogo y datos comerciales a las 02:30 de la zona horaria de WordPress; autoriza actualización automática de precio/inventario de publicados y aprobados. Guarda preferencias. Debe estar sin pausa y con permisos de cada campo. No publica nuevos ni garantiza minuto exacto si depende de visitas. Para publicación masiva automática, revisar Automatización integral.",
       "madrugada horario 2:30 cron",
       "Guarda y programa tareas; al ejecutarse realizan API y escrituras elegibles."
     ],
@@ -993,7 +1019,7 @@
       "Automatización y mantenimiento",
       "schedule",
       "Preparar borradores nuevos durante la ejecución diaria",
-      "Marca la opción y el Máximo de candidatos por día (1–500), guarda. Tandas de hasta diez candidatos. No garantiza ese número de creaciones; algunos pueden retenerse. Habilitar después de la prueba de diez SKU.",
+      "Modo anterior (funcionalidad conservada): Marca la opción y el Máximo de candidatos por día (1–500), guarda. Tandas de hasta diez candidatos. No garantiza ese número de creaciones; algunos pueden retenerse. Habilitar después de la prueba de diez SKU. En modo integral, las fichas Deltron y sus categorías se procesan automáticamente.",
       "automatizar borradores limite diario",
       "Guarda política; crea borradores en tareas posteriores."
     ],
@@ -1065,7 +1091,7 @@
       "Conexión y cuotas",
       "sku",
       "Asignar categoria WooCommerce (borrador)",
-      "Tras una consulta individual pueden aparecer los detalles Asignar categoria WooCommerce (borrador), Diagnostico fiscal de WooCommerce (solo lectura) y Comprobacion de precio WooCommerce (solo lectura). Elige una categoría válida y pulsa Guardar asignacion (no importar); conserva la asignación local, no crea un producto. Los diagnósticos comparan datos y fiscalidad, no conceden permisos.",
+      "Modo anterior (funcionalidad conservada): Tras una consulta individual pueden aparecer los detalles Asignar categoria WooCommerce (borrador), Diagnostico fiscal de WooCommerce (solo lectura) y Comprobacion de precio WooCommerce (solo lectura). Elige una categoría válida y pulsa Guardar asignacion (no importar); conserva la asignación local, no crea un producto. Los diagnósticos comparan datos y fiscalidad, no conceden permisos. En modo integral, las fichas Deltron y sus categorías se procesan automáticamente.",
       "asignacion categoria consulta individual precio fiscal",
       "Consulta de SKU consume API; guardar asignación actúa localmente."
     ],
@@ -1097,9 +1123,49 @@
       "Automatización y mantenimiento",
       "monitor",
       "Interpretar ejecución, duración y resultado",
-      "Comprueba captura vinculada a la fila, fecha prevista vs fecha ejecutada y conteos de cambios, omitidos o revisión. Cero actualizaciones puede significar datos iguales o ningún elegible, no necesariamente fallo. No fuerces nueva descarga; revisa detalle y guardas.",
+      "Comprueba captura vinculada a la fila, fecha prevista vs fecha ejecutada y conteos de cambios, omitidos o revisión. En Automatización integral, el monitor actualiza automáticamente los datos locales; Actualizar ahora fuerza solo una lectura. Cero actualizaciones puede significar datos iguales o ningún elegible, no necesariamente fallo. No fuerces nueva descarga; revisa detalle y guardas.",
       "0 cambios duración monitor",
       "Lectura local."
+    ],
+    [
+      "Automatización integral",
+      "full_auto",
+      "Activar publicación automática del catálogo",
+      "En Automatización integral → Modo de funcionamiento y horarios marca Activar modo integral y autorización. Requiere descarga y actualización automática habilitadas, pausa desactivada y datos vigentes. Mantiene identidad y fiscalidad, omite aprobación manual y mapeo de categorías obligatorio.",
+      "integral publicar todo masivo",
+      "Programa trabajo local si hay captura vigente; no hace una consulta API al guardar."
+    ],
+    [
+      "Automatización integral",
+      "full_auto",
+      "Configurar hora y ventana de procesamiento",
+      "Selecciona hora Lima para descarga; inicio y fin limitan nuevos lotes. Iguales permiten 24 h; 22:00 a 06:00 cruza medianoche. Promociones y vencimientos mantienen su agenda.",
+      "cron horario rango",
+      "Guarda horarios y reprograma descarga diaria sin forzar llamadas."
+    ],
+    [
+      "Automatización integral",
+      "full_history",
+      "Resultados y cambios por captura",
+      "Vista paginada con estado, precio PEN sin IGV, stock y campos antes/después. Filtra por SKU, fecha, captura comercial, estado o campo. Las promociones conservan su propio historial y copias.",
+      "historial publicado precio stock foto",
+      "Lectura local."
+    ],
+    [
+      "Automatización integral",
+      "full_retained",
+      "Retenciones sin imagen",
+      "Retenido sin imagen significa que falta una foto válida. Imagen no descargada indica fallo de fotografía disponible o protegida. Se vuelven a comprobar en nuevas capturas.",
+      "imagen blanco foto retenido",
+      "Lectura local; no modifica productos."
+    ],
+    [
+      "Precios y fiscalidad",
+      "full_prices",
+      "Precios, promociones e IGV desde un solo apartado",
+      "Panel de enlaces a configuración, márgenes, simulador, escenarios fiscales, promociones e historial. Costos de Deltron USD sin IGV; precios guardados netos PEN si la fiscalidad Woo es compatible.",
+      "igv utilidad oferta costo con sin impuestos",
+      "Lectura local y navegación."
     ]
   ],
   "faq": [
@@ -1625,14 +1691,14 @@
       "Catálogo e identidad",
       "drafts",
       "¿Necesito publicar todos los productos recibidos?",
-      "No. Los nuevos llegan como borradores ocultos, sin precio ni inventario comercial; verifica y publica solo los que correspondan a tu tienda. No hay publicación masiva automática en este flujo.",
+      "En modo anterior: No. Los nuevos llegan como borradores ocultos, sin precio ni inventario comercial; verifica y publica solo los que correspondan a tu tienda. No hay publicación masiva automática en este flujo. En modo integral, se publican automáticamente las fichas Deltron con datos válidos e imagen; no hay aprobación individual.",
       "publicacion masiva nuevos"
     ],
     [
       "Catálogo e identidad",
       "products",
       "¿Por qué el producto publicado sigue sin aparecer en la tienda?",
-      "Revisa visibilidad del catálogo, estado publicado, categoría y stock en WooCommerce. Los borradores nacen ocultos; publicar no obliga a cambiar visibilidad. También pueden existir filtros del tema o caché. Confirma identidad y autorización de precio/stock antes de mostrar a clientes.",
+      "En modo anterior: Revisa visibilidad del catálogo, estado publicado, categoría y stock en WooCommerce. Los borradores nacen ocultos; publicar no obliga a cambiar visibilidad. También pueden existir filtros del tema o caché. Confirma identidad y autorización de precio/stock antes de mostrar a clientes. El modo integral configura visibilidad visible en fichas propias que publica automáticamente.",
       "visible oculto tienda"
     ],
     [
@@ -1653,7 +1719,7 @@
       "Catálogo e identidad",
       "products",
       "¿Puedo convertir un borrador en publicado directamente?",
-      "Sí, el administrador lo revisa en WooCommerce y publica manualmente si aprueba. Comprueba visibilidad, clase fiscal, identidad y situación comercial. No uses publicación como sustituto de la revisión; el producto seguirá sujeto a la sincronización autorizada.",
+      "En modo anterior: Sí, el administrador lo revisa en WooCommerce y publica manualmente si aprueba. Comprueba visibilidad, clase fiscal, identidad y situación comercial. No uses publicación como sustituto de la revisión; el producto seguirá sujeto a la sincronización autorizada. En modo integral ya no es necesario aprobar una ficha que cumple los requisitos.",
       "aprobar borrador publicar"
     ],
     [
@@ -1765,7 +1831,7 @@
       "Stock y disponibilidad",
       "products",
       "¿Por qué el borrador muestra cantidad pero no puedo venderlo?",
-      "La gestión de stock puede estar desactivada y el estado sin existencias. Los borradores no tienen inventario comercial ni precio apto para venta. Revisa gestión y estado de la ficha, no interpretes cualquier número como disponibilidad.",
+      "En modo anterior: La gestión de stock puede estar desactivada y el estado sin existencias. Los borradores no tienen inventario comercial ni precio apto para venta. Revisa gestión y estado de la ficha, no interpretes cualquier número como disponibilidad. En modo integral, una ficha sin imagen permanece oculta; no se ofrece a clientes.",
       "borrador stock cero sin precio"
     ],
     [
@@ -2031,7 +2097,7 @@
       "Promociones",
       "p_auto",
       "¿Debo rellenar los SKU prioritarios?",
-      "No para descubrimiento automático. El campo admite hasta diez publicados y vinculados; solo ordena/prioriza autorizaciones explícitas. Para todos los candidatos, marca búsqueda automática y confirma. Prioridad no significa total máximo diario diez.",
+      "En el flujo clásico o en esta operación manual: No para descubrimiento automático. El campo admite hasta diez publicados y vinculados; solo ordena/prioriza autorizaciones explícitas. Para todos los candidatos, marca búsqueda automática y confirma. Prioridad no significa total máximo diario diez. Para publicación masiva automática, revisar Automatización integral.",
       "lista vacia prioridad 10"
     ],
     [
@@ -2206,7 +2272,7 @@
       "Automatización y mantenimiento",
       "schedule",
       "¿Cómo creo más borradores de forma automática?",
-      "Activa Preparar borradores nuevos durante la ejecución diaria y define Máximo de candidatos por día de 1 a 500, guarda. Tandas hasta diez; no equivale a publicar ni a crear el máximo si candidatos están retenidos.",
+      "En modo anterior: Activa Preparar borradores nuevos durante la ejecución diaria y define Máximo de candidatos por día de 1 a 500, guarda. Tandas hasta diez; no equivale a publicar ni a crear el máximo si candidatos están retenidos. En modo integral se deja de utilizar este máximo y se recorre todo el catálogo por lotes.",
       "lote automatico 500 borradores"
     ],
     [
@@ -2320,6 +2386,83 @@
       "¿Qué debo hacer si encuentro diferencias entre el manual y el plugin?",
       "Verifica que el ZIP instalado sea la misma versión del centro de ayuda y la ruta actual. Notifica el texto y pantalla al responsable; no uses una instrucción dudosa para habilitar una acción comercial. Las configuraciones de WooCommerce pueden variar por versión o extensión.",
       "documentacion desactualizada ruta"
+    ],
+    [
+      "Automatización integral",
+      "full_auto",
+      "¿Cómo sincronizo todos los productos de Deltron?",
+      "Configura primero API, precio, stock, IGV y descarga en Catálogo y lotes. Habilita la actualización automática, desactiva la pausa y activa el modo integral con su autorización. El trabajo usa capturas vigentes y lotes locales sin máximo diario de candidatos. Las fichas válidas con imagen se publican.",
+      "todos 3281 masivo automatico"
+    ],
+    [
+      "Automatización integral",
+      "full_auto",
+      "¿Los lotes gastan la cuota de precio y stock de la API?",
+      "No. El motor integral lee el catálogo y el inicio del día ya guardados. Las imágenes se descargan desde sus URLs y consumen recursos de red y disco, no una consulta puntual de stock/precio. Las promociones conservan sus consultas autorizadas y cuotas.",
+      "cuota lotes api stock"
+    ],
+    [
+      "Automatización integral",
+      "full_retained",
+      "¿Qué pasa cuando Deltron agrega una imagen a un producto retenido?",
+      "La siguiente captura válida permite comprobar y descargar la imagen. Si la identidad, precio, fiscalidad e inventario están correctos, se publica automáticamente. No hace falta aprobarlo manualmente.",
+      "sin foto recuperar retenido"
+    ],
+    [
+      "Automatización integral",
+      "full_history",
+      "¿Por qué no aparecen todos los productos publicados después de una captura?",
+      "Compara el total evaluado, pendientes, publicados, sin imagen, errores de imagen y revisión técnica. La captura guardada no equivale a publicación. Un ciclo puede tardar o quedar sin tiempo/cron; datos vencidos no se usan para escribir.",
+      "pocos publicados cuantos pendientes"
+    ],
+    [
+      "Automatización integral",
+      "full_prices",
+      "¿Cómo sé si el precio tiene IGV?",
+      "Los costos de Deltron son USD sin IGV. Los precios de Woo se guardan en PEN neto cuando la fiscalidad es compatible. Explorador comercial y Catálogo y lotes muestran el precio local e IGV de referencia; si fiscalidad incompatible, no declaran el valor neto/gross como confirmado.",
+      "precio incluido impuesto usd soles igv"
+    ],
+    [
+      "Automatización integral",
+      "full_prices",
+      "¿Un precio que baja se convierte en oferta automáticamente?",
+      "No. Se cambia el precio regular vigente. Una oferta tachada aparece solo cuando hay una campaña Deltron elegible verificada y más barata. El regular de ayer no se utiliza como precio tachado.",
+      "rebaja precio ayer oferta descuento"
+    ],
+    [
+      "Automatización integral",
+      "full_history",
+      "¿Cómo verifico qué cambió durante la madrugada?",
+      "En Resultados e historial selecciona captura actual o todas, fecha Lima, ID comercial o campo. Abre el detalle antes/después de cada registro. El historial nuevo comienza en 1.1.0; el historial de precios anterior se conserva.",
+      "historial cambios diario fecha antes despues"
+    ],
+    [
+      "Automatización integral",
+      "full_auto",
+      "¿Qué pasa si desactivo el modo integral?",
+      "Los trabajadores integrales dejan de iniciar lotes. Se conservan productos, enlaces, historial y configuración. El modo anterior utiliza sus controles guardados; revisar sus autorizaciones antes de reanudar. No despublica ni borra productos automáticamente.",
+      "desactivar rollback clasico"
+    ],
+    [
+      "Automatización integral",
+      "full_auto",
+      "¿Hay un límite de productos por día?",
+      "El modo integral no impone un máximo diario de candidatos. Conserva tamaños de lote, timeout, bloqueo y cuota API. El tiempo real depende de tamaño del catálogo, imágenes, cron y capacidad del hosting. El ciclo no garantiza importar todo en una sola noche.",
+      "limite 500 3281 servidor"
+    ],
+    [
+      "Automatización integral",
+      "full_auto",
+      "¿Se desactivan mis productos propios al instalar?",
+      "No. Se verifican SKU, metadatos y registro de Deltron, sin tocar productos de otros orígenes. En una copia de pruebas, la despublicación masiva se realiza manualmente en WooCommerce con respaldo, no mediante este plugin.",
+      "deshabilitar productos propios pruebas"
+    ],
+    [
+      "Automatización integral",
+      "full_auto",
+      "¿Puedo programar el procesamiento entre medianoche y las seis?",
+      "Sí. En Automatización integral, inicio 00:00 y fin 06:00. La ventana restringe nuevos lotes del motor integral; cron debe ejecutar WordPress sin tráfico. Una descarga o lote en curso puede acabar tras el límite.",
+      "horario rango ventana madrugada"
     ]
   ]
 }

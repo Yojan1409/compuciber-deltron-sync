@@ -1,5 +1,7 @@
 # Manual de administración
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 Desde **Deltron Sync → Herramientas → Centro de ayuda y documentación** está disponible el manual interactivo ampliado (v1.0.1). Incluye rutas, descripción de controles, efectos, guía de arranque y preguntas frecuentes; no realiza operaciones ni consume cuota. Ver [centro de ayuda](CENTRO_AYUDA.md).
 
 ## Panel principal

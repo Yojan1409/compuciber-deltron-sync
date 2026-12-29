@@ -1,5 +1,7 @@
 # Esquema de almacenamiento y mapeo de campos
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 Todas las tablas usan `$wpdb->prefix` del blog actual. `dbDelta` se ejecuta en administración autorizada. La versión 1.0.0 no cambia esquemas ni elimina registros. No borrar tablas al actualizar. La fuente canónica del DDL son los módulos indicados; abajo se describen las relaciones y se adjunta el DDL literal extraído del código en [ESQUEMA_SQL.md](ESQUEMA_SQL.md).
 
 | Tabla | Función y relaciones |
@@ -10,6 +12,7 @@ Todas las tablas usan `$wpdb->prefix` del blog actual. `dbDelta` se ejecuta en a
 | `ccds_start_day_items` | `run_id` → comercial, `deltron_sku`, JSON. Índice único compuesto. |
 | `ccds_deltron_links` | Registro central, cada SKU Deltron y Woo ID únicos; pendiente/activo, fecha de creación/actualización. |
 | `ccds_api_usage` | Endpoint, fecha UTC y HTTP de intento, índice de ventana; no incluye token o cuerpo. |
+| `ccds_full_results` | Registro integral por SKU/captura, antes y después, estado, motivo, cambios y cola de galería. |
 | `ccds_price_history` | Woo ID, SKU, tipo de copia, JSON previo, fecha; índice por producto. |
 
 Relaciones lógicas (sin imponer claves foráneas): catálogo y comercial se cruzan por SKU verificado, registro de vínculo resuelve ID WooCommerce, historial se relaciona con dicho ID y SKU. Estados del catálogo `pending`, `draft_created`, `review`, `updated` y notas operativas; estado del proveedor no es aprobación. No borrar productos por ausencia.

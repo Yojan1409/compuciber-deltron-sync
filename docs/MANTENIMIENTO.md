@@ -1,5 +1,7 @@
 # Mantenimiento
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 Diariamente: verificar captura comercial vigente, último éxito, ausencia de capturas pendientes, cola de ofertas, errores, avisos y stock referencial. Revisar candidatos retenidos y precio inusual; no descargar todo nuevamente para buscar un producto. Consultar datos comerciales locales y Explorador, que no consumen API. Verificar que no se publique un borrador sin revisión.
 
 Periódicamente: confirmar límites y vigencia de credenciales con portal Deltron, IP de salida, cron de servidor, espacio de BD y medios, PHP/OpenSSL, WooCommerce y compatibilidad de tema. Actualizar TC y fuente, márgenes, términos y política de disponibilidad. Revisar logs resumidos y evitar acumular copias sin política de retención autorizada. No borrar tablas, historial, opciones o medios en masa. Mantener respaldo probado y registro de cambios. No usar plugin en producción si la fiscalidad o la identidad no son verificables.

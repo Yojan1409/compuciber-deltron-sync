@@ -1,5 +1,7 @@
 # Procedimiento de rollback
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 Antes de cambios, respaldo verificable de archivos, base de datos y medios, ZIP anterior, exportación de ajustes no sensibles y fecha/captura. Pausar sincronización, deshabilitar programación y esperar escrituras; si hay ofertas propias, retirar de forma controlada antes de revocar autorización. No borrar diarios ni reiniciar cursores indiscriminadamente. Si se bloqueó un producto por oferta propia pendiente, verificar historial y propietario antes de retirarla.
 
 **Rollback de código:** desde Plugins, sustituir archivos por ZIP anterior compatible sin desinstalar ni borrar datos; verificar tablas, plugin activo y ajustes. El cambio de archivos no revierte precios, stock, publicaciones o imágenes ya guardados. En versiones anteriores, la autorización de ofertas puede volver a estar restringida; mantener automatización deshabilitada y revisar las ofertas antes de volver a habilitar.

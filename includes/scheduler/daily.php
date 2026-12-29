@@ -16,7 +16,12 @@ function ccds_catalog_setup_schedule() {
     }
     if (!$event) {
         try {
-            $local = new DateTimeImmutable('tomorrow 02:30:00', wp_timezone());
+            $full=function_exists('ccds_full_mode') && ccds_full_mode();
+            $hour=$full?get_option('ccds_full_download_time','02:30'):'02:30';
+            if (!is_string($hour) || !preg_match('/^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/D',$hour)) $hour='02:30';
+            $zone=$full?new DateTimeZone('America/Lima'):wp_timezone();
+            $local=new DateTimeImmutable(($full?'today ':'tomorrow ').$hour.':00',$zone);
+            if ($full && $local->getTimestamp()<=time()) $local=$local->modify('+1 day');
             wp_schedule_event($local->getTimestamp(), 'daily', 'ccds_daily_catalog_download');
         } catch (Throwable $e) {
             // Leave scheduler disabled on timezone errors; no silent API calls.
@@ -292,7 +297,11 @@ add_action('ccds_daily_catalog_download', function (
     $lock = ccds_catalog_acquire_sync_lock();
 
     if (is_wp_error($lock)) {
-
+        if (function_exists('ccds_full_mode') && ccds_full_mode()) {
+            $args=array($retry_date,(int)$retry,(int)$catalog_retry_run_id);
+            $next=wp_next_scheduled('ccds_daily_catalog_download',$args);
+            if (!$next || $next>time()+600) wp_schedule_single_event(time()+120,'ccds_daily_catalog_download',$args);
+        }
         ccds_catalog_record_auto_execution(
             'commercial',
             0,

@@ -32,7 +32,7 @@ function ccds_render_promo_local_review($detail, $point = null, $fresh = false) 
         <details><summary>Promociones del catalogo guardado</summary>
             <?php if (isset($catalog['message'])): ?><p><?php echo esc_html($catalog['message']); ?></p><?php else: ?>
                 <p>Catalogo #<?php echo (int)$catalog['run_id']; ?> — <?php echo esc_html($catalog['completed_at']); ?> UTC. Registros informados: <?php echo (int)$catalog['total']; ?>. Hasta 100 examinados; invalidos omitidos: <?php echo (int)$catalog['invalid']; ?>.</p>
-                <table class="widefat striped"><thead><tr><th>ID de promocion</th><th>Precio USD</th></tr></thead><tbody>
+                <table class="widefat striped"><thead><tr><th>ID de promocion</th><th>Costo USD sin IGV</th></tr></thead><tbody>
                     <?php foreach ($catalog['rows'] as $row): ?><tr><td><?php echo esc_html($row['id']); ?></td><td><?php echo esc_html($money($row['price'])); ?></td></tr><?php endforeach; ?>
                 </tbody></table>
                 <p class="description">Es una referencia guardada, no una comprobacion actual de vigencia ni acumulabilidad.</p>

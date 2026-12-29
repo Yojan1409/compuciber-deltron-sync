@@ -27,5 +27,7 @@ if ($node) {
     if ($LASTEXITCODE -ne 0) { throw 'Prueba de búsqueda de ayuda fallida.' }
     & $node.Source (Join-Path $PSScriptRoot 'help-interaction.test.js')
     if ($LASTEXITCODE -ne 0) { throw 'Prueba de navegación de ayuda fallida.' }
+    & $node.Source (Join-Path $PSScriptRoot 'full-live-monitor.test.js')
+    if ($LASTEXITCODE -ne 0) { throw 'Prueba del monitor visual fallida.' }
 } else { Write-Warning 'Node.js no disponible; pruebas JS omitidas.' }
 Write-Host 'TODAS LAS PRUEBAS LOCALES CORRECTAS' -ForegroundColor Green

@@ -1,5 +1,7 @@
 # Matriz de aceptación — versión 1.0.0 (cambio 118)
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 Base: «Especificación técnica del plugin CompuCiber – Deltron Sync», 20/11/2026, y «Resumen para el cliente», 21/11/2026. Política comercial complementaria acordada por CompuCiber el 13/12. Los resultados de operación se obtuvieron en la versión 0.2.56 el 14/12/2026; la versión de entrega incorpora la generalización de autorización y sus pruebas de regresión. No se atribuyen a la versión nueva ejecuciones de servidor que ocurrieron antes de instalarla.
 
 ## Trazabilidad de los 13 apartados técnicos
@@ -47,3 +49,8 @@ Base: «Especificación técnica del plugin CompuCiber – Deltron Sync», 20/11
 ## Cierre de despliegue
 
 La entrega habilita la funcionalidad de ofertas en cualquier instalación autorizada. Antes de uso en producción confirmar backup, credenciales/IPv4, cuotas y fiscalidad, cron sin tráfico, recepción efectiva de avisos y funcionamiento de la nueva autorización en WordPress. Se recomienda verificar primer corte natural con un SKU promocional y producto ajeno de control; la coexistencia con pedidos reales y otros escritores no está certificada por las pruebas CLI. La política aprobada no equivale a confirmación de facturación por Deltron. No se requiere provocar fallos reales ni agotar cuotas. La matriz no declara aceptación integral del servidor sin esa evidencia.
+
+
+### Alcance aprobado para modo integral
+
+Pruebas nuevas: carga de catálogo completo sin mapeo manual, no duplicación por SKU, foto indispensable y recuperación, importación de marca/categoría, actualización diaria contenido/precio/stock, descenso regular sin oferta ficticia, histórico, pausa/ventana, no modificación ajena y cron sin tráfico. Validar en staging y registrar resultados; no se consideran aprobadas por el solo ZIP.

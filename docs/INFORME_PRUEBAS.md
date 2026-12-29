@@ -1,5 +1,7 @@
 # Informe de pruebas y resultados
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 **Entrega:** 1.0.0 / cambio 118. **Evidencia funcional:** 14/12/2026, versión 0.2.56, tienda de pruebas. **Regresión de entrega:** pruebas CLI reproducibles sobre código 1.0.0, sin consumo API ni escritura en una tienda. Las confirmaciones del operador se identifican; no se presentan como auditoría independiente. No se incluyen capturas privadas ni datos de clientes en el repositorio.
 
 ## 1. Capturas y automatización diaria

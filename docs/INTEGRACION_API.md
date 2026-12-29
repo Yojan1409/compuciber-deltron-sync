@@ -1,5 +1,7 @@
 # Integración Deltron Partner API
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 Fuente: especificación técnica del 20/11/2026, §§2–4, 7–8, 12–13, y estructuras observadas durante la integración. Base oficial `https://api.deltron.com.pe/vadhsgytGn/partner-service`. REST JSON sobre HTTPS; autenticar con POST, todos los endpoints comerciales GET. No existe operación de compra, pedido ni modificación remota en el plugin. No se envía `codigo_cliente`; lo determina el token.
 
 | Método y ruta | Propósito | Referencia local configurable |

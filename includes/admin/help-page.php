@@ -90,7 +90,7 @@ function ccds_help_render() {
         <?php ccds_render_back_to_tools(); ?>
         <header class="ccds-page-header ccds-help-header"><div><h1>Centro de ayuda y documentación</h1>
             <p>Instala, configura y administra Deltron Sync en tu tienda WooCommerce.</p></div>
-            <span class="ccds-help-version">v1.0.1</span>
+            <span class="ccds-help-version">v1.1.1</span>
         </header>
         <?php if (!is_array($data) || !isset($data['routes'], $data['guide'], $data['manual'], $data['faq'])): ?>
             <div class="notice notice-error inline"><p>La documentación local no está disponible. Comprueba que se hayan instalado todos los archivos de esta versión.</p></div>

@@ -2,6 +2,13 @@
 /** Central pause/resume and queue monitoring. No remote calls on page load. */
 if (!defined('ABSPATH')) exit;
 function ccds_automatic_state() {
+    if (function_exists('ccds_full_mode') && ccds_full_mode()) {
+        if (!ccds_full_allowed()) return (int)get_option('ccds_sync_paused',1)!==0?'paused':'disabled';
+        $s=get_option('ccds_full_state',array());
+        $d=ccds_start_day_latest_ready(); $c=ccds_catalog_active_run();
+        if ((int)($s['daily']??0)!==(int)($d['id']??0) || (int)($s['run']??0)!==(int)($c['id']??0)) return 'waiting';
+        return ($s['status']??'')==='blocked'?'blocked_environment':($s['status']??'waiting');
+    }
     $last=get_option('ccds_last_processing_result',array());
     if (!is_array($last)) $last=array();
     if ((int)get_option('ccds_sync_paused',1)!==0) return 'paused';
@@ -48,6 +55,12 @@ function ccds_recover_automatic_work() {
     }
     $run=ccds_catalog_active_run(); $daily=ccds_start_day_latest_ready();
     if (!$run || !$daily || is_wp_error(ccds_catalog_daily_sync_guard((int)$run['id'])) || is_wp_error(ccds_start_day_ready_guard($daily))) return;
+    if (function_exists('ccds_full_mode') && ccds_full_mode()) {
+        ccds_full_schedule((int)$run['id']);
+        $s=get_option('ccds_full_state',array());
+        if ((int)($s['daily']??0)===(int)$daily['id'] && in_array($s['phase']??'',array('gallery'),true) && function_exists('ccds_cheapest_resume_daily')) ccds_cheapest_resume_daily((int)$daily['id']);
+        return;
+    }
     $last=get_option('ccds_last_processing_result',array());
     if (get_option('ccds_auto_sync_enabled')==='yes') {
         $same=(int)($last['run']??0)===(int)$run['id'] && (int)($last['daily_run_id']??0)===(int)$daily['id'];

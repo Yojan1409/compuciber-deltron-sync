@@ -22,7 +22,7 @@ if (!function_exists('ccds_dashboard_link')) { function ccds_dashboard_link($slu
 <div class="wrap ccds-wrap" id="ccds-admin">
   <header class="ccds-page-header">
     <div><p class="ccds-eyebrow">COMPUCIBER · PROVEEDORES</p><h1>Deltron Sync</h1>
-      <p>Un panel para supervisar catálogos, verificar productos y preparar sincronizaciones con seguridad.</p></div>
+      <p>Supervisa el catálogo, verifica productos y configura el modo de sincronización para tu tienda.</p></div>
     <span class="ccds-pill <?php echo $paused ? 'ccds-pill-warn' : 'ccds-pill-ok'; ?>">
       <?php echo $paused ? 'Pausado' : 'Pausa desactivada'; ?>
     </span>
@@ -38,13 +38,16 @@ if (!function_exists('ccds_dashboard_link')) { function ccds_dashboard_link($slu
     <section class="ccds-panel">
       <div class="ccds-panel-title"><div><h2>Accesos principales</h2><p>Operaciones agrupadas por su finalidad.</p></div></div>
       <div class="ccds-link-grid">
+        <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-full-automation'); ?>"><span class="dashicons dashicons-clock"></span><strong>Automatización integral</strong><small>Publicación, horarios y avance de todo el catálogo</small></a>
+        <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-full-history'); ?>"><span class="dashicons dashicons-list-view"></span><strong>Resultados e historial</strong><small>Productos, retenciones y cambios por captura</small></a>
+        <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-full-prices'); ?>"><span class="dashicons dashicons-tag"></span><strong>Precios y promociones</strong><small>Utilidad, impuestos, ofertas y simulación</small></a>
         <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-commercial-explorer'); ?>"><span class="dashicons dashicons-search"></span><strong>Explorador comercial</strong><small>Buscar productos, campañas, existencias y vínculos</small></a>
-        <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-catalog-manager'); ?>"><span class="dashicons dashicons-database"></span><strong>Catálogo y lotes</strong><small>Descargar, revisar y crear borradores</small></a>
+        <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-catalog-manager'); ?>"><span class="dashicons dashicons-database"></span><strong>Catálogo y lotes</strong><small>Descargar, revisar y configurar precio, stock y lotes</small></a>
         <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-api-connection'); ?>"><span class="dashicons dashicons-admin-links"></span><strong>Conexión API</strong><small>Credenciales y consulta por SKU</small></a>
         <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('compuciber-deltron-settings'); ?>"><span class="dashicons dashicons-admin-settings"></span><strong>Configuración</strong><small>Precios, margen, pausa y almacenes</small></a>
         <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-diagnostics'); ?>"><span class="dashicons dashicons-chart-line"></span><strong>Diagnóstico</strong><small>Salud técnica y reglas de seguridad</small></a>
         <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-catalog-audit'); ?>"><span class="dashicons dashicons-search"></span><strong>Vista previa</strong><small>Duplicados y simulación sin escrituras</small></a>
-        <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-price-history'); ?>"><span class="dashicons dashicons-backup"></span><strong>Historial</strong><small>Copias previas de precios</small></a>
+        <a class="ccds-nav-tile" href="<?php echo ccds_dashboard_link('ccds-price-history'); ?>"><span class="dashicons dashicons-backup"></span><strong>Historial de precios</strong><small>Copias previas y restauración</small></a>
       </div>
     </section>
     <section class="ccds-panel">

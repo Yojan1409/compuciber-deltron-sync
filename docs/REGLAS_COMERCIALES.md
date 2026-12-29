@@ -1,5 +1,7 @@
 # Reglas comerciales
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 ## Precio y utilidad
 
 El costo Deltron se interpreta en USD sin IGV según la especificación. El tipo de cambio y su fuente son configurables, no se actualizan automáticamente desde servicios externos. El costo PEN se redondea a céntimos; margen fijo o porcentaje sobre costo; comisiones fija y porcentual sobre costo; mínimo neto; redondeo final neto (`cent`, `up_010`, `up_100`). WooCommerce recibe neto, solo si moneda, clase y tasa fiscal coinciden. El total mostrado añade IGV una sola vez. Prioridad producto > categoría > marca > general; reglas múltiples ambiguas se retienen. No se altera el precio de productos ajenos. Precio protegido o variación inusual queda pendiente; el administrador revisa la vista comercial y puede aprobar el precio regular con copia previa.

@@ -1,5 +1,7 @@
 # Instalación, actualización y puesta en servicio
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 ## Requisitos y preparación
 
 WordPress y WooCommerce activos; PHP compatible, OpenSSL, memoria y tiempos de ejecución suficientes para capturas grandes; base MySQL/MariaDB con permisos para las tablas propias y bloqueos `GET_LOCK`; salida HTTPS 443 y soporte de IPv4 estable. Verificar en Deltron Credenciales API la IP detectada en la autenticación y autorizarla (máximo tres IPv4 conforme a la especificación). La IP pública del dominio no es necesariamente la IP de salida. No modificar DNS/CDN/firewall ni otras instalaciones. Las cuotas deben corresponder a la cuenta real.

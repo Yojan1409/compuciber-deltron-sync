@@ -2,7 +2,7 @@
 /**
  * Plugin Name: CompuCiber Deltron Sync
  * Description: Sincronizacion controlada de productos Deltron con WooCommerce.
- * Version: 1.0.1
+ * Version: 1.1.1
  * Author: CompuCiber
  * Text Domain: compuciber-deltron-sync
  */
@@ -274,3 +274,6 @@ require_once plugin_dir_path(__FILE__) . 'includes/scheduler/recovery.php';
 require_once plugin_dir_path(__FILE__) . 'includes/admin/commercial-explorer.php';
 
 
+
+require_once plugin_dir_path(__FILE__) . 'includes/scheduler/full-catalog.php';
+require_once plugin_dir_path(__FILE__) . 'includes/admin/full-catalog-page.php';

@@ -1,5 +1,7 @@
 # Guía técnica del plugin
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 ## Diseño y límites
 
 Aplicación WordPress modular en PHP con APIs de WordPress y WooCommerce. No servicio externo ni dependencia de una plataforma SaaS. Los módulos comerciales están separados de las pantallas; las lecturas/validadores no autorizan escrituras. Las credenciales y respuestas se procesan en servidor. Interfaz administrativa con CSS/JS específicos del plugin y formularios tradicionales como respaldo; no se reenvían automáticamente operaciones remotas o destructivas ante errores AJAX. La instalación utiliza las tablas del blog actual. No modifica configuración de red, servidor o de otras webs. No crea pedidos en Deltron ni escribe en su API. No depende de un dominio de pruebas.

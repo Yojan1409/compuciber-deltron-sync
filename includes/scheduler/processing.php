@@ -16,6 +16,7 @@ function ccds_catalog_schedule_process_action($run_id, $cursor=0, $delay=25, $da
     return (bool)wp_next_scheduled('ccds_catalog_auto_process',$args) || (bool)wp_schedule_single_event(time()+$delay,'ccds_catalog_auto_process',$args);
 }
 function ccds_catalog_schedule_processing($run_id) {
+    if (function_exists('ccds_full_mode') && ccds_full_mode()) { ccds_full_schedule($run_id); return; }
     if (get_option('ccds_auto_sync_enabled') !== 'yes' || (int)get_option('ccds_sync_paused',1) !== 0) { return; }
     $run = ccds_catalog_active_run();
     if (!$run || (int)$run['id'] !== absint($run_id) || $run['status'] !== 'ready') {
@@ -152,6 +153,7 @@ function ccds_catalog_save_auto_progress(
 
 add_action('ccds_catalog_auto_process', function ($run_id, $cursor = 0, $daily_run_id = 0, $retry = 0) {
 
+    if (function_exists('ccds_full_mode') && ccds_full_mode()) return;
     $ccds_started_at = microtime(true);
 
     $run_id = absint($run_id);

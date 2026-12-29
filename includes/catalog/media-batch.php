@@ -48,6 +48,7 @@ function ccds_media_rewind_for_draft($run_id,$row_id) {
     $s['done']=false; ccds_media_write_state($s);
 }
 function ccds_media_auto_allowed() {
+    if (function_exists('ccds_full_mode') && ccds_full_mode()) return false;
     return get_option('ccds_auto_media_enabled','no')==='yes' && (int)get_option('ccds_sync_paused',1)===0;
 }
 function ccds_media_batch($run_id,$count,$background=false,$reset=false) {

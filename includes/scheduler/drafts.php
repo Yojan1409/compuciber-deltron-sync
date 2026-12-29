@@ -3,6 +3,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 function ccds_auto_drafts_allowed() {
+    if (function_exists('ccds_full_mode') && ccds_full_mode()) return false;
     return (doing_action('ccds_daily_catalog_download') || doing_action('ccds_auto_drafts_continue'))
         && get_option('ccds_auto_catalog_enabled') === 'yes'
         && get_option('ccds_auto_drafts_enabled') === 'yes'

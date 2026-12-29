@@ -1,4 +1,20 @@
 # Historial de versiones
+ 
+## 1.1.1 — Cambio 121 (2026-12-29)
+
+- Se corrige la distribución de títulos y textos de las tarjetas de Precios y promociones, sin alterar sus destinos.
+- Monitor de Automatización integral con actualización local cada 15 segundos, controles de lectura manual/pausa visual, porcentaje y último evento registrado. No envía solicitudes a Deltron ni modifica productos. Pestañas ocultas suspenden la lectura; ante fallos se conserva la última lectura y se reintenta con espera.
+- Sin cambios del motor, programación, cuotas, reglas comerciales, opciones o estructura de tablas. Validación de integración y rendimiento masivo pendiente; no se elimina la protección de fecha comercial.
+
+## 1.1.0 — Cambio 120
+
+- Modo integral optativo: importación sin máximo diario de candidatos, publicación con imagen y valores válidos, categorías y marcas automáticas.
+- Actualización de contenido, imágenes, precio regular e inventario desde capturas vigentes, con registro central y controles fiscales; mantiene propiedad y vigencia de ofertas, utilidad y reserva de stock.
+- Horarios Lima, ventana de procesamiento, recuperación entre capturas y bloqueo compartido con procesos clásicos.
+- Historial persistente por SKU/ciclo con valor anterior y posterior, estados, motivo, filtros, métricas de publicados y retenciones.
+- Navegación contextual, centro de precios/promociones, etiquetas USD sin IGV y PEN neto/IGV de referencia; ampliación del manual integrado.
+- Conserva todas las pantallas y tablas anteriores. Modo clásico por defecto tras actualizar. Pruebas de integración masiva y cron pendientes en instalación real.
+
 
 El historial registra versiones conservadas y etapas reconstruidas a partir de registros de desarrollo; los intervalos no simulan commits ni fechas faltantes. Los estados «piloto» y «producción bloqueada» de versiones previas son históricos y no describen las versiones 1.0.x.
 

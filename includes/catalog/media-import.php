@@ -76,7 +76,10 @@ function ccds_catalog_main_image_info($item) {
 
 function ccds_catalog_main_image_url($item) { return ccds_catalog_main_image_info($item)['url']; }
 
-/** Five additional distinct, allowed URLs, preserving order. */
+/** Distinct, allowed URLs; classic manual workflow retains its five-image cap. */
+function ccds_media_complete_gallery_mode() {
+    return function_exists('ccds_full_mode') && ccds_full_mode() && function_exists('doing_action') && doing_action('ccds_full_catalog_tick');
+}
 function ccds_catalog_gallery_urls($item) {
     $main = ccds_catalog_main_image_url($item);
     if (!$main) { return array(); }
@@ -87,7 +90,7 @@ function ccds_catalog_gallery_urls($item) {
         if (!is_array($image)) { continue; }
         $url = ccds_catalog_image_url_info($image['url'] ?? '')['url'];
         if ($url && $url !== $main && !in_array($url, $urls, true)) { $urls[] = $url; }
-        if (count($urls) >= 5) { break; }
+        if (!ccds_media_complete_gallery_mode() && count($urls) >= 5) { break; }
     }
     return $urls;
 }
@@ -133,6 +136,7 @@ function ccds_media_get_product($row, $draft_only) {
 }
 
 function ccds_media_pause_requested() {
+    if (function_exists('ccds_full_allowed') && doing_action('ccds_full_catalog_tick') && (!ccds_full_allowed() || !ccds_full_window_open())) return true;
     return function_exists('doing_action') && (doing_action('ccds_auto_media_scan') || doing_action('ccds_auto_media_continue')) && !ccds_media_auto_allowed();
 }
 /** Attachment by exact source URL and content; never delete or overwrite existing media. */
@@ -248,7 +252,7 @@ function ccds_media_process_row($row, $gallery, $draft_only, &$budget, $deadline
             // An invalid/missing carousel is not evidence of removal. Do replace an old copy of the same URL.
             foreach ($target as $index=>$existing) if ((string)get_post_meta($existing,'_ccds_source_image_url',true)===$extra) $target[$index]=$attachment;
         }
-        if ($attachment!==$main && !in_array($attachment,$target,true) && count($target)<5) $target[]=$attachment;
+        if ($attachment!==$main && !in_array($attachment,$target,true) && (ccds_media_complete_gallery_mode() || count($target)<5)) $target[]=$attachment;
     }
     $target=array_values(array_unique(array_filter($target,static function($id) use($main){return $id!==$main;})));
     if (ccds_media_pause_requested()) { $result['partial']=true; return $result; }

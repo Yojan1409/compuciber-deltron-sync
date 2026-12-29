@@ -35,6 +35,10 @@ function ccds_enqueue_identity_script($hook) {
     );
     $explorer_js = $root . '/assets/js/commercial-explorer.js';
     wp_enqueue_script('ccds-commercial-explorer', plugins_url('assets/js/commercial-explorer.js', $plugin), array(), (string) filemtime($explorer_js), true);
+    if ($page === 'ccds-full-automation') {
+        $live_js = $root . '/assets/js/full-live-monitor.js';
+        wp_enqueue_script('ccds-full-live-monitor', plugins_url('assets/js/full-live-monitor.js', $plugin), array(), (string) filemtime($live_js), true);
+    }
     if ($page === 'compuciber-deltron-sync') {
         $identity_js = $root . '/assets/js/identity-check.js';
         wp_enqueue_script('ccds-identity-check', plugins_url('assets/js/identity-check.js', $plugin), array(), is_file($identity_js) ? (string) filemtime($identity_js) : '0.2.25', true);

@@ -1,5 +1,7 @@
 # Índice de módulos y funciones
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 Índice generado del código fuente incluido. Los nombres identifican puntos de entrada internos; no constituyen API pública estable. Consultar la guía técnica para el flujo y los contratos de seguridad.
 
 ## `compuciber-deltron-sync.php`
@@ -254,3 +256,10 @@ Módulo de integración, vista o registro de hooks.
 ## `includes/admin/help-page.php` (1.0.1)
 
 `ccds_help_route`, `ccds_help_article`, `ccds_help_collection`, `ccds_help_render`. Registra pantalla con capacidad manage_options y assets propios. Lee solo `includes/admin/help/content.json`. `assets/js/help-center.js` gestiona navegación, búsqueda, categorías y paginación del contenido en memoria; `assets/css/help-center.css` define la presentación aislada. No registra endpoints ni tareas.
+
+
+### 1.1.0
+
+- `includes/scheduler/full-catalog.php`: modo explícito, ventana, identidad, creación, contenido, fiscalidad/precio/stock, imagen, publicación, historial, worker, recuperación.
+- `includes/admin/full-catalog-page.php`: configuración, métricas, historial paginado, accesos contextuales y lectura de precios Woo.
+- `tests/full-catalog-smoke.php`: prueba de política integral con dobles locales.

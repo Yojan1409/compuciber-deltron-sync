@@ -7,3 +7,8 @@ La autorización de ofertas (`ccds_promo_admin_grant_v2`) requiere `manage_optio
 Las escrituras comerciales exigen identidad Deltron, estado aprobado, fiscalidad, vigencia, comprobaciones de inventario y respaldo. Los bloqueos de base de datos serializan las operaciones del plugin; no equivalen a un bloqueo universal de pedidos WooCommerce, integraciones de terceros o ediciones manuales. Evitar otros sincronizadores sobre los mismos productos. Si un guardado es incierto, el diario obliga a revisar; no eliminarlo ni repetir una escritura a ciegas.
 
 Reportar incidencias de seguridad por el canal privado del propietario del repositorio o administrador de CompuCiber; incluir versión, pasos reproducibles y resultados anonimizados. No publicar credenciales, datos de clientes, tokens, IP autorizada, volcados de BD o respuestas privadas del proveedor. Revisar acceso y rotar secretos si se sospecha exposición.
+
+
+## Modo integral 1.1.0
+
+Publicación automática requiere autorización expresa; no habilitar en tienda existente sin copia y prueba. No se adopta un SKU ajeno. Los estados de precio/stock, imagen, registro único y vigencia se comprueban antes de publicar. El historial de cambios comerciales es privado bajo manage_options. Las capturas y registros no contienen credenciales. Los lotes respetan pausa, bloqueo compartido y límites API; la ausencia de cron sin tráfico probado limita la garantía de ejecución.

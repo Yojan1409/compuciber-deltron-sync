@@ -1,5 +1,7 @@
 # Automatización y cron
 
+> **Actualización 1.1.0:** el modo integral autorizado también crea categorías, importa y publica fichas válidas con imagen, sin máximo diario de candidatos. Las instrucciones de borradores y aprobación manual de este documento corresponden al modo clásico, que se conserva. Consulte [Modo integral](MODO_INTEGRAL.md) y [pruebas de la versión](PRUEBAS_1.1.0.md).
+
 ## Flujo
 
 `ccds_daily_catalog_download` se programa diariamente a las 02:30 en la zona de WordPress. El corte comercial se valida por fecha America/Lima. La descarga y el inicio-día forman capturas independientes; una captura incompleta o antigua no autoriza escrituras. Si una captura ya fue procesada no se fuerza su repetición. `ccds_catalog_auto_process` (Action Scheduler o fallback WP-Cron) recorre vinculados aprobados en lotes de cinco, con cursor, corte comercial y reintento. Solo cambia campos autorizados y distintos; guarda copia de precio antes de escribir; el inventario tiene checkpoint de corte. La pausa detiene procesos de importación/sincronización. `ccds_recover_automatic_work` revisa tareas interrumpidas cada cinco minutos; `ccds_resume_after_pause` recupera trabajo autorizado cuando se levanta la pausa.

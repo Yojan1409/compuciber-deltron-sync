@@ -454,7 +454,7 @@ function ccds_catalog_manager_render() {
         <div class="ccds-page-header"><div>
           <p class="ccds-eyebrow">OPERACIONES / DELTRON PARTNER API</p>
           <h1>Catálogo y sincronización</h1><p><a class="button" href="<?php echo esc_url(admin_url('admin.php?page=ccds-commercial-explorer&ex_scope=all')); ?>">Buscar en todo el catálogo (filtros comerciales)</a></p>
-          <p>Capturas versionadas, revisión y lotes. Nunca crea pedidos en Deltron ni publica productos nuevos automáticamente.</p>
+          <p>Capturas versionadas, revisión y lotes. Nunca crea pedidos en Deltron. <?php echo function_exists('ccds_full_mode') && ccds_full_mode()?'El modo integral puede publicar fichas elegibles automáticamente.':'El modo anterior no publica productos nuevos automáticamente.'; ?></p>
         </div><span class="ccds-pill <?php echo $paused ? 'ccds-pill-warn' : 'ccds-pill-ok'; ?>"><?php echo $paused ? 'Sincronización pausada' : 'Pausa desactivada'; ?></span></div>
         <?php if (is_array($feedback)): ?>
           <div class="notice notice-<?php echo esc_attr($feedback['kind']); ?> inline ccds-result-alert" role="status"><p><?php echo esc_html($feedback['message']); ?></p></div>
@@ -1329,7 +1329,7 @@ function ccds_catalog_manager_render() {
             <?php endif; ?>
           </section>
           <section class="ccds-panel" id="ccds-approval-panel">
-            <div class="ccds-panel-title"><div><h2>Configuración y aprobaciones</h2><p>Las importaciones se validan por SKU, identidad, categorías y aprobación manual.</p></div></div>
+            <div class="ccds-panel-title"><div><h2>Configuración y aprobaciones</h2><p><?php echo function_exists('ccds_full_mode') && ccds_full_mode()?'El modo integral crea categorías y publica fichas válidas con autorización. Los controles clásicos siguen disponibles.':'Las importaciones se validan por SKU, identidad, categorías y aprobación manual.'; ?></p></div></div>
             <?php ccds_catalog_manager_form_start('settings'); ?>
               <div class="ccds-field"><label for="ccds_mode">Modo de descarga</label>
                 <select name="ccds_mode" id="ccds_mode"><option value="complete" <?php selected($mode,'complete'); ?>>Completa (documentación Xpand)</option><option value="paged" <?php selected($mode,'paged'); ?>>Paginada (experimental)</option></select>
@@ -1399,13 +1399,13 @@ function ccds_catalog_manager_render() {
                 </div>
               </details>
               <details><summary>Programación diaria de Deltron (desactivada por defecto)</summary>
-                <div class="ccds-details-body"><p><label><input type="checkbox" name="ccds_auto_catalog_enabled" value="1" <?php checked(get_option('ccds_auto_catalog_enabled'),'yes'); ?>> Programar la descarga diaria de catálogo y datos comerciales a las 02:30 de la zona horaria de WordPress</label></p>
+                <div class="ccds-details-body"><p><label><input type="checkbox" name="ccds_auto_catalog_enabled" value="1" <?php checked(get_option('ccds_auto_catalog_enabled'),'yes'); ?>> Programar la descarga diaria de catálogo y datos comerciales (hora definida en Automatización integral; modo anterior: 02:30 WordPress)</label></p>
                    <p class="description">Requiere desactivar también la pausa en Configuración. WP-Cron no garantiza ejecución a la hora exacta si no existe cron de servidor.</p>
                    <p><label><input type="checkbox" name="ccds_auto_sync_enabled" value="1" <?php checked(get_option('ccds_auto_sync_enabled'),'yes'); ?>> Autorizar la actualización automática de precios e inventario de productos Deltron publicados y aprobados, después de validar los datos diarios</label></p>
-                   <p class="description">No publica productos nuevos ni modifica nombre o fotos; para precios, impuestos y márgenes deben superar sus controles.</p>
+                   <p class="description">Modo anterior: actualiza fichas aprobadas. En <a href="<?php echo esc_url(admin_url('admin.php?page=ccds-full-automation')); ?>">Automatización integral</a> también se crean/publican fichas con datos válidos e imagen.</p>
                    <p><label><input type="checkbox" name="ccds_auto_drafts_enabled" value="1" <?php checked(get_option('ccds_auto_drafts_enabled'),'yes'); ?>> Preparar borradores nuevos durante la ejecución diaria</label></p>
-                   <div class="ccds-field"><label>Máximo de candidatos por día</label><input type="number" name="ccds_auto_drafts_batch" min="1" max="500" value="<?php echo (int)get_option('ccds_auto_drafts_batch',5); ?>"></div>
-                   <p class="description">Opcional, hasta el máximo diario indicado, en tandas de hasta diez candidatos. No publica ni asigna precios o stock. Conserva las comprobaciones de duplicados y categorías. Habilitar después de la prueba de 10 SKU.</p>
+                   <div class="ccds-field"><label>Máximo de candidatos por día (solo modo anterior)</label><input type="number" name="ccds_auto_drafts_batch" min="1" max="500" value="<?php echo (int)get_option('ccds_auto_drafts_batch',5); ?>"></div>
+                   <p class="description">Solo modo anterior, hasta el máximo diario indicado, en tandas de hasta diez candidatos. En modo integral no se utiliza este límite ni esta autorización de borradores. Conserva las comprobaciones de duplicados y categorías. Habilitar después de la prueba de 10 SKU.</p>
                    <p><label><input type="checkbox" name="ccds_auto_media_enabled" value="1" <?php checked(get_option('ccds_auto_media_enabled','no'),'yes'); ?>> Importar y revisar automáticamente imágenes de borradores y publicados Deltron</label></p>
                    <p class="description">Desactivado por defecto. Tandas pequeñas reanudables, sujetas a WP-Cron y a la pausa general. Solo imágenes propias o espacios vacíos de productos vinculados; conserva las fotos manuales.</p><p><label><input type="checkbox" name="ccds_auto_alerts_enabled" value="1" <?php checked(get_option('ccds_auto_alerts_enabled','no'),'yes'); ?>> Avisar por correo al administrador ante fallos automáticos (máximo un aviso por tipo al día)</label></p></div>
               </details>
@@ -2087,7 +2087,7 @@ function ccds_catalog_manager_render() {
                                     <th>SKU Deltron</th>
                                     <th>Producto</th>
                                     <th>Estado API</th>
-                                    <th>Precio USD</th>
+                                    <th>Costo Deltron (USD sin IGV)</th>
                                     <th>WooCommerce</th>
                                     <th>Procesamiento</th>
                                     <th>Imagen</th>
@@ -2122,7 +2122,7 @@ function ccds_catalog_manager_render() {
                                                         'Categoria'       => $item['category_name'] ?? '',
                                                         'ID categoria'    => $item['category_id'] ?? '',
                                                         'Estado API'      => $item['status'] ?? '',
-                                                        'Precio USD'      => $item['price'] ?? ''
+                                                        'Costo Deltron USD sin IGV' => $item['price'] ?? ''
                                                     );
 
                                                     foreach ($ccds_review_fields as $label => $value) :
@@ -2302,6 +2302,7 @@ function ccds_catalog_manager_render() {
                                                 ); ?>">
                                                     <?php echo (int) $row['wc_product_id']; ?>
                                                 </a>
+                                                <?php if (function_exists('ccds_full_render_woo_prices')) ccds_full_render_woo_prices((int)$row['wc_product_id']); ?>
 
                                                 <div style="margin-top:8px;">
 

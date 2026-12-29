@@ -877,3 +877,37 @@ body.ccds-admin-screen .wrap .ccds-explorer td:nth-child(2) {min-width:145px;}
 body.ccds-admin-screen .wrap .ccds-explorer td:last-child {min-width:95px;}
 body.ccds-admin-screen .wrap .ccds-explorer code {white-space:normal;overflow-wrap:anywhere;}
 @media(max-width:782px){body.ccds-admin-screen .wrap .ccds-settings-section{padding:15px;}body.ccds-admin-screen .wrap .ccds-stacked-form > label,body.ccds-admin-screen .wrap .ccds-stacked-form p{max-width:100%;}body.ccds-admin-screen .wrap .ccds-config-grid{grid-template-columns:minmax(0,1fr);}}
+
+/* Integral workflow — contextual navigation, not a replacement for the original screens. */
+.ccds-quick-nav{display:flex;flex-wrap:wrap;gap:5px;margin:14px 20px 8px 0;padding:8px;background:#fff;border:1px solid #dcdcde;border-radius:8px}
+.ccds-quick-nav a{color:#344054;padding:8px 11px;border-radius:5px;text-decoration:none;font-weight:500}
+.ccds-quick-nav a:hover{background:#f1f5f9;color:#135e96}
+.ccds-quick-nav a[aria-current=page]{background:#e8f1fb;color:#135e96;font-weight:700}
+.ccds-action-row{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.ccds-history-change{margin:8px 0;padding:8px;border:1px solid #dcdcde;border-radius:5px;max-width:640px;min-width:200px}
+.ccds-history-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ccds-history-values>div{min-width:0;background:#f6f7f7;padding:6px}
+.ccds-history-values p{margin:3px 0;white-space:pre-wrap;overflow-wrap:anywhere;max-height:150px;overflow:auto}
+.ccds-history-values small{font-weight:bold;color:#50575e}
+@media(max-width:782px){.ccds-quick-nav{margin-right:10px}.ccds-history-values{grid-template-columns:1fr}}
+
+/* 1.1.1: text-only pricing cards do not reserve the icon column. */
+.ccds-nav-tile.ccds-nav-tile-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+    min-height: 55px;
+    overflow-wrap: anywhere;
+}
+.ccds-nav-tile.ccds-nav-tile-text strong,
+.ccds-nav-tile.ccds-nav-tile-text small { display: block; width: 100%; line-height: 1.5; }
+.ccds-live-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding: 12px 16px; margin: 0 0 14px; background: #fff; border: 1px solid #e4edf8; border-radius: 10px; }
+.ccds-live-controls > div:first-child { flex: 1 1 240px; min-width: 0; }
+.ccds-live-controls p { margin: 3px 0 0; color: #52667d; }
+.ccds-live-controls > small { flex: 1 0 100%; color: #52667d; }
+.ccds-live-progress-label { margin-top: 4px; }
+.ccds-live-event { overflow-wrap: anywhere; }
+.ccds-live-controls button[hidden] { display: none; }
